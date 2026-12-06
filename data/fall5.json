@@ -1,0 +1,359 @@
+{
+  "id": "fall5",
+  "nr": 5,
+  "title": "Der Zeuge erinnert sich",
+  "tagline": "Drei Zeugen, drei Fluchtwagen. Wessen Gedächtnis lügt nicht?",
+  "thema": "Gedächtnis: Mehrspeichermodell, Schemata, Einflussfaktoren",
+  "erwartungshorizont": [
+    "Sie können erklären, wie Gedächtnisinhalte im Langzeitgedächtnis gespeichert werden (Stereotypen u. Schemata erklären können, genügt).",
+    "Sie können die Funktionsweise des Kurzzeitgedächtnisses erklären und von der des LZG abgrenzen.",
+    "Sie können darlegen, welche Faktoren das menschliche Gedächtnis beeinflussen.",
+    "Sie können anhand von Beispielen darlegen, wie man das Wissen um die Funktionsweisen von „Lernen und Gedächtnis“ in der therapeutischen Praxis anwenden kann."
+  ],
+  "theoretiker": [],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Dienstag, 16:42 Uhr. Beim Juwelier „Glanzwerk“ in der Nebelbrücker Altstadt verschwinden drei Colliers aus der Vitrine. Der Täter flieht in einem Wagen. Es gibt keine Kamera, aber drei Zeugen. Jeder beschreibt ein anderes Auto."
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Drei Zeugen, drei Autos. Ich glaube dem Herrn Brehm, der ist ein ehrlicher Mann und war sich völlig sicher. Wer sich sicher ist, der irrt sich nicht. Fall gelöst, oder?"
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Sicherheit ist kein Qualitätsmerkmal, Otto. Ehrlich und richtig sind zwei verschiedene Dinge. Wir müssen erst verstehen, wie Erinnerung überhaupt entsteht. Dafür brauchen wir das Mehrspeichermodell."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e01",
+      "term": "Mehrspeichermodell (Atkinson & Shiffrin)",
+      "definition": "Das Gedächtnis besteht aus drei Speichern: Reize gelangen zuerst ins sensorische Register (sehr kurz, große Kapazität). Beachtete Information wandert ins Kurzzeitgedächtnis (KZG, begrenzt). Durch Wiederholung und sinnvolle Verarbeitung kommt sie ins Langzeitgedächtnis (LZG).",
+      "beispiel": "Der Fluchtwagen rauscht vorbei: kurz im Register, wer hinsieht, behält ihn im KZG, wer ihn deutet, speichert ihn im LZG.",
+      "merke": "Register, dann KZG, dann LZG: jede Stufe filtert.",
+      "praxis": "Patienten nehmen in der Therapie viel auf. Nur beachtete und geübte Information wird behalten."
+    },
+    {
+      "kind": "order",
+      "id": "f5-q01",
+      "question": "Bringe den Weg einer Information durch das Gedächtnis in die richtige Reihenfolge.",
+      "items": [
+        "Sensorisches Register",
+        "Kurzzeitgedächtnis",
+        "Langzeitgedächtnis"
+      ],
+      "explanation": "Nach Atkinson & Shiffrin: Reiz, dann Aufmerksamkeit (KZG), dann Wiederholung und Verarbeitung (LZG). Das Register hält Reize nur sehr kurz (Sekundenbruchteile bis ca. 2 Sekunden)."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Zeugin eins: Frau Amsel, Bäckerin gegenüber. Sie hat das Kennzeichen gesehen und es sich laut vorgesagt, immer wieder. Dann kam ein Kunde. Seitdem ist es weg. Schauen wir, warum."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e02",
+      "term": "Kurzzeitgedächtnis (KZG)",
+      "definition": "Speicher für aktuell Beachtetes. Kapazität begrenzt: ca. 7 ± 2 Einheiten (Miller). Dauer ohne Wiederholung nur ca. 15 bis 30 Sekunden. Durch Wiederholung (Rehearsal) bleibt Information erhalten. Ablenkung zerstört sie. Als Arbeitsgedächtnis hält und verarbeitet es zugleich.",
+      "beispiel": "Frau Amsel sagt sich das Kennzeichen vor. Sobald der Kunde fragt, endet die Wiederholung, und die Spur zerfällt.",
+      "merke": "7 ± 2 Einheiten, 15 bis 30 Sekunden. Ohne Üben ist die Information weg.",
+      "praxis": "Therapeutinnen geben nur kleine Einheiten, etwa 2 bis 3 Anweisungen auf einmal, weil das KZG begrenzt ist."
+    },
+    {
+      "kind": "mc",
+      "id": "f5-q02",
+      "question": "Wie viele Einheiten fasst das Kurzzeitgedächtnis nach Miller etwa?",
+      "options": [
+        "ca. 7 ± 2 Einheiten",
+        "ca. 20 bis 30 Einheiten",
+        "praktisch unbegrenzt viele",
+        "nur genau 3 Einheiten"
+      ],
+      "answer": 0,
+      "explanation": "Miller: die „magische Zahl“ 7 ± 2. Praktisch unbegrenzt ist das LZG."
+    },
+    {
+      "kind": "mc",
+      "id": "f5-q03",
+      "question": "Wie lange hält sich Information im KZG ohne Wiederholung?",
+      "options": [
+        "Wenige Stunden",
+        "Ca. 15 bis 30 Sekunden",
+        "Nur Sekundenbruchteile",
+        "Ein Leben lang"
+      ],
+      "answer": 1,
+      "explanation": "Ohne Rehearsal zerfällt die Spur in ca. 15 bis 30 Sekunden. Sekundenbruchteile gelten für das sensorische Register."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e03",
+      "term": "Chunking",
+      "definition": "Mehrere Einzelteile werden zu größeren, sinnvollen Einheiten („Chunks“) zusammengefasst. Die Kapazität des KZG bleibt bei ca. 7 Einheiten, aber jede Einheit enthält mehr Information. So lässt sich insgesamt mehr behalten.",
+      "beispiel": "Frau Amsel behielt „NB-KR“ als einen Block, denn „KR“ erinnerte sie an die Kräuter-Rösterei nebenan. Die einzelnen Ziffern gingen verloren.",
+      "merke": "Bündeln statt einzeln merken.",
+      "praxis": "Übungswörter werden in Gruppen angeboten (z. B. Wörter mit gleichem Anlaut) statt als lange Liste."
+    },
+    {
+      "kind": "tf",
+      "id": "f5-q04",
+      "statement": "Durch Chunking wächst die Kapazität des KZG auf deutlich mehr als 7 Einheiten, weil das KZG „größer“ wird.",
+      "answer": false,
+      "explanation": "Die Zahl der Einheiten bleibt bei ca. 7. Aber jede Einheit (Chunk) fasst mehr Information zusammen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e04",
+      "term": "Interferenz",
+      "definition": "Störung von Gedächtnisinhalten durch andere Inhalte. Proaktiv: Altes stört das Behalten von Neuem. Retroaktiv: Neues stört das Erinnern an Altes. Auch Ablenkung unterbricht die Wiederholung im KZG.",
+      "beispiel": "Der Kunde ruft „4,20 Euro!“ dazwischen. Das Neue überlagert Frau Amsels Ziffern (retroaktive Interferenz).",
+      "merke": "Pro = Altes wirkt nach vorn. Retro = Neues wirkt zurück.",
+      "praxis": "Beim Üben Ablenkungen vermeiden: ruhiger Raum, Handy weg, eine Aufgabe nach der anderen."
+    },
+    {
+      "kind": "mc",
+      "id": "f5-q05",
+      "question": "Warum konnte Frau Amsel nach der Unterbrechung das Kennzeichen nicht mehr nennen?",
+      "options": [
+        "Die Wiederholung wurde unterbrochen, die KZG-Spur zerfiel, und neue Information (Preis) interferierte.",
+        "Das Kennzeichen war schon im LZG gelöscht.",
+        "Ihr KZG fasst grundsätzlich nur 2 Einheiten.",
+        "Sie hat das Kennzeichen nie wahrgenommen, es war nur im sensorischen Register."
+      ],
+      "answer": 0,
+      "explanation": "Ohne Rehearsal hält sich die Spur nur 15 bis 30 Sekunden. Der dazwischenkommende Kunde stört zusätzlich. Sie hatte es ja noch aufgesagt, also im KZG."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Zeuge zwei: Herr Brehm, Rentner, ehrlich bis ins Mark. Er beschreibt eine schwarze Limousine, einen Mann mit Sturmhaube und ein Brecheisen. Kai hat die Ladentür geprüft: keine Brecheisen-Spuren. Und die Vitrine wurde mit einem Schlüssel geöffnet."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e05",
+      "term": "Langzeitgedächtnis (LZG)",
+      "definition": "Dauerhafter Speicher mit praktisch unbegrenzter Kapazität und Dauer. Inhalte sind nach Bedeutung (semantisch) organisiert und vernetzt. Der Abruf erfolgt über Hinweisreize. Vergessen heißt meist: Der Abruf scheitert, nicht, dass alles gelöscht ist.",
+      "beispiel": "Mika erinnert sich Tage später noch an das Auto, weil er es mit Bekanntem verknüpft hat.",
+      "merke": "KZG = klein, flüchtig. LZG = riesig, dauerhaft, nach Sinn geordnet.",
+      "praxis": "Wörter werden mit Bedeutung und Bildern verknüpft, damit sie im LZG gut auffindbar sind."
+    },
+    {
+      "kind": "match",
+      "id": "f5-q06",
+      "question": "Ordne zu: Gedächtnisspeicher bzw. Prozess ↔ Merkmal.",
+      "pairs": [
+        ["Sensorisches Register", "Sehr kurze Dauer (Sekundenbruchteile bis ca. 2 Sekunden), große Kapazität"],
+        ["Kurzzeitgedächtnis", "Ca. 7 ± 2 Einheiten, ca. 15 bis 30 Sekunden ohne Wiederholung"],
+        ["Langzeitgedächtnis", "Praktisch unbegrenzte Kapazität und Dauer, Abruf über Hinweisreize"],
+        ["Chunking", "Bündelt Einzelteile zu größeren, sinnvollen Einheiten"]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e06",
+      "term": "Schema (und Skript)",
+      "definition": "Ein Schema ist eine organisierte Wissensstruktur über Objekte, Situationen und Abläufe. Neue Information wird in bestehende Schemata eingeordnet. Ein Schema für einen Ablauf heißt Skript.",
+      "beispiel": "Herr Brehm hat ein Schema „Raubüberfall“: Sturmhaube, schwarzes Auto, Brecheisen. Der Überfall passt für ihn ins Skript.",
+      "merke": "Schema = Raster im Kopf. Skript = Schema für Abläufe (z. B. Restaurantbesuch).",
+      "praxis": "Therapie-Rituale (Begrüßung, Übung, Spiel, Verabschiedung) bilden ein Skript, das Patienten Sicherheit gibt."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e07",
+      "term": "Rekonstruktives Erinnern",
+      "definition": "Erinnern ist kein Abspielen einer Aufnahme, sondern ein Wiederaufbauen. Lücken werden schema-konsistent gefüllt: Man ergänzt, was „normalerweise“ dazugehört, und hält es für echt. Daher sind Zeugenaussagen fehleranfällig, auch bei ehrlichen Zeugen.",
+      "beispiel": "Brehm hat keine Sturmhaube gesehen. Sein Gehirn hat sie ergänzt, weil sie zum Schema „Räuber“ gehört.",
+      "merke": "Lücke plus Schema gleich „Erinnerung“, die sich echt anfühlt.",
+      "praxis": "Patienten berichten Geschichten oft „geglättet“. Offene, nicht suggestive Fragen helfen, echte Erinnerungen von schema-gefüllten Lücken zu unterscheiden."
+    },
+    {
+      "kind": "mc",
+      "id": "f5-q07",
+      "question": "Warum „erinnert“ sich Herr Brehm an eine Sturmhaube, die es nie gab?",
+      "options": [
+        "Er lügt bewusst, um die Polizei in die Irre zu führen.",
+        "Er füllt Gedächtnislücken schema-konsistent auf. Das Schema „Räuber“ liefert die Sturmhaube.",
+        "Sein sensorisches Register hat sie fälschlich gespeichert.",
+        "Sein KZG war überlastet, deshalb sah er alles doppelt."
+      ],
+      "answer": 1,
+      "explanation": "Rekonstruktives Erinnern: Lücken werden durch Schemawissen gefüllt, ohne dass der Zeuge es merkt. Das ist keine Lüge."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e08",
+      "term": "Stereotyp",
+      "definition": "Ein Stereotyp ist ein verallgemeinertes Schema über Personengruppen. Es spart kognitive Kapazität und gibt schnell Orientierung, führt aber zu Verzerrungen, weil Einzelne in eine Schublade gesteckt werden.",
+      "beispiel": "Brehm hat „den Räuber“ als jungen Mann mit Sturmhaube im Kopf. Tatsächlich fuhr eine elegante ältere Dame mit Hut.",
+      "merke": "Stereotyp = Schema über Gruppen: schnell, aber schief.",
+      "praxis": "Therapeutinnen prüfen ihre Erwartungen an Patienten (Alter, Dialekt, Bildung), damit sie nicht schablonenhaft urteilen."
+    },
+    {
+      "kind": "tf",
+      "id": "f5-q08",
+      "statement": "Stereotype sparen kognitive Kapazität, können aber zu Verzerrungen in Wahrnehmung und Erinnerung führen.",
+      "answer": true,
+      "explanation": "Genau das ist der Doppelcharakter: Entlastung im Alltag, aber Fehlerquelle, etwa bei Zeugenaussagen."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Zeuge drei: Mika, 14, Fahrradbote, wartete an der Ampel. Er beschreibt einen hellgrünen Kombi mit einem Froschaufkleber am Heckfenster. Warum er das so genau weiß, ist die spannendste Frage."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e09",
+      "term": "Verarbeitungstiefe (Elaboration)",
+      "definition": "Je tiefer und bedeutungsbezogener Information verarbeitet wird, desto besser bleibt sie im LZG. Elaboration heißt: neue Information mit Vorwissen verknüpfen. Bloßes Wiederholen (oberflächlich) wirkt schwächer als Verstehen und Verknüpfen.",
+      "beispiel": "Mika dachte: „Wie das Maskottchen auf der Platte meiner Schwester!“ Die Verknüpfung mit Vorwissen sicherte das Detail.",
+      "merke": "Sinn schlägt Stumpfsinn: verknüpfen statt nur wiederholen.",
+      "praxis": "Therapeutinnen knüpfen Übungswörter an Interessen des Patienten an (Fußballverein, Haustier), damit sie bedeutsam werden."
+    },
+    {
+      "kind": "mc",
+      "id": "f5-q09",
+      "question": "Welcher Faktor erklärt am besten, dass Mika das Detail so zuverlässig behalten hat?",
+      "options": [
+        "Er hat das Detail mit Vorwissen verknüpft (tiefe Verarbeitung).",
+        "Er hat es durch reines Auswendigaufsagen geübt.",
+        "Er stand unter extremem Stress, das verbessert das Gedächtnis immer.",
+        "Er ist jünger und hat deshalb ein unbegrenztes KZG."
+      ],
+      "answer": 0,
+      "explanation": "Elaboration und Bedeutung fördern die LZG-Speicherung. Extremer Stress hemmt eher, und das KZG ist in jedem Alter begrenzt."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e10",
+      "term": "Emotionen und Stress",
+      "definition": "Emotionen beeinflussen das Gedächtnis. Moderate Erregung fördert Aufmerksamkeit und Behalten, starker Stress hemmt es (Details gehen verloren, Aufmerksamkeit verengt sich). Positive Emotionen unterstützen das Lernen.",
+      "beispiel": "Mika war nur leicht aufgeregt und merkte sich viel. Der Juwelier, selbst bedroht, wusste vom Auto fast nichts mehr.",
+      "merke": "Mittlere Erregung = Gedächtnis-Booster. Panik = Gedächtnis-Bremse.",
+      "praxis": "Therapeutinnen schaffen eine entspannte, positive Atmosphäre und feiern Erfolge. Prüfungsangst blockiert den Abruf."
+    },
+    {
+      "kind": "tf",
+      "id": "f5-q10",
+      "statement": "Je stärker der Stress beim Lernen, desto besser wird der Inhalt behalten.",
+      "answer": false,
+      "explanation": "Nur moderate Erregung fördert. Starker Stress hemmt Aufnahme und Abruf."
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e11",
+      "term": "Weitere Einflussfaktoren auf das Gedächtnis",
+      "definition": "Wiederholung/Übung, Aufmerksamkeit und Motivation, Organisation und Strukturierung, multisensorisches Lernen, Pausen und verteiltes Lernen, Schlaf, Müdigkeit, Alter. Außerdem der Kontext: Der Abruf gelingt besser, wenn Umgebung oder Zustand beim Abruf dem beim Lernen ähneln.",
+      "beispiel": "Am Tatort fällt der Bäckerin plötzlich wieder mehr ein, denn der Kontext liefert Hinweisreize.",
+      "merke": "Üben, Aufmerksamkeit, Schlaf, Pausen, Kontext: viele Hebel.",
+      "praxis": "Kurze, regelmäßige Übungseinheiten mit Pausen und mehreren Sinneskanälen statt einmal eine lange Stunde."
+    },
+    {
+      "kind": "match",
+      "id": "f5-q11",
+      "question": "Ordne jedem Faktor das passende Beispiel zu.",
+      "pairs": [
+        ["Verteiltes Lernen", "Täglich 10 Minuten üben statt eine Stunde am Vorabend"],
+        ["Kontextabhängigkeit", "Das Wort fällt im Lernraum leichter ein als woanders"],
+        ["Müdigkeit/Schlaf", "Nach durchwachter Nacht werden Inhalte schlechter behalten"],
+        ["Multisensorisches Lernen", "Wort sehen, sprechen, mit Geste begleiten"]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f5-e12",
+      "term": "Gedächtnis in der logopädischen Praxis",
+      "definition": "Kleine Einheiten wegen der KZG-Kapazität, Chunking von Übungswörtern, Wiederholung und verteiltes Üben, Hausaufgaben, Anknüpfen an Interessen (Bedeutung), multisensorisch arbeiten, positive Emotionen und Verstärkung, Therapeutin als Modell, Ablenkungen reduzieren, Transfer in den Alltag.",
+      "beispiel": "Ein Kind übt „sch“ mit 4 Wörtern aus seiner Lieblingsgeschichte, täglich 5 Minuten zu Hause, mit Spiegel und Gesten.",
+      "merke": "Klein, bedeutsam, oft, mit allen Sinnen.",
+      "praxis": "Am Ende jeder Stunde: Transfer in den Alltag planen (z. B. Übung beim Abendessen)."
+    },
+    {
+      "kind": "mc",
+      "id": "f5-q12",
+      "question": "Ein Patient soll 12 Übungswörter lernen und vergisst die Hälfte. Welche Maßnahme passt am besten zum Wissen über das Gedächtnis?",
+      "options": [
+        "Alle 12 Wörter auf einmal, damit er es hinter sich hat.",
+        "Die Wörter in kleine Gruppen teilen, an seine Interessen knüpfen und verteilt über mehrere Tage üben.",
+        "Die Wörter nur einmal sehr laut vorsprechen.",
+        "Er soll sie stumm auswendig lernen, ohne Bezug zum Alltag."
+      ],
+      "answer": 1,
+      "explanation": "Kleine Einheiten (KZG-Grenze), Chunking, Bedeutung (Interessen) und verteiltes Üben fördern die Speicherung im LZG."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Verhör-Zeit. Bevor wir den Fluchtwagen benennen, prüfe ich dich selbst. Beantworte so, wie du es in der Prüfung aufschreiben würdest."
+    },
+    {
+      "kind": "open",
+      "id": "f5-q13",
+      "question": "Erklären Sie die Funktionsweise des Kurzzeitgedächtnisses und grenzen Sie es vom Langzeitgedächtnis ab.",
+      "model": [
+        "Mehrspeichermodell (Atkinson & Shiffrin): sensorisches Register, dann KZG, dann LZG",
+        "KZG: begrenzte Kapazität (ca. 7 ± 2 Einheiten, Miller), Dauer ohne Wiederholung ca. 15 bis 30 Sekunden",
+        "Wiederholung (Rehearsal) hält Information. Ablenkung und Interferenz stören. Chunking nutzt die Kapazität besser. Arbeitsgedächtnis: Halten und Verarbeiten",
+        "LZG: praktisch unbegrenzte Kapazität und Dauer, semantisch (nach Bedeutung) organisiert, Abruf über Hinweisreize",
+        "Übergang ins LZG durch Wiederholung und tiefe, bedeutungsbezogene Verarbeitung"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f5-q14",
+      "question": "Erklären Sie anhand von Schemata und Stereotypen, wie Gedächtnisinhalte gespeichert werden und warum Zeugenaussagen fehleranfällig sind.",
+      "model": [
+        "Schema: organisierte Wissensstruktur über Objekte, Situationen, Abläufe (Skript)",
+        "Neue Information wird in bestehende Schemata eingeordnet",
+        "Erinnern ist rekonstruktiv: Lücken werden schema-konsistent gefüllt, ohne dass man es merkt",
+        "Stereotyp: verallgemeinertes Schema über Personengruppen, spart Kapazität, führt aber zu Verzerrungen",
+        "Folge: Zeugen berichten Details, die zum Schema passen, aber nicht da waren (z. B. Sturmhaube beim „Räuber“)"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f5-q15",
+      "question": "Legen Sie dar, welche Faktoren das menschliche Gedächtnis beeinflussen.",
+      "model": [
+        "Wiederholung/Übung und verteiltes Lernen mit Pausen",
+        "Verarbeitungstiefe: Bedeutung, Elaboration, Verknüpfung mit Vorwissen",
+        "Emotionen: moderate Erregung fördert, starker Stress hemmt",
+        "Aufmerksamkeit und Motivation, Organisation/Strukturierung, multisensorisches Lernen",
+        "Interferenz (pro- und retroaktiv), Kontext bzw. Zustand beim Lernen und Abruf",
+        "Schlaf, Müdigkeit, Alter"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f5-q16",
+      "question": "Legen Sie anhand von Beispielen dar, wie Sie das Wissen über Lernen und Gedächtnis in der logopädischen Therapie anwenden können.",
+      "model": [
+        "Kleine Einheiten wegen KZG-Kapazität, Chunking von Übungswörtern",
+        "Wiederholung und verteiltes Üben, Hausaufgaben",
+        "An Interessen des Patienten anknüpfen (Bedeutung, tiefe Verarbeitung)",
+        "Multisensorisch arbeiten (sehen, sprechen, fühlen, Gesten)",
+        "Positive Emotionen und Verstärkung, Therapeutin als Modell",
+        "Ablenkungen reduzieren, Transfer in den Alltag planen"
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Drei Fahrzeuge kommen infrage. Schwarze Limousine NB-MX 99 (Brehm). Grauer Transporter NB-KR 4172 (Amsels Ziffern nach der Unterbrechung). Hellgrüner Kombi NB-KR 308 mit Froschaufkleber (Mika). Kai hat alle drei gefunden. Welcher ist es?"
+    },
+    {
+      "kind": "deduction",
+      "id": "f5-q17",
+      "question": "Welches Fahrzeug war der Fluchtwagen, und warum?",
+      "options": [
+        "Die schwarze Limousine: Brehm war sich ganz sicher.",
+        "Der graue Transporter NB-KR 4172: Frau Amsel kannte das Kennzeichen ja.",
+        "Der hellgrüne Kombi NB-KR 308: Mikas tief verarbeitete Detailerinnerung und Amsels erhaltener Chunk „NB-KR“ passen zusammen. Brehms Limousine ist Schema, Amsels Ziffern sind zerfallen.",
+        "Keines: Zeugenaussagen sind grundsätzlich wertlos."
+      ],
+      "answer": 2,
+      "explanation": "Brehm füllt Lücken schema-konsistent. Amsels Ziffern sind nach Unterbrechung zerfallen, nur der sinnvolle Chunk hielt. Mikas elaborierte Erinnerung ist zuverlässig. Kombi mit Frosch und „NB-KR“ ist der Treffer."
+    }
+  ],
+  "epilog": "Der Kombi gehört einem Gartenbauunternehmer, dessen Fahrer das Auto geliehen hatte. Die ältere Dame mit Hut wurde am Bahnhof gefasst, die Colliers lagen im Hutkoffer. Brandt knurrt: „Sicher ist nicht gleich richtig.“ Vogt lächelt und notiert: Der Mann hat gelernt, was ein Schema ist."
+}

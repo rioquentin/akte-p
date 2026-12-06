@@ -1,0 +1,375 @@
+{
+  "id": "fall4",
+  "nr": 4,
+  "title": "Die Schule der Diebe",
+  "tagline": "Sieben Kinder, vierzehn Geldbörsen – und ein Lehrplan.",
+  "thema": "Lernpsychologie: Lerntheorien, Konditionierung, Modelllernen, Einsicht",
+  "erwartungshorizont": [
+    "Sie können die behavioristische, konstruktivistische und kognitivistische Lerntheorie darstellen und voneinander abgrenzen.",
+    "Sie wissen um die Hauptvertreter dieser Paradigmen und deren Theorien: Watson, Skinner, Bandura, Chomsky, Köhler",
+    "Sie wissen, wie Lernen neurobiologisch erklärt wird.",
+    "Sie können das SORCK-Modell, das Verstärkermodell, primäre und sekundäre Verstärker und Token erklären.",
+    "Sie kennen das Originalexperiment von Bandura und wissen welche Bedingungen das Lernen am Modell begünstigen.",
+    "Sie können anhand von Beispielen darlegen, wie man das Wissen um die Funktionsweisen von „Lernen und Gedächtnis“ in der therapeutischen Praxis anwenden kann."
+  ],
+  "theoretiker": ["Watson", "Skinner", "Bandura", "Chomsky", "Köhler"],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Nebelbrück, Herbstmarkt: In einer Stunde verschwinden vierzehn Geldbörsen, lautlos und ohne Zeugen. Die Spur führt in den Keller der alten Kanalschule. Dort sitzen sieben Kinder um „Meister“ Ignaz Krumm und zählen Messingmarken. Als Kai probehalber zweimal kurz pfeift, zucken alle sieben zusammen."
+    },
+    {
+      "kind": "story",
+      "text": "Brandt: „Geborene Gauner. Schlechter Charakter, Fall erledigt.“ Dr. Vogt schüttelt den Kopf: „Niemand wird als Taschendieb geboren, Otto. Sie haben es gelernt. Die Frage lautet nicht wer, sondern wie. Fangen wir bei dem Pfiff an.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e01",
+      "term": "Klassische Konditionierung (Pawlow)",
+      "definition": "Lernen durch Reizverknüpfung: Ein neutraler Reiz (NS) wird mehrfach direkt vor einem unbedingten Reiz (UCS) dargeboten, der eine angeborene Reaktion (UCR) auslöst. Danach löst der Reiz allein die Reaktion aus: bedingter Reiz (CS) → bedingte Reaktion (CR).",
+      "beispiel": "Dienstags testet die Stadt die Sirene (UCS) → Schreck (UCR). Krumm pfeift immer kurz davor. Nach Wochen löst der Pfiff (CS) allein das Zusammenzucken (CR) aus.",
+      "merke": "Pawlows Hund: Glocke (CS) + Futter (UCS) → Speichelfluss.",
+      "praxis": "Negative Erfahrungen können Sprechsituationen mit Angst verknüpfen. Gegenmittel: Löschung (Sprechen ohne negative Folgen) und Gegenkonditionierung durch viele angstfreie, positive Sprecherfahrungen."
+    },
+    {
+      "kind": "mc",
+      "id": "f4-q01",
+      "question": "Jule zuckt beim Pfiff zusammen, auch wenn keine Sirene ertönt. Was ist der Pfiff jetzt?",
+      "options": [
+        "Bedingter Reiz (CS)",
+        "Unbedingter Reiz (UCS)",
+        "Neutraler Reiz (NS)",
+        "Bedingte Reaktion (CR)"
+      ],
+      "answer": 0,
+      "explanation": "Der zuvor neutrale Pfiff löst durch die Kopplung mit der Sirene nun selbst die Reaktion aus: bedingter Reiz. Das Zusammenzucken ist die bedingte Reaktion."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e02",
+      "term": "Watson und „Little Albert“",
+      "definition": "John B. Watson begründete den Behaviorismus: Die Psychologie untersucht nur beobachtbares Verhalten, Lernen ist Reiz-Reaktions-Verknüpfung. 1920 konditionierte er mit Rayner den kleinen Albert: weiße Ratte (NS) plus lauter Knall (UCS) → Angst, die auf ähnliche Objekte generalisierte. Watsons Umwelt-Determinismus: Die Umwelt bestimmt die Entwicklung.",
+      "beispiel": "„Gebt mir ein Dutzend gesunder Kinder …“, behauptete Watson, er könne aus jedem alles machen – sogar einen Bettler oder Dieb. Krumm lebt genau das vor.",
+      "merke": "Watson = Albert + „Dutzend Kinder“. Ethisch heute undenkbar.",
+      "praxis": "Was gelernt wurde (z. B. Sprechangst), kann auch wieder verlernt werden."
+    },
+    {
+      "kind": "mc",
+      "id": "f4-q02",
+      "question": "Was war bei Little Albert der unbedingte Reiz (UCS)?",
+      "options": [
+        "Der laute Knall",
+        "Die weiße Ratte",
+        "Die Angst vor der Ratte",
+        "Das Kind Albert selbst"
+      ],
+      "answer": 0,
+      "explanation": "Der Knall löst Angst von selbst aus (unbedingt). Die Ratte war zunächst neutral und wurde durch die Kopplung zum bedingten Reiz."
+    },
+    {
+      "kind": "story",
+      "text": "Im Keller führt Krumm Buch: Für jede Beute eine Messingmarke. Zwölf Marken sind ein Kinoabend, vier ein Stück Marzipan, drei ein warmer Schlafplatz. Pip hat zwölf Marken im Schuh. Kai: „Das ist Skinner pur!“ Brandt: „Kinder sind keine Ratten.“ Lena: „Das Prinzip gilt trotzdem.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e03",
+      "term": "Operante Konditionierung (Skinner)",
+      "definition": "Lernen am Erfolg: Verhalten wird durch seine Konsequenzen gesteuert. Zuerst zeigt der Organismus spontan ein Verhalten (Operant). Folgt Verstärkung, tritt es häufiger auf, folgt Bestrafung, seltener. B. F. Skinner untersuchte das in der Skinner-Box: Eine Ratte drückt einen Hebel und erhält Futter.",
+      "beispiel": "Pip zieht auf dem Markt eine Börse und bekommt eine Marke. Er tut es wieder, immer öfter. Die Konsequenz formt sein Verhalten.",
+      "merke": "Klassisch: Reiz davor. Operant: Konsequenz danach.",
+      "praxis": "Shaping: Therapeutinnen verstärken kleine Schritte in Richtung Zielverhalten (z. B. den ersten richtigen Laut), bis das Gesamtverhalten steht."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e04",
+      "term": "SORCK-Modell (Kanfer)",
+      "definition": "Modell zur Verhaltensanalyse: S = Stimulus (auslösende Situation), O = Organismus (biologische und psychische Voraussetzungen), R = Reaktion (Verhalten), C = Konsequenz (Folge des Verhaltens), K = Kontingenz (Regelmäßigkeit des Zusammenhangs zwischen Verhalten und Konsequenz).",
+      "beispiel": "S: Gedränge am Obststand. O: Pip ist hungrig und fingerfertig. R: Er zieht die Börse. C: Marke und Suppe. K: Das passiert jedes Mal und sofort.",
+      "merke": "In manchen Büchern „SORKC“ geschrieben – gemeint ist dasselbe.",
+      "praxis": "In der Therapie hilft SORCK, Problemverhalten (z. B. Vermeiden von Sprechsituationen) zu analysieren und gezielt bei Konsequenz und Kontingenz anzusetzen."
+    },
+    {
+      "kind": "order",
+      "id": "f4-q03",
+      "question": "Bringe Pips Diebstahl in die Reihenfolge des SORCK-Modells.",
+      "items": [
+        "S: Dichtes Gedränge am Obststand",
+        "O: Pip ist hungrig und geschickt",
+        "R: Pip zieht die Börse aus der Manteltasche",
+        "C: Krumm gibt ihm eine Marke und Suppe",
+        "K: Das geschieht jedes Mal sofort nach dem Erfolg"
+      ],
+      "explanation": "S – O – R – C – K. Die Kontingenz beschreibt, wie regelmäßig und eng die Konsequenz auf die Reaktion folgt."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e05",
+      "term": "Positive und negative Verstärkung",
+      "definition": "Verstärkung erhöht die Auftretenswahrscheinlichkeit eines Verhaltens. Positive Verstärkung: Ein angenehmer Reiz kommt hinzu (Lob, Belohnung). Negative Verstärkung: Ein unangenehmer Reiz fällt weg. „Positiv“ und „negativ“ heißen nur hinzu und weg, nicht gut und schlecht.",
+      "beispiel": "Positiv: Mila bringt Beute und bekommt eine Marke. Negativ: Mila bringt Beute und muss deshalb den Kellerboden nicht schrubben – sie liefert künftig öfter.",
+      "merke": "Verstärkung = Verhalten steigt, immer. Plus = Reiz kommt, minus = Reiz geht.",
+      "praxis": "Lob oder Sticker nach jeder gelungenen Silbe sind positive Verstärkung."
+    },
+    {
+      "kind": "tf",
+      "id": "f4-q04",
+      "statement": "Negative Verstärkung ist dasselbe wie Bestrafung.",
+      "answer": false,
+      "explanation": "Negative Verstärkung lässt das Verhalten häufiger werden, weil ein unangenehmer Reiz wegfällt. Bestrafung macht es seltener. „Negativ“ heißt nur: Reiz wird entfernt."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e06",
+      "term": "Bestrafung (Typ I und II) und Löschung",
+      "definition": "Bestrafung senkt die Auftretenswahrscheinlichkeit eines Verhaltens. Typ I: Ein unangenehmer Reiz kommt hinzu. Typ II (Entzug): Ein angenehmer Reiz fällt weg. Löschung (Extinktion): Die Verstärkung bleibt dauerhaft aus, das Verhalten nimmt ab.",
+      "beispiel": "Typ I: Jule muss nach einem Patzer Stiefel putzen. Typ II: Pip verliert seinen Kinoabend. Löschung: Für einen alten Trick gibt es nie wieder Marken, bald zeigt ihn niemand mehr.",
+      "merke": "Vier Felder: Reiz hinzu oder weg, Verhalten steigt oder sinkt.",
+      "praxis": "Unerwünschtes Verhalten möglichst nicht beachten (Löschung) und Gelungenes verstärken, statt zu schimpfen."
+    },
+    {
+      "kind": "match",
+      "id": "f4-q05",
+      "question": "Ordne zu: Welches Beispiel aus Krumms Schule gehört zu welchem Begriff?",
+      "pairs": [
+        ["Pip bekommt für eine Börse eine Marke", "Positive Verstärkung"],
+        ["Mila muss nach erfolgreicher Beute den Kellerboden nicht mehr schrubben", "Negative Verstärkung"],
+        ["Jule muss nach einem Patzer zur Strafe die Stiefel putzen", "Bestrafung Typ I"],
+        ["Pip verliert nach einem Patzer seinen Kinoabend", "Bestrafung Typ II (Entzug)"],
+        ["Für einen alten Trick gibt es nie wieder Marken", "Löschung"]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e07",
+      "term": "Primäre und sekundäre Verstärker",
+      "definition": "Primäre Verstärker wirken angeboren, ohne Lernen: Sie befriedigen biologische Bedürfnisse (Essen, Trinken, Wärme). Sekundäre Verstärker sind gelernt: Neutrale Reize erhalten Verstärkerwert, weil sie mit primären gekoppelt wurden (Lob, Geld, Noten).",
+      "beispiel": "Heiße Suppe und ein warmer Schlafplatz sind primär. Krumms „Gut gemacht!“ wirkt nur, weil die Kinder gelernt haben: Danach gibt es Suppe.",
+      "merke": "Primär = von Natur aus. Sekundär = durch Lernen.",
+      "praxis": "Bei Kindern wirken Lob, Sticker und die Aufmerksamkeit der Therapeutin als sekundäre Verstärker."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e08",
+      "term": "Token (Münzverstärker)",
+      "definition": "Token sind sekundäre Verstärker: Marken, Punkte oder Sticker, die sofort nach dem Zielverhalten vergeben und später gegen eine echte Belohnung (Backup-Verstärker) eingetauscht werden. Das Token-System (Münzverstärkungssystem) überbrückt die Wartezeit bis zur großen Belohnung.",
+      "beispiel": "Krumms Messingmarken gibt es sofort nach der Beute. Später werden sie gegen Kino, Marzipan oder den Schlafplatz eingetauscht.",
+      "merke": "Token = Zwischenwährung.",
+      "praxis": "In der Kindertherapie sammelt das Kind pro geübter Aufgabe einen Sticker und tauscht sie am Stundenende gegen ein Spiel ein."
+    },
+    {
+      "kind": "match",
+      "id": "f4-q06",
+      "question": "Ordne zu: Welche Verstärkerart ist gemeint?",
+      "pairs": [
+        ["Wärme am Ofen im Winter", "Primärer Verstärker"],
+        ["Krumms Lob „Gut gemacht!“", "Sekundärer Verstärker (nicht tauschbar)"],
+        ["Messingmarke, später gegen Kino eintauschbar", "Token (Münzverstärker)"]
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Mila, neun, hat nie eine Marke für das Hutlupfen bekommen. Trotzdem lupft sie den Hut genau wie Krumm, geht wie er und redet wie er. Brandt: „Nachäfferei!“ Lena: „Nein, Otto. Sie beobachtet ein Vorbild und lernt, ohne selbst belohnt zu werden.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e09",
+      "term": "Lernen am Modell (Bandura)",
+      "definition": "Albert Bandura (sozial-kognitive Lerntheorie): Lernen durch Beobachtung und Nachahmung eines Modells, auch ohne eigene Verstärkung. Vier Prozesse: Aufmerksamkeit, Behalten (Gedächtnis), motorische Reproduktion, Motivation. Verstärkung wirkt auch stellvertretend: Wird das Modell belohnt, ahmen Beobachter es eher nach.",
+      "beispiel": "Mila schaut Krumms Griff ab (Aufmerksamkeit), merkt ihn sich (Behalten), übt ihn (Reproduktion) und zeigt ihn, weil Krumm Erfolg hat (Motivation).",
+      "merke": "ABRM: Aufmerksamkeit, Behalten, Reproduktion, Motivation.",
+      "praxis": "Die Therapeutin ist Modell: Sie spricht Laute, Tempo und Mimik vor, das Kind ahmt nach."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e10",
+      "term": "Banduras Bobo-Doll-Experiment (1961/1965)",
+      "definition": "1961: Kinder sahen ein erwachsenes Modell, das eine Bobo-Puppe aggressiv behandelte (Kontrollgruppen: friedliches oder kein Modell). Danach ahmten sie die Aggression im Spiel deutlich häufiger nach. 1965 wurde das Modell belohnt, bestraft oder blieb ohne Konsequenz. Nach Bestrafung ahmten die Kinder weniger nach, zeigten das Gelernte aber bei Belohnungsanreiz: Erwerb ist nicht gleich Ausführung.",
+      "beispiel": "Pip sieht, wie Emil für einen Griff getadelt wird. Pip macht ihn nicht nach, kann ihn aber trotzdem. Gelernt ist nicht gleich gezeigt.",
+      "merke": "Erwerb (gelernt) ≠ Ausführung (gezeigt)."
+    },
+    {
+      "kind": "mc",
+      "id": "f4-q07",
+      "question": "Im Bobo-Doll-Experiment sahen Kinder, wie das Modell für Aggression bestraft wurde. Was zeigte sich?",
+      "options": [
+        "Sie ahmten weniger nach, hatten das Verhalten aber gelernt und zeigten es bei Anreiz",
+        "Sie hatten nichts gelernt, weil Bestrafung jedes Lernen verhindert",
+        "Sie ahmten genauso oft nach wie nach einer Belohnung des Modells",
+        "Sie ahmten nur nach, wenn sie selbst belohnt wurden"
+      ],
+      "answer": 0,
+      "explanation": "Bestrafung des Modells senkte nur die Ausführung. Das Gelernte war vorhanden (Erwerb) und zeigte sich bei Anreiz."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e11",
+      "term": "Bedingungen für Modelllernen",
+      "definition": "Begünstigend sind: Das Modell hat hohen Status/Prestige und Kompetenz, ist sympathisch und ähnlich (Alter, Geschlecht), es besteht eine emotionale Beziehung, das Modell wird belohnt. Beim Beobachter fördern Aufmerksamkeit, Unsicherheit und Abhängigkeit die Nachahmung.",
+      "beispiel": "Krumm ist Chef, kompetent, beliebt und erfolgreich. Die Neue ist unsicher und von ihm abhängig: ideale Bedingungen zum Abschauen.",
+      "merke": "Modell: Status, Kompetenz, Sympathie, Ähnlichkeit, Belohnung.",
+      "praxis": "Ähnliche, ältere Kinder in der Gruppentherapie dienen als gute Modelle."
+    },
+    {
+      "kind": "match",
+      "id": "f4-q08",
+      "question": "Ordne zu: Welche Bedingung des Modelllernens passt zu welchem Beispiel?",
+      "pairs": [
+        ["Hoher Status/Prestige", "Alle bewundern Krumm als „Meister“"],
+        ["Ähnlichkeit", "Das Modell ist genauso alt wie das zuschauende Kind"],
+        ["Modell wird belohnt", "Pip sieht, wie Emil für seinen Griff eine Marke bekommt"],
+        ["Unsicherheit des Beobachters", "Die Neue weiß nicht, was sie tun soll, und schaut alles ab"]
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Lotte, vier, die Kleinste der Bande, sitzt im Verhörraum und erzählt: „Ich bin gegreift und gegangt!“ Das hat ihr nie jemand vorgesprochen, und keine Marke belohnt solche Wörter. Lena: „Genau hier stößt Skinners Erklärung an Grenzen. Kai, wer hat das gesagt?“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e12",
+      "term": "Chomsky: Kritik an Skinner, LAD",
+      "definition": "Noam Chomsky kritisierte 1959 Skinners „Verbal Behavior“ (1957): Spracherwerb lasse sich nicht allein durch Nachahmung und Verstärkung erklären. Kinder bilden nie gehörte, regelhafte Sätze. Er nahm einen angeborenen Spracherwerbsmechanismus (LAD) mit Universalgrammatik an.",
+      "beispiel": "Lotte sagt „gegreift“. Das hat sie nie gehört, also nicht nachgeahmt: Sie wendet eine Regel an (Übergeneralisierung).",
+      "merke": "Chomsky = Anlage-Anteil der Sprache: LAD.",
+      "praxis": "Übergeneralisierungen wie „gegangt“ sind ein normaler Entwicklungsschritt. Sprache braucht Anlage plus sprachanregende Umgebung."
+    },
+    {
+      "kind": "mc",
+      "id": "f4-q09",
+      "question": "Lotte sagt „ich bin gegreift“. Warum spricht das gegen eine reine Erklärung durch Nachahmung und Verstärkung?",
+      "options": [
+        "Die Form hat sie nie gehört: Sie wendet eine Regel an (Chomsky: angeborene Sprachfähigkeit)",
+        "Kinder lernen Sprache ausschließlich durch Einsicht (Köhler)",
+        "Sprache ist laut Watson gar nicht erlernbar",
+        "Krumm hat ihr dafür eine Marke gegeben"
+      ],
+      "answer": 0,
+      "explanation": "Eine nie gehörte Form kann nicht imitiert sein. Chomsky erklärt das mit einem angeborenen Spracherwerbsmechanismus (LAD) und Regelanwendung."
+    },
+    {
+      "kind": "story",
+      "text": "Mitternacht im Rathaus: Der Schlüsselbund zur Stadtkasse hing drei Meter hoch an einem Haken. Jetzt ist er weg. Am Boden stehen Kiste und Stuhl, übereinandergestapelt, daneben ein Besenstiel mit Haken am Ende. Kai: „Diesen Trick hat Krumm nie gezeigt. Und nie hat ihn jemand belohnt.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e13",
+      "term": "Lernen durch Einsicht (Köhler)",
+      "definition": "Wolfgang Köhler beobachtete auf Teneriffa Schimpansen: Sie (z. B. Sultan) erreichten unerreichbare Bananen, indem sie Kisten stapelten oder Stöcke zusammensteckten. Nach einer Denkpause kam die Lösung plötzlich (Aha-Erlebnis): Das Problem wird als Ganzes neu strukturiert (Gestaltpsychologie), nicht durch Probieren und Verstärkung.",
+      "beispiel": "Der Schlüssel hängt außer Reichweite. Wer wie Sultan Kiste, Stuhl und Stock zu einem Werkzeug kombiniert, löst das Problem durch Einsicht.",
+      "merke": "Einsicht = Pause, Aha, Lösung auf einmal. Probieren = viele Versuche, langsame Verbesserung.",
+      "praxis": "Gute Therapeutinnen lassen Kinder Regeln selbst entdecken (z. B. Lautmuster), statt nur Lösungen vorzugeben."
+    },
+    {
+      "kind": "tf",
+      "id": "f4-q10",
+      "statement": "Köhler erklärte Sultans Lösung durch zufälliges Probieren, das schrittweise verstärkt wurde.",
+      "answer": false,
+      "explanation": "Köhler widersprach genau dem: Nach einer Pause kam die Lösung plötzlich, als Einsicht in den Zusammenhang des Problems (Aha-Erlebnis)."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e14",
+      "term": "Behaviorismus, Kognitivismus, Konstruktivismus im Vergleich",
+      "definition": "Behaviorismus: Lernen = Reiz-Reaktions-Verknüpfung, nur beobachtbares Verhalten, Lerner passiv, die Umwelt steuert. Kognitivismus: Lernen = Informationsverarbeitung, innere Prozesse (Denken, Einsicht, Verstehen), Lerner aktiv. Konstruktivismus: Wissen wird individuell auf Basis von Vorwissen im Kontext konstruiert, Lehrende begleiten.",
+      "beispiel": "Krumm formt Verhalten mit Marken (behavioristisch). Ein Kind löst ein Rätsel durch Einsicht (kognitivistisch). Eine Neue baut sich aus Vorwissen ihre eigene Karte der Stadt (konstruktivistisch).",
+      "merke": "Black Box, Computer im Kopf, Baustelle im Kopf.",
+      "praxis": "Üben und Verstärken (Behaviorismus), Regeln erklären (Kognitivismus), Kind selbst erforschen lassen und begleiten (Konstruktivismus)."
+    },
+    {
+      "kind": "match",
+      "id": "f4-q11",
+      "question": "Ordne zu: Welcher Hauptvertreter gehört zu welcher Theorie?",
+      "pairs": [
+        ["Watson", "Klassische Konditionierung, Little Albert"],
+        ["Skinner", "Operante Konditionierung, Skinner-Box"],
+        ["Bandura", "Lernen am Modell, Bobo-Doll"],
+        ["Chomsky", "Angeborener Spracherwerbsmechanismus (LAD)"],
+        ["Köhler", "Lernen durch Einsicht, Schimpanse Sultan"]
+      ]
+    },
+    {
+      "kind": "mc",
+      "id": "f4-q12",
+      "question": "Welche Aussage ordnet die Lerntheorie richtig zu?",
+      "options": [
+        "Kognitivismus: Lernen ist Informationsverarbeitung, innere Prozesse wie Denken und Einsicht stehen im Zentrum",
+        "Behaviorismus: Lernen ist die aktive Konstruktion von Wissen aus dem Vorwissen",
+        "Konstruktivismus: Lernen ist Reiz-Reaktions-Verknüpfung, der Lerner ist passiv",
+        "Behaviorismus: Denken und Verstehen sind der wichtigste Untersuchungsgegenstand"
+      ],
+      "answer": 0,
+      "explanation": "Die anderen Aussagen sind vertauscht: Konstruktion gehört zum Konstruktivismus, Reiz-Reaktion und beobachtbares Verhalten zum Behaviorismus."
+    },
+    {
+      "kind": "evidence",
+      "id": "f4-e15",
+      "term": "Neurobiologie des Lernens",
+      "definition": "Lernen verändert Synapsen und neuronale Verbindungen (Neuroplastizität). Hebb'sche Regel: „Neurons that fire together, wire together“. Gleichzeitig aktive Nervenzellen verstärken ihre Verbindung (Langzeitpotenzierung). Wiederholung festigt die Bahnen. Der Hippocampus ist wichtig für die Überführung ins Langzeitgedächtnis.",
+      "beispiel": "Jede Kopplung von Pfiff und Schreck stärkt die Verbindung der beteiligten Nervenzellen. Nach vielen Wiederholungen läuft die Reaktion fast automatisch.",
+      "merke": "Fire together, wire together.",
+      "praxis": "Darum häufig, kurz und regelmäßig üben (z. B. täglich fünf Minuten): Wiederholung stärkt die Bahnen, etwa beim Artikulationstraining."
+    },
+    {
+      "kind": "mc",
+      "id": "f4-q13",
+      "question": "Was besagt die Hebb'sche Regel?",
+      "options": [
+        "Gleichzeitig aktive Nervenzellen verstärken ihre Verbindung",
+        "Je seltener Neuronen feuern, desto stärker wird ihre Synapse",
+        "Neue Nervenzellen entstehen nur durch Belohnung",
+        "Der Hippocampus speichert Wissen auch ohne Wiederholung dauerhaft ab"
+      ],
+      "answer": 0,
+      "explanation": "Hebb: Was gemeinsam feuert, verschaltet sich stärker (Langzeitpotenzierung). Wiederholung festigt die Verbindung, Neuroplastizität macht das möglich."
+    },
+    {
+      "kind": "open",
+      "id": "f4-q14",
+      "question": "Verhör 1: Stellen Sie die behavioristische, kognitivistische und konstruktivistische Lerntheorie dar und grenzen Sie sie voneinander ab. Nennen Sie jeweils passende Hauptvertreter.",
+      "model": [
+        "Behaviorismus: Lernen = Reiz-Reaktions-Verknüpfung, nur beobachtbares Verhalten, Lerner passiv, Umwelt steuert (Watson: klassische Konditionierung, „Little Albert“, Umwelt-Determinismus; Skinner: operante Konditionierung, Verstärkung)",
+        "Kognitivismus: Lernen = Informationsverarbeitung, innere Prozesse (Denken, Einsicht, Verstehen), Lerner aktiv (Köhler: Einsicht, Aha-Erlebnis; Bandura: sozial-kognitive Theorie als Brücke)",
+        "Konstruktivismus: Wissen wird aktiv und individuell auf Basis von Vorwissen im Kontext konstruiert, Lehrende sind Begleiter",
+        "Abgrenzung: Black Box (nur Verhalten) gegenüber Verarbeitung im Kopf gegenüber selbst konstruiertem Wissen",
+        "Chomsky: Kritik an Skinner, Spracherwerb nicht durch Verstärkung allein erklärbar (LAD, Universalgrammatik)"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f4-q15",
+      "question": "Verhör 2: Beschreiben Sie das Originalexperiment von Bandura und erläutern Sie, welche Bedingungen das Lernen am Modell begünstigen.",
+      "model": [
+        "Bobo-Doll (1961): Kinder beobachten ein erwachsenes Modell, das eine Puppe aggressiv behandelt (Kontrollgruppen: friedliches oder kein Modell); sie ahmen die Aggression später im Spiel deutlich häufiger nach, auch ganz neue Handlungen",
+        "Variante: Modell wird belohnt, bestraft oder erfährt keine Konsequenz; bei Bestrafung weniger Nachahmung, aber Gelerntes zeigt sich bei Anreiz (Erwerb ≠ Ausführung, stellvertretende Verstärkung)",
+        "Prozesse: Aufmerksamkeit, Behalten, motorische Reproduktion, Motivation",
+        "Modell: hoher Status/Prestige, Kompetenz, Sympathie, Ähnlichkeit, emotionale Beziehung, wird belohnt",
+        "Beobachter: Aufmerksamkeit, Unsicherheit, Abhängigkeit"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f4-q16",
+      "question": "Verhör 3: Erklären Sie anhand von Beispielen das SORCK-Modell, das Verstärkermodell, primäre und sekundäre Verstärker sowie Token. Wie nutzen Sie dieses Wissen in der logopädischen Praxis?",
+      "model": [
+        "SORCK: S = Stimulus/Situation, O = Organismus (Voraussetzungen), R = Reaktion, C = Konsequenz, K = Kontingenz (Regelmäßigkeit des Zusammenhangs)",
+        "Verstärkermodell: positive Verstärkung (angenehmer Reiz hinzu, Verhalten steigt), negative Verstärkung (unangenehmer Reiz fällt weg, Verhalten steigt), Bestrafung Typ I (unangenehmer Reiz hinzu) und Typ II (angenehmer Reiz weg), Löschung",
+        "Primäre Verstärker angeboren (Essen, Wärme), sekundäre gelernt (Lob, Geld, Noten); Token = eintauschbare sekundäre Verstärker (Sticker, Marken)",
+        "Praxis: Lob und Sticker für Übungserfolge, Token-System mit Belohnung am Stundenende, Shaping in kleinen Schritten, Therapeutin als Modell, häufiges kurzes Üben (Hebb)"
+      ]
+    },
+    {
+      "kind": "deduction",
+      "id": "f4-q17",
+      "question": "Wer holte den Rathausschlüssel? Pip arbeitet nur gegen Marken. Mila tut nur, was sie bei Krumm abgeschaut hat. Jule erstarrt beim Pfiff und stand Wache. Emil starrte nachmittags lange den Haken, die Kiste und den Besen an, saß still da, dann rannte er plötzlich los. Wen überführt die Lerntheorie?",
+      "options": [
+        "Pip: Sein Verhalten folgt Verstärkung durch Marken (operante Konditionierung)",
+        "Mila: Sie ahmt ein Modell nach (Lernen am Modell)",
+        "Jule: Ihre Reaktion auf den Pfiff ist klassisch konditioniert",
+        "Emil: Der neuartige Trick entstand nach Denkpause plötzlich (Einsicht, Köhler)"
+      ],
+      "answer": 3,
+      "explanation": "Kiste, Stuhl und Besen wurden nie vorgemacht und nie verstärkt. Pause, dann plötzliche Lösung: Einsicht wie bei Sultan. Das war Emil."
+    }
+  ],
+  "epilog": "Emil gesteht grinsend: Der Schlüssel steckt unversehrt in seiner Jacke, er wollte nur wissen, ob der Trick klappt. Krumm löst seine „Schule“ auf, alle vierzehn Geldbörsen kehren zu ihren Besitzern zurück, und die Kinder lernen ab Montag in der Werkstatt des Stadtmuseums etwas Legales. Brandt murmelt: „Nie wieder Charakter.“ Lena lächelt: „Lernen, Otto.“"
+}

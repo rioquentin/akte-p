@@ -1,0 +1,340 @@
+{
+  "id": "fall1",
+  "nr": 1,
+  "title": "Die Akademie",
+  "tagline": "Ein Pokal verschwindet, fünf Ermittler, fünf Erklärungen – wer hat recht?",
+  "thema": "Definition, Geschichte und Schulen der Psychologie; Psychologie als Wissenschaft",
+  "erwartungshorizont": [
+    "Sie wissen, womit sich die Psychologie beschäftigt; können die Begriffe „Erleben“ und „Verhalten“ erklären.",
+    "Sie wissen, was der Begriff „Schule“ oder “Paradigma” in der Psychologie bedeutet. Sie können die verschiedenen Schulen benennen und mittels der zentralen Grundaussagen zum Erleben und Verhalten von Menschen, dem postulierten Menschenbild und dem historischen Kontext voneinander abgrenzen. Sie kennen die Hauptvertreter /Begründer der einzelnen Schulen.",
+    "Sie kennen den Unterschied zwischen wissenschaftlicher Psychologie und Alltagspsychologie."
+  ],
+  "theoretiker": ["Freud", "Watson", "Skinner", "Rogers", "Köhler"],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Dein erster Tag in Nebelbrück. Im Foyer der Polizeiakademie steht eine leere Glasvitrine. Der „Goldene Falke“, der Wanderpokal der Akademie, ist über Nacht verschwunden – am Vorabend der Jahresfeier. Kein Glas ist zerbrochen, kein Schloss aufgebrochen."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Willkommen in der Abteilung für Verhaltensanalyse. Heute hören Sie fünf Ermittler, und jeder erklärt den Fall anders. Das ist kein Zufall: Jeder denkt wie eine andere Schule der Psychologie. Zuerst brauchen wir aber das Fundament."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e01",
+      "term": "Psychologie",
+      "definition": "Die Psychologie ist die Wissenschaft vom Erleben und Verhalten des Menschen. Sie will Erleben und Verhalten beschreiben, erklären, vorhersagen und, wo nötig, verändern.",
+      "beispiel": "Der Pokal fehlt. Die Psychologie fragt nicht „Wo ist er?“, sondern: Was hat jemand getan – und was ging dabei in ihm vor?",
+      "merke": "Psychologie = Erleben + Verhalten.",
+      "praxis": "Logopädie arbeitet immer mit beidem: dem sichtbaren Sprechverhalten und dem Erleben des Patienten."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e02",
+      "term": "Erleben vs. Verhalten",
+      "definition": "Erleben sind innere, subjektive Vorgänge (Gefühle, Gedanken, Motive), die nur die Person selbst direkt wahrnimmt. Verhalten ist alles, was von außen beobachtbar ist (Handlungen, Sprechen, Mimik).",
+      "beispiel": "Pförtner Pfeiffer sah einen Kadetten nachts durchs Foyer schleichen (Verhalten). Warum er schlich, weiß nur der Kadett selbst (Erleben).",
+      "merke": "Erleben = innen, nur selbst zugänglich. Verhalten = außen, beobachtbar.",
+      "praxis": "Beim Stottern ist das Stocken Verhalten, die Angst vor dem nächsten Wort ist Erleben."
+    },
+    {
+      "kind": "mc",
+      "id": "f1-q01",
+      "question": "Welche Beobachtung beschreibt „Erleben“?",
+      "options": [
+        "Der Kadett schlägt die Tür zu.",
+        "Der Kadett läuft schnell durch den Flur.",
+        "Der Kadett schämt sich und fürchtet eine Strafe.",
+        "Der Kadett spricht sehr leise."
+      ],
+      "answer": 2,
+      "explanation": "Scham und Angst sind innere, subjektive Vorgänge. Türschlagen, Rennen und leises Sprechen sind von außen beobachtbares Verhalten."
+    },
+    {
+      "kind": "tf",
+      "id": "f1-q02",
+      "statement": "Das Erleben eines Menschen kann ein Beobachter von außen direkt wahrnehmen.",
+      "answer": false,
+      "explanation": "Erleben ist nur der Person selbst direkt zugänglich. Beobachter sehen Verhalten und schließen daraus höchstens auf das Erleben."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e03",
+      "term": "Wundt (1879)",
+      "definition": "Wilhelm Wundt gründete 1879 in Leipzig das erste Labor für experimentelle Psychologie. Dieses Jahr gilt als Beginn der wissenschaftlichen Psychologie: Bewusstseinsvorgänge wurden erstmals mit experimentellen Methoden untersucht.",
+      "beispiel": "Auch Dr. Vogts Büro ist ein kleines Labor: Messen statt Meinen.",
+      "merke": "Wundt, 1879, Leipzig – das erste Labor."
+    },
+    {
+      "kind": "mc",
+      "id": "f1-q03",
+      "question": "Was gilt als Beginn der wissenschaftlichen Psychologie?",
+      "options": [
+        "Freuds Psychoanalyse in Wien um 1900",
+        "Wundts Labor in Leipzig, 1879",
+        "Watsons behavioristisches Programm, 1913",
+        "Rogers’ Gesprächstherapie in den 1950er Jahren"
+      ],
+      "answer": 1,
+      "explanation": "Die Gründung des ersten psychologischen Labors durch Wundt 1879 in Leipzig markiert den Beginn. Die anderen Ansätze folgten später."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Nun zu den Ermittlern. Merken Sie sich: Jede Schule trägt eine eigene Brille. Gleicher Tatort, gleiche Fakten – aber jede Brille hebt etwas anderes hervor."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e04",
+      "term": "Schule / Paradigma",
+      "definition": "Eine Schule (ein Paradigma) ist ein gemeinsames Grundverständnis von Forschern: Was ist der Gegenstand der Psychologie, wie untersucht man ihn, welches Menschenbild gilt? Schulen unterscheiden sich in Grundaussagen zu Erleben und Verhalten, Menschenbild und historischem Kontext.",
+      "beispiel": "Fünf Ermittler, fünf Brillen, fünf Erklärungen für denselben leeren Glaskasten.",
+      "merke": "Schule = Brille: Sie bestimmt, was man überhaupt sieht."
+    },
+    {
+      "kind": "tf",
+      "id": "f1-q04",
+      "statement": "Die Schulen der Psychologie unterscheiden sich ausschließlich in ihren Messmethoden, nicht in ihrem Menschenbild.",
+      "answer": false,
+      "explanation": "Schulen unterscheiden sich in Grundaussagen, Menschenbild und historischem Kontext. Das Menschenbild ist ein zentrales Abgrenzungsmerkmal."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Konrad Selig",
+      "text": "Der Pokal? Symbolisch! Kadett Tom Lenz’ Vater gewann ihn 1998. Ich vermute einen unbewussten Konflikt mit dem Vater. Tom weiß selbst nicht, warum er so handelt. Fragen wir nach seiner Kindheit."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e05",
+      "term": "Psychoanalyse / Tiefenpsychologie",
+      "definition": "Begründer: Sigmund Freud, Wien um 1900. Menschenbild: triebbestimmt, vom Unbewussten gesteuert; frühe Kindheitserfahrungen prägen das spätere Erleben und Verhalten. Verhalten hat verborgene, unbewusste Motive.",
+      "beispiel": "Dr. Selig sucht Toms Motiv nicht im Verhalten, sondern in verdrängten Konflikten der Kindheit.",
+      "merke": "Freud = Unbewusstes + Kindheit.",
+      "praxis": "Auch in der Logopädie können Hemmungen (z. B. Sprechangst) unbewusste Wurzeln in frühen Erfahrungen haben."
+    },
+    {
+      "kind": "mc",
+      "id": "f1-q05",
+      "question": "Welche Aussage passt zur Psychoanalyse?",
+      "options": [
+        "Verhalten entsteht durch Verstärkung in der Umwelt.",
+        "Der Mensch ist vor allem aktiver Informationsverarbeiter.",
+        "Der Mensch strebt nach Selbstverwirklichung.",
+        "Erleben und Verhalten werden wesentlich vom Unbewussten gesteuert."
+      ],
+      "answer": 3,
+      "explanation": "Die Psychoanalyse sieht den Menschen als triebbestimmt und vom Unbewussten gelenkt. Die anderen Aussagen gehören zu Behaviorismus, Kognitivismus und Humanistischer Psychologie."
+    },
+    {
+      "kind": "story",
+      "speaker": "Oberkommissarin Greta Sommer",
+      "text": "Kindheit? Unbewusstes? Nicht messbar! Ich zähle nur: Toms Chipkarte, die Uhrzeiten, wer wann belohnt oder bestraft wurde. Was ich nicht beobachten kann, existiert für mich nicht."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e06",
+      "term": "Behaviorismus",
+      "definition": "Begründer: John B. Watson (1913, USA), später Skinner. Untersucht wird nur beobachtbares Verhalten, der Mensch gilt als „Black Box“ und durch die Umwelt bestimmt (determiniert). Anspruch: naturwissenschaftliche Objektivität.",
+      "beispiel": "Sommer wertet nur Chipkarten-Protokolle und Reaktionen aus. Toms Gedanken lässt sie bewusst außen vor.",
+      "merke": "Behaviorismus = Reiz → (Black Box) → Reaktion.",
+      "praxis": "Auf Behaviorismus beruhen Verstärkung und Token-Systeme, z. B. Sticker für gelungene Übungen bei Kindern."
+    },
+    {
+      "kind": "mc",
+      "id": "f1-q06",
+      "question": "Warum sprechen Behavioristen von der „Black Box“?",
+      "options": [
+        "Innere Vorgänge werden nicht untersucht, nur Reiz und Reaktion sind beobachtbar.",
+        "Das Unbewusste ist ein dunkler Speicher verdrängter Triebe.",
+        "Das Erleben ist wichtiger als das Verhalten.",
+        "Das Gehirn ist für Lernen unwichtig."
+      ],
+      "answer": 0,
+      "explanation": "Die Black Box steht für das Innere des Menschen, das nicht beobachtbar ist und daher ausgeklammert wird. Das Gehirn wird nicht geleugnet."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Mara Linde",
+      "text": "Ihr redet über Tom, nicht mit ihm. Er ist ein freier Mensch mit eigenen Gründen. Wer ihm zuhört, empathisch und ohne Vorverurteilung, erfährt vielleicht, was in ihm vorgeht."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e07",
+      "term": "Humanistische Psychologie",
+      "definition": "Vertreter: Carl Rogers, Abraham Maslow. Ab den 1950er/60er Jahren „dritte Kraft“, Gegenbewegung zu Psychoanalyse und Behaviorismus. Menschenbild: frei, selbstbestimmt, strebt nach Selbstverwirklichung. Klientenzentriert: Empathie, Echtheit (Kongruenz), bedingungslose Wertschätzung.",
+      "beispiel": "Dr. Linde hört Tom zu, ohne ihn zu bewerten. Sie nimmt sein Erleben ernst.",
+      "merke": "Rogers: Empathie, Echtheit, Wertschätzung.",
+      "praxis": "Wertschätzende, empathische Haltung baut Vertrauen auf, besonders bei Kindern oder Patienten mit Sprechangst."
+    },
+    {
+      "kind": "mc",
+      "id": "f1-q07",
+      "question": "Warum heißt die Humanistische Psychologie „dritte Kraft“?",
+      "options": [
+        "Sie entstand als dritte Schule nach Wundts Labor und Freud.",
+        "Sie löste um 1960 den Kognitivismus ab.",
+        "Sie entstand als Gegenbewegung zu Psychoanalyse und Behaviorismus.",
+        "Sie beruht auf drei Grundbedürfnissen des Menschen."
+      ],
+      "answer": 2,
+      "explanation": "„Dritte Kraft“ meint die Gegenbewegung zu den beiden damals vorherrschenden Kräften: Psychoanalyse und Behaviorismus. Der Name hat nichts mit Bedürfnissen zu tun."
+    },
+    {
+      "kind": "story",
+      "speaker": "Prof. Jonas Ritter",
+      "text": "Mich interessiert eher Herr Pfeiffer. Er hat „einen Dieb“ gesehen, weil er so etwas erwartet hat. Wie verarbeitet das Gehirn solche Informationen? Wahrnehmen, Deuten, Erinnern – darauf kommt es an."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e08",
+      "term": "Kognitive Psychologie (Kognitivismus)",
+      "definition": "„Kognitive Wende“ in den 1950er/60er Jahren: Der Mensch ist ein aktiver Informationsverarbeiter. Untersucht werden Wahrnehmung, Denken, Gedächtnis, Problemlösen. Die „Black Box“ wird geöffnet. Vorläufer: Gestaltpsychologie (Köhler, Einsicht beim Problemlösen).",
+      "beispiel": "Ritter fragt, wie Pfeiffer das Gesehene deutet: Nachts schleichen = Dieb?",
+      "merke": "Kognitiv = Denken und Informationsverarbeitung.",
+      "praxis": "Kognitive Ansätze erklären, wie Kinder Wörter und Sätze verarbeiten und speichern."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e09",
+      "term": "Systemische Sicht",
+      "definition": "Die systemische Sicht betrachtet den Menschen im Kontext seiner Beziehungssysteme (Familie, Team, Schule). Verhalten ist nicht nur Eigenschaft einer Person, sondern Teil zirkulärer Wechselwirkungen zwischen Beteiligten.",
+      "beispiel": "Tom schleicht aus Angst. Die Ausbilder werden strenger, weil geschlichen wird. Das macht Tom noch ängstlicher: ein Kreis.",
+      "merke": "Nicht A → B, sondern A ↔ B.",
+      "praxis": "In der Logopädie werden Eltern und Umfeld in die Therapie einbezogen."
+    },
+    {
+      "kind": "match",
+      "id": "f1-q08",
+      "question": "Ordne zu: Schule ↔ Menschenbild",
+      "pairs": [
+        ["Psychoanalyse", "triebbestimmt, vom Unbewussten gesteuert, frühe Kindheit prägend"],
+        ["Behaviorismus", "durch die Umwelt determiniert, „Black Box“"],
+        ["Humanistische Psychologie", "frei, selbstbestimmt, strebt nach Selbstverwirklichung"],
+        ["Kognitivismus", "aktiver Informationsverarbeiter"],
+        ["Systemische Sicht", "Teil von Beziehungssystemen, zirkuläre Wechselwirkungen"]
+      ]
+    },
+    {
+      "kind": "match",
+      "id": "f1-q09",
+      "question": "Ordne zu: Schule ↔ Begründer bzw. Hauptvertreter",
+      "pairs": [
+        ["Experimentelle Psychologie (erstes Labor)", "Wundt"],
+        ["Psychoanalyse", "Freud"],
+        ["Behaviorismus", "Watson (später Skinner)"],
+        ["Humanistische Psychologie", "Rogers (und Maslow)"],
+        ["Gestaltpsychologie (Vorläufer des Kognitivismus)", "Köhler"]
+      ]
+    },
+    {
+      "kind": "order",
+      "id": "f1-q10",
+      "question": "Bringe in die historische Reihenfolge:",
+      "items": [
+        "Wundt gründet das erste Labor in Leipzig (1879)",
+        "Freud entwickelt die Psychoanalyse in Wien (um 1900)",
+        "Watson begründet den Behaviorismus (1913)",
+        "Humanistische Psychologie als „dritte Kraft“ (1950er/60er)"
+      ],
+      "explanation": "Labor 1879, Psychoanalyse um 1900, Behaviorismus 1913. Danach folgte die Humanistische Psychologie als Gegenbewegung zu beiden."
+    },
+    {
+      "kind": "story",
+      "speaker": "Kai Demir",
+      "text": "Ihr macht es kompliziert! Wer nachts schleicht, ist ein Dieb – das weiß doch jeder, hab ich schon dreimal erlebt. Und „Gleich und gleich gesellt sich gern“, also hängt Tom mit Dieben rum. Alltagspsychologie reicht völlig!"
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e10",
+      "term": "Wissenschaftliche Psychologie vs. Alltagspsychologie",
+      "definition": "Wissenschaftliche Psychologie arbeitet systematisch und überprüfbar: Theorien werden mit Methoden empirisch geprüft (Objektivität, Reliabilität, Validität). Alltagspsychologie beruht auf subjektiver Erfahrung und Einzelfällen und wird nicht systematisch überprüft.",
+      "beispiel": "Kais „Hab ich dreimal erlebt“ ist ein Einzelfall-Eindruck. Eine Studie prüft viele Fälle mit Kontrolle.",
+      "merke": "Alltag = gefühlt, Wissenschaft = geprüft."
+    },
+    {
+      "kind": "evidence",
+      "id": "f1-e11",
+      "term": "Widersprüchliche Alltagsweisheiten & Bestätigungstendenz",
+      "definition": "Alltagsweisheiten widersprechen sich oft („Gleich und gleich gesellt sich gern“ vs. „Gegensätze ziehen sich an“) und passen im Nachhinein immer. Bestätigungstendenz: Man beachtet vor allem, was die eigene Meinung stützt.",
+      "beispiel": "Kai merkt sich die Schleicher, die wirklich Diebe waren, und vergisst die Harmlosen.",
+      "merke": "Sprichwort für alles, geprüft für nichts.",
+      "praxis": "Therapeutische Entscheidungen sollten auf geprüftem Wissen beruhen, nicht auf Bauchgefühl."
+    },
+    {
+      "kind": "tf",
+      "id": "f1-q11",
+      "statement": "Die Sprichwörter „Gleich und gleich gesellt sich gern“ und „Gegensätze ziehen sich an“ zeigen, dass Alltagspsychologie widerspruchsfrei und gut überprüft ist.",
+      "answer": false,
+      "explanation": "Die Sprichwörter widersprechen sich. Alltagswissen ist oft widersprüchlich und nicht systematisch überprüft."
+    },
+    {
+      "kind": "mc",
+      "id": "f1-q12",
+      "question": "Kai sagt: „Wer nachts schleicht, ist ein Dieb. Hab ich schon dreimal erlebt.“ Was kennzeichnet diese Aussage?",
+      "options": [
+        "Sie stützt sich auf Einzelfälle und Bestätigungstendenz.",
+        "Sie wurde über viele Messungen auf Reliabilität geprüft.",
+        "Sie stammt aus einem kontrollierten Experiment.",
+        "Sie wurde mit Validitätsstudien bestätigt."
+      ],
+      "answer": 0,
+      "explanation": "Drei erlebte Fälle sind subjektive Einzelerfahrungen, und wir merken uns vor allem Bestätigendes. Eine wissenschaftliche Prüfung sieht anders aus."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Gut. Bevor Sie Tom befragen, prüfen wir, ob die Theorie sitzt. Verhör, wie in der Prüfung: Erklären, abgrenzen, Beispiele nennen."
+    },
+    {
+      "kind": "open",
+      "id": "f1-q13",
+      "question": "Erklären Sie, womit sich die Psychologie beschäftigt, und erläutern Sie die Begriffe „Erleben“ und „Verhalten“ anhand je eines Beispiels.",
+      "model": [
+        "Psychologie = Wissenschaft vom Erleben und Verhalten des Menschen (beschreiben, erklären, vorhersagen, verändern)",
+        "Erleben = innere, subjektive, nur der Person selbst zugängliche Vorgänge (Gefühle, Gedanken, Motive); Beispiel: Scham, Angst vor Strafe",
+        "Verhalten = von außen beobachtbar (Handlungen, Sprechen, Mimik); Beispiel: nachts durchs Foyer schleichen",
+        "Beginn der wissenschaftlichen Psychologie: Wundt, 1879, Leipzig (erstes Labor)"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f1-q14",
+      "question": "Grenzen Sie Psychoanalyse, Behaviorismus und Humanistische Psychologie anhand von Menschenbild, Begründern und historischem Kontext voneinander ab.",
+      "model": [
+        "Psychoanalyse: Freud, Wien um 1900; triebbestimmt, vom Unbewussten gesteuert, frühe Kindheit prägend",
+        "Behaviorismus: Watson (1913), Skinner, USA; nur beobachtbares Verhalten, Umwelt bestimmt den Menschen, „Black Box“, naturwissenschaftliche Objektivität",
+        "Humanistische Psychologie: Rogers, Maslow; „dritte Kraft“ ab 1950er/60er als Gegenbewegung zu beiden; Mensch frei, selbstbestimmt, Selbstverwirklichung; Empathie, Echtheit, bedingungslose Wertschätzung",
+        "Begriff Schule/Paradigma: gemeinsames Grundverständnis von Gegenstand, Methode und Menschenbild"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f1-q15",
+      "question": "Grenzen Sie wissenschaftliche Psychologie von Alltagspsychologie ab. Nennen Sie ein Beispiel für widersprüchliche Alltagsweisheiten.",
+      "model": [
+        "Wissenschaftlich: systematisch, überprüfbar, Methoden, empirisch geprüfte Theorien, Gütekriterien (Objektivität, Reliabilität, Validität)",
+        "Alltagspsychologie: subjektive Erfahrungen, Einzelfälle, nicht systematisch geprüft, Bestätigungstendenz",
+        "Beispiel: „Gleich und gleich gesellt sich gern“ vs. „Gegensätze ziehen sich an“"
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Kai hat das Protokoll: Toms Karte öffnete um 23:52 Uhr die Werkstatt, nicht den Tresor. Tom schweigt vor Selig und Sommer. Mit Dr. Linde redet er: Er ließ den Pokal am Nachmittag beim Abstauben fallen. Der Fuß bekam einen Riss. Aus Scham und Angst schlich er nachts mit dem Pokal und Leim in die Werkstatt."
+    },
+    {
+      "kind": "deduction",
+      "id": "f1-q16",
+      "question": "Wer hat den Fall gelöst, und wie?",
+      "options": [
+        "Sommer: Das nächtliche Schleichen ist belegtes Verhalten und beweist, dass Tom den Pokal stehlen wollte.",
+        "Selig: Ein unbewusster Vaterkonflikt erklärt den Diebstahl, er ist nur durch Deutung zu erkennen.",
+        "Linde: Gleiches Verhalten (Schleichen) kann ganz verschiedenes Erleben haben. Erst Toms Scham und Angst erklären, dass er den Pokal reparieren wollte.",
+        "Kai: Wer nachts schleicht, ist ein Dieb. Das weiß jeder."
+      ],
+      "answer": 2,
+      "explanation": "Verhalten allein ist mehrdeutig. Nur Toms Erleben (Scham, Angst), das er in einem wertschätzenden Gespräch schilderte, löst den Fall. Dazu muss man Erleben und Verhalten unterscheiden."
+    }
+  ],
+  "epilog": "Der Pokal steht am nächsten Morgen repariert in seiner Vitrine; Tom bekommt eine Verwarnung statt einer Anzeige. Brandt brummt, er habe es von Anfang an gewusst. Dr. Vogt lächelt: „Der Fall zeigt, warum Psychologie beides braucht: genau hinschauen und genau zuhören.“ Deine erste Akte ist geschlossen, willkommen im Team."
+}

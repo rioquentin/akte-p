@@ -1,0 +1,453 @@
+{
+  "id": "fall6",
+  "nr": 6,
+  "title": "Die kleine Zeugin",
+  "tagline": "Eine Fünfjährige sieht alles – und versteht es ganz anders.",
+  "thema": "Entwicklungspsychologie",
+  "erwartungshorizont": [
+    "Sie können die verschiedenen Entwicklungstheorien (behavioristisch, reifungstheoretisch, konstruktivistisch, systemisch/interaktionistisch) beschreiben und diese in den Kontext der Person-Umwelt-Debatte stellen.",
+    "Sie sind in der Lage, die aktuelle Sicht der Entwicklung von den klassischen Überzeugungen (siehe oben) abzugrenzen.",
+    "Sie können einige Beispiele für Entwicklungsaufgaben nennen (es genügen Beispiele für die Lebensabschnitte Kindheit, Jugend u. junges Erwachsenenalter, Erwachsene, Alter) und das Prinzip der Entwicklungsaufgaben erklären.",
+    "Sie wissen, welche Überzeugungen der Theorie der kognitiven Entwicklung von Piaget zugrunde liegen und wie diese sich von der damals herrschenden Vorstellung von Entwicklung abgrenzt.",
+    "Sie können darstellen, wie Piaget sich kognitive Entwicklung vorstellt (Stufenmodell, Schema, Adaptionsmodell).",
+    "Sie wissen um die Besonderheiten des kindlichen Denkens in der präoperationalen Phase (Realismus, Egozentrismus, Artifizialismus, Animismus, Anthropomorphismus) und deren Bedeutung in der Arbeit mit Kindern.",
+    "Sie können den Begriff „Psychomotorik“ anhand von Beispiel erklären (Funktion in beide Richtungen) und die Relevanz für die logopädische Praxis darlegen.",
+    "Sie kennen die verschiedenen Bindungsstile; wissen wie diese ermittelt werden können (Strange-Situation-Test). Beachten Sie dabei, welche ursprünglich und welcher später definiert wurde.",
+    "Sie können darlegen, was die Bindungsstile bedingt (Systemisch gesehen!) und wie sich frühkindliches Bindungsverhalten auf späteres Verhalten auswirkt.",
+    "Sie können den Begriff der Deprivation/ des Hospitalismus erklären."
+  ],
+  "theoretiker": [
+    "Watson",
+    "Piaget",
+    "Havighurst",
+    "Ainsworth"
+  ],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Im Naturkundemuseum Nebelbrück ist am späten Abend „Kuno der Kauz“ verschwunden, die geliebte Holzeule des Hauses. Keine Einbruchsspuren. Die einzige Zeugin: Mia, fünf Jahre alt, die mit ihrer Mutter in der Garderobe auf das Ende der Abendführung wartete."
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Mia sagt: „Der Mond ist dem Mann gefolgt.“ Und: „Kuno hat geweint wie ein Mensch, mit Tränen im Gesicht. Dann war er weg.“ Das Kind lügt, ist schlecht erzogen oder von Natur aus frech. Kinder sind doch kleine Erwachsene, die nur noch weniger wissen!"
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e01",
+      "term": "Entwicklungstheorien und Person-Umwelt-Debatte",
+      "definition": "Person-Umwelt-Debatte: Wer ist an Entwicklung aktiv beteiligt? Reifungstheoretisch/endogenistisch (Gesell): genetisch gesteuerte Reifung, Person und Umwelt passiv. Behavioristisch/exogenistisch (Watson): Die Umwelt formt die passive Person. Konstruktivistisch (Piaget): Die aktive Person konstruiert ihr Wissen selbst, die Umwelt ist passiver Rahmen. Systemisch/interaktionistisch: Person und Umwelt sind beide aktiv und beeinflussen sich wechselseitig.",
+      "beispiel": "Brandt: „Schlecht erzogen!“ (Umwelt, Watson) und „Angeboren frech!“ (Anlage/Reifung). Beides ist einseitig.",
+      "merke": "Montada-Schema (Person × Umwelt): endogenistisch = P passiv/U passiv; exogenistisch = P passiv/U aktiv; konstruktivistisch = P aktiv/U passiv; interaktionistisch = P aktiv/U aktiv."
+    },
+    {
+      "kind": "match",
+      "id": "f6-q01",
+      "question": "Ordne die Entwicklungstheorie ihrer Grundannahme zu:",
+      "pairs": [
+        [
+          "Behavioristisch (Watson)",
+          "Die Umwelt formt die passive Person"
+        ],
+        [
+          "Reifungstheoretisch (Gesell)",
+          "Genetisch gesteuerte Reifung bestimmt den Verlauf (Person und Umwelt passiv)"
+        ],
+        [
+          "Konstruktivistisch (Piaget)",
+          "Die aktive Person konstruiert ihr Wissen selbst, die Umwelt ist passiver Rahmen"
+        ],
+        [
+          "Systemisch/interaktionistisch",
+          "Person und Umwelt sind beide aktiv und beeinflussen sich wechselseitig"
+        ]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e02",
+      "term": "Aktuelle Sicht der Entwicklung",
+      "definition": "Heute gilt: Entwicklung ist lebenslang (Lebensspanne), multidirektional (Gewinne und Verluste), plastisch (veränderbar) und kontextabhängig. Anlage und Umwelt wirken in Wechselwirkung, Verläufe sind interindividuell verschieden. Klassisch galt: Entwicklung endet mit der Jugend, folgt starren, universellen Stufen und wird entweder von der Anlage oder von der Umwelt bestimmt.",
+      "beispiel": "Mia lernt sprechen (Gewinn), Hausmeister Brenner (63) verliert Körperkraft – beide entwickeln sich, nur in verschiedene Richtungen.",
+      "praxis": "Plastizität: Logopädische Therapie wirkt in jedem Alter, vom Kleinkind bis zur Stimmtherapie im Seniorenalter."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q02",
+      "question": "Welche Aussage entspricht der aktuellen Sicht der Entwicklung?",
+      "options": [
+        "Entwicklung dauert ein Leben lang und verläuft multidirektional, mit Gewinnen und Verlusten.",
+        "Mit dem Erwachsenwerden ist die Entwicklung im Wesentlichen abgeschlossen.",
+        "Alle Menschen durchlaufen dieselben starren, universellen Stufen.",
+        "Entweder bestimmen die Gene oder die Umwelt den Verlauf, nie beides."
+      ],
+      "answer": 0,
+      "explanation": "Die anderen Antworten sind klassische Überzeugungen. Heute: Lebensspanne, multidirektional, plastisch, Anlage und Umwelt in Wechselwirkung."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e03",
+      "term": "Piagets Grundüberzeugungen",
+      "definition": "Das Kind ist aktiver Konstrukteur seines Wissens und erkundet die Welt selbst. Kindliches Denken ist qualitativ anders als das Erwachsener, nicht nur „weniger“. Abgrenzung: Damals galt das Kind als kleiner Erwachsener und passiver Empfänger, dessen Wissen nur quantitativ zunimmt.",
+      "beispiel": "Brandts „kleiner Erwachsener mit weniger Wissen“ ist genau das überholte Bild.",
+      "merke": "Anders, nicht weniger.",
+      "praxis": "Kindliche Äußerungen als Denkweise ernst nehmen, nicht als Fehler korrigieren."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q03",
+      "question": "Wie grenzt sich Piaget von der damals herrschenden Vorstellung ab?",
+      "options": [
+        "Kinder denken qualitativ anders als Erwachsene und konstruieren ihr Wissen aktiv.",
+        "Kinder sind leere Gefäße, die Erwachsene Schritt für Schritt füllen.",
+        "Kinder denken wie Erwachsene, nur mit weniger Wissen.",
+        "Kindliche Entwicklung ist reine Reifung ohne eigenes Zutun des Kindes."
+      ],
+      "answer": 0,
+      "explanation": "Die übrigen Antworten beschreiben passive oder rein quantitative Vorstellungen. Piaget: aktives Kind, qualitativ andere Denkweise."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e04",
+      "term": "Piagets Stufenmodell",
+      "definition": "Kognitive Entwicklung verläuft in Stufen mit qualitativ neuer Denkweise: sensomotorisch (0–2 Jahre), präoperational (2–7), konkret-operational (7–11/12), formal-operational (ab 11/12). Die Reihenfolge ist fest.",
+      "beispiel": "Mia ist fünf: Sie steckt mitten in der präoperationalen Stufe.",
+      "merke": "S – P – K – F: sensomotorisch, präoperational, konkret, formal."
+    },
+    {
+      "kind": "order",
+      "id": "f6-q04",
+      "question": "Bringe Piagets Stufen in die richtige Reihenfolge:",
+      "items": [
+        "Sensomotorisch (0–2 Jahre)",
+        "Präoperational (2–7 Jahre)",
+        "Konkret-operational (7–11/12 Jahre)",
+        "Formal-operational (ab 11/12 Jahren)"
+      ],
+      "explanation": "Erst Handeln und Sinne, dann anschauliches Denken, dann logisches Denken an Konkretem, zuletzt abstraktes Denken."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e05",
+      "term": "Schema, Adaptation und Äquilibration",
+      "definition": "Schema: gedankliche Struktur, mit der das Kind Erfahrungen ordnet. Adaptation (Anpassung) = Assimilation (Neues in ein bestehendes Schema einordnen) + Akkommodation (Schema an Neues anpassen). Äquilibration: Streben nach Gleichgewicht; Ungleichgewicht treibt die Entwicklung voran.",
+      "beispiel": "Mia nennt einen Fuchs „Hund“ (Assimilation). Lernt sie „Fuchs“, entsteht ein neues Schema (Akkommodation).",
+      "merke": "Assimilation: Das Neue wird ans Schema angepasst. Akkommodation: Das Schema wird ans Neue angepasst."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q05",
+      "question": "Mia hat ein Schema „Hund“. Sie sieht ein Reh und ruft „Hund!“. Dann erfährt sie „Das ist ein Reh“ und legt ein neues Schema an. Welche Vorgänge sind das?",
+      "options": [
+        "Erst Assimilation, dann Akkommodation",
+        "Erst Akkommodation, dann Assimilation",
+        "Zweimal Assimilation",
+        "Zweimal Akkommodation"
+      ],
+      "answer": 0,
+      "explanation": "Das Reh wird in das vorhandene Schema gepresst (Assimilation). Das Schema muss dann erweitert oder neu gebildet werden (Akkommodation)."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Otto, Mia lügt nicht. Sie sagt: „Ich hatte die Augen zu, da konnte der Mann mich nicht sehen.“ Und: „Herr Brenner hat den Regen im Saal gemacht.“ Und: „Mein Traum war echt, der war hier im Zimmer.“ Das ist präoperationales Denken. Schauen wir uns seine Merkmale an."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e06",
+      "term": "Egozentrismus und Realismus",
+      "definition": "Egozentrismus: Das Kind kann die Perspektive anderer nicht übernehmen und glaubt, alle sähen die Welt wie es selbst (Drei-Berge-Versuch: Es nennt die eigene Ansicht statt der einer gegenübersitzenden Puppe). Realismus: Psychisches wie Träume, Gedanken oder Namen gilt als real und äußerlich vorhanden.",
+      "beispiel": "„Augen zu, der Mann sieht mich nicht“ = Egozentrismus. „Mein Traum war hier im Zimmer“ = Realismus.",
+      "merke": "Egozentrismus = „Was ich sehe, siehst du auch.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e07",
+      "term": "Animismus und Anthropomorphismus",
+      "definition": "Animismus (Beseelung): Unbelebte Dinge gelten als lebendig, mit Bewusstsein, Willen und Absichten. Anthropomorphismus (Vermenschlichung): Dingen und Tieren werden menschliche Gestalt, Merkmale und menschliches Verhalten zugeschrieben. Abgrenzung: Animismus = „es lebt und will etwas“, Anthropomorphismus = „es ist wie ein Mensch“.",
+      "beispiel": "„Der Mond ist dem Mann gefolgt“ = Animismus. „Kuno hat geweint wie ein Mensch, mit Tränen im Gesicht“ = Anthropomorphismus.",
+      "praxis": "Handpuppen nutzen: Die Puppe „hat“ Probleme mit dem „s“, das Kind hilft ihr."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e08",
+      "term": "Artifizialismus",
+      "definition": "Das Kind glaubt, Naturerscheinungen und Dinge seien von Menschen gemacht worden, etwa Regen, Berge, Seen oder die Sonne.",
+      "beispiel": "„Herr Brenner hat den Regen im Saal gemacht.“",
+      "merke": "Artifizialismus: Artefakt, vom Menschen gemacht."
+    },
+    {
+      "kind": "match",
+      "id": "f6-q06",
+      "question": "Ordne Mias Aussagen dem Merkmal des präoperationalen Denkens zu:",
+      "pairs": [
+        [
+          "Egozentrismus",
+          "„Ich hab die Augen zu, der Mann sieht mich nicht.“"
+        ],
+        [
+          "Realismus",
+          "„Mein Traum war echt, der war hier im Zimmer.“"
+        ],
+        [
+          "Animismus",
+          "„Der Mond ist dem Mann gefolgt.“"
+        ],
+        [
+          "Anthropomorphismus",
+          "„Kuno hat geweint wie ein Mensch, mit Tränen im Gesicht.“"
+        ],
+        [
+          "Artifizialismus",
+          "„Herr Brenner hat den Regen im Saal gemacht.“"
+        ]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e09",
+      "term": "Bedeutung für die Arbeit mit Kindern",
+      "definition": "Kindgerecht erklären: einfach, konkret, bildhaft. Die Perspektive des Kindes ernst nehmen. Animismus spielerisch nutzen, z. B. mit Handpuppen. Äußerungen nicht als „Lügen“ werten, sondern als Ausdruck der Entwicklungsstufe verstehen und nach dem Gemeinten fragen.",
+      "beispiel": "Vogt fragt Mia mit einer Eulen-Handpuppe: „Was hat Kuno dir erzählt?“ – und Mia berichtet mehr als bei Brandts Verhör.",
+      "praxis": "Logopädie: Bei Kindern Aufgaben als Spiel und Geschichte verpacken, Erklärungen kindgerecht halten."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q07",
+      "question": "Brandt will Mia ermahnen: „Sag endlich die Wahrheit!“ Welche Reaktion ist entwicklungspsychologisch angemessen?",
+      "options": [
+        "Mias Aussagen als kindliche Denkweise ernst nehmen und kindgerecht nachfragen, was sie gesehen hat.",
+        "Ihr streng erklären, dass der Mond nicht lebt, sonst gilt die Aussage nicht.",
+        "Die Aussage verwerfen, weil Kinder unter sieben Jahren grundsätzlich lügen.",
+        "Dieselbe Frage mehrfach in strengem Ton stellen, bis die Antwort „vernünftig“ klingt."
+      ],
+      "answer": 0,
+      "explanation": "Animistische oder realistische Äußerungen sind keine Lügen. Kindgerecht nachfragen und das Gemeinte entschlüsseln."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Übersetzt: Der „Mond“ war ein rundes Licht, das dem Mann folgte – eine Fahrradlampe. „Regen im Saal“: Das Dach tropft. „Kuno weint“: Wasser läuft über sein Holzgesicht. Mia sah nur Füße: Clogs mit gelben Streifen. Aber seht sie euch an: Sie zieht die Schultern hoch und flüstert nur noch."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e10",
+      "term": "Psychomotorik",
+      "definition": "Psyche und Motorik bilden eine Einheit und beeinflussen sich in beide Richtungen. Psyche → Motorik: Angst führt zu angespannter Haltung, flacher Atmung, leiser, gepresster Stimme. Motorik → Psyche: Bewegungserfolge, aufrechte Haltung und Entspannung stärken Selbstwert und Stimmung.",
+      "beispiel": "Mia flüstert mit hochgezogenen Schultern. Nach einem Pustespiel mit Federn atmet sie tiefer, spricht lauter und lacht.",
+      "praxis": "Logopädie: Atmung, Körperspannung, Stimme und Mundmotorik hängen zusammen. Sprechen ist ein motorischer Akt, daher ganzheitliche Therapie."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q08",
+      "question": "Welches Beispiel zeigt die Richtung Motorik → Psyche?",
+      "options": [
+        "Ein Kind balanciert erfolgreich über einen Balken und fühlt sich danach stolz und mutig.",
+        "Vor dem Vortrag zittern einer Schülerin die Hände.",
+        "Aus Angst atmet ein Kind flach und spricht nur gepresst.",
+        "Vor Wut ballt ein Junge die Fäuste."
+      ],
+      "answer": 0,
+      "explanation": "Hier wirkt die Bewegung auf Selbstwert und Stimmung. Die anderen drei Beispiele zeigen Psyche → Motorik."
+    },
+    {
+      "kind": "tf",
+      "id": "f6-q09",
+      "statement": "Weil Sprechen ein motorischer Akt ist, gehören Atmung, Körperspannung und Mundmotorik zur logopädischen Arbeit.",
+      "answer": true,
+      "explanation": "Stimme und Sprechen hängen von Atmung, Spannung und feiner Mundmotorik ab. Darum arbeitet die Logopädie ganzheitlich."
+    },
+    {
+      "kind": "story",
+      "text": "Mutter Hanna muss kurz unterschreiben und geht. Mia weint, wird aber bei der Rückkehr gleich getröstet und spielt weiter. Baby Noah (14 Monate) dagegen schaut weg, als die Mutter zurückkommt. Vogt: „Nur Momentaufnahmen, keine Diagnose. Aber ein Lehrbuchbeispiel für Bindung.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e11",
+      "term": "Bindungsstile und Fremde-Situation-Test",
+      "definition": "Bindung (Bowlby, Ainsworth): emotionales Band zwischen Kind und Bezugsperson. Ermittlung: Fremde-Situation-Test (Strange-Situation-Test, ca. 12–18 Monate) mit Episoden von Trennung von der Mutter, fremder Person und Wiedervereinigung. Beobachtet wird v. a. das Verhalten bei der Wiedervereinigung. Ainsworth: sicher (B), unsicher-vermeidend (A), unsicher-ambivalent (C).",
+      "beispiel": "Mia sucht bei der Rückkehr Nähe und beruhigt sich schnell – passt zum sicheren Stil. Noah wendet sich ab – erinnert an den vermeidenden Stil.",
+      "merke": "A = Abstand (vermeidend), B = Bestens (sicher), C = Clinging (klammernd, ambivalent)."
+    },
+    {
+      "kind": "order",
+      "id": "f6-q10",
+      "question": "Bringe die Episoden des Fremde-Situation-Tests (vereinfacht) in die richtige Reihenfolge:",
+      "items": [
+        "Mutter und Kind erkunden den Raum",
+        "Eine fremde Person kommt hinzu",
+        "Die Mutter verlässt den Raum (Trennung)",
+        "Die Mutter kehrt zurück (Wiedervereinigung)"
+      ],
+      "explanation": "Tatsächlich gibt es acht Episoden mit zwei Trennungen. Entscheidend ist das Verhalten des Kindes bei der Wiedervereinigung."
+    },
+    {
+      "kind": "match",
+      "id": "f6-q11",
+      "question": "Ordne den Bindungsstil dem typischen Verhalten bei der Wiedervereinigung zu:",
+      "pairs": [
+        [
+          "Sicher (B)",
+          "Sucht Nähe, lässt sich schnell trösten, spielt dann weiter"
+        ],
+        [
+          "Unsicher-vermeidend (A)",
+          "Meidet die Mutter, wendet sich ab, wirkt kaum belastet"
+        ],
+        [
+          "Unsicher-ambivalent (C)",
+          "Sucht Nähe, klammert, bleibt aber wütend und lässt sich schwer trösten"
+        ],
+        [
+          "Desorganisiert/desorientiert (D)",
+          "Widersprüchliches, wirres Verhalten, z. B. Erstarren oder Annähern und Weglaufen"
+        ]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e12",
+      "term": "Bindungsstile: ursprünglich vs. später ergänzt",
+      "definition": "Ursprünglich (Ainsworth): drei Stile – sicher (B), unsicher-vermeidend (A), unsicher-ambivalent (C). Später ergänzt: desorganisiert/desorientiert (D) durch Main & Solomon (1986/1990), weil manche Kinder in keines der drei Muster passten und widersprüchliches Verhalten zeigten.",
+      "merke": "Ainsworth: A, B, C. Main & Solomon: D kommt später dazu."
+    },
+    {
+      "kind": "tf",
+      "id": "f6-q12",
+      "statement": "Der desorganisierte Bindungsstil (D) gehörte schon zu Ainsworths ursprünglicher Einteilung.",
+      "answer": false,
+      "explanation": "Ainsworth beschrieb A, B und C. Den Stil D ergänzten Main & Solomon später (1986/1990)."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e13",
+      "term": "Was Bindung bedingt – systemisch gesehen",
+      "definition": "Wichtig ist die Feinfühligkeit der Bezugsperson (Signale wahrnehmen, richtig deuten, prompt und angemessen reagieren). Doch auch Temperament des Kindes, wechselseitige Interaktion, Familiensystem und Belastungen wirken zirkulär. Folgen: inneres Arbeitsmodell, Beziehungsverhalten, Emotionsregulation, Exploration, Selbstwert – als Tendenzen, nicht festgelegt, veränderbar.",
+      "beispiel": "Noah ist ein sensibles Baby, Vater Jonas arbeitet nachts, Mutter Hanna ist erschöpft. Es gibt keinen „Schuldigen“, sondern ein System.",
+      "praxis": "Logopädie: Eltern in die Therapie einbeziehen und stärken, die Beziehung zum Kind ist Teil der Förderung."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q13",
+      "question": "Welche Erklärung der Bindungsqualität ist systemisch gedacht?",
+      "options": [
+        "Sie entsteht im Zusammenspiel von Feinfühligkeit, kindlichem Temperament, Familiensystem und Belastungen.",
+        "Allein die Mutter ist verantwortlich, sie hat „versagt“ oder „gut erzogen“.",
+        "Der Bindungsstil ist genetisch festgelegt und lässt sich nie verändern.",
+        "Allein das Temperament des Kindes entscheidet."
+      ],
+      "answer": 0,
+      "explanation": "Systemisch heißt zirkulär und wechselseitig: kein einzelner Faktor, keine einseitige Schuld. Bindungsstile sind Tendenzen und veränderbar."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e14",
+      "term": "Entwicklungsaufgaben (Havighurst)",
+      "definition": "Aufgaben, die in bestimmten Lebensabschnitten entstehen – aus biologischer Reifung, gesellschaftlichen Erwartungen und individuellen Zielen/Werten. Gelingt die Bewältigung: Zufriedenheit und Erfolg bei späteren Aufgaben. Scheitern: Unzufriedenheit, gesellschaftliche Missbilligung, Schwierigkeiten bei späteren Aufgaben.",
+      "beispiel": "Kindheit: Laufen, Sprechen, Lesen/Schreiben, Geschlechtsrolle (Mia). Jugend/junges Erwachsenenalter: Ablösung, Identität, Berufswahl, Partnerschaft (Cousine Jule, 17). Erwachsene: Kinder großziehen, Beruf, Verantwortung (Hanna). Alter: Ruhestand, nachlassende Kräfte, Tod des Partners akzeptieren (Brenner).",
+      "praxis": "Sprechenlernen ist eine Entwicklungsaufgabe der Kindheit; Logopädie unterstützt sie."
+    },
+    {
+      "kind": "match",
+      "id": "f6-q14",
+      "question": "Ordne jedem Lebensabschnitt eine typische Entwicklungsaufgabe zu:",
+      "pairs": [
+        [
+          "Kindheit (Mia)",
+          "Sprechen lernen"
+        ],
+        [
+          "Jugend/junges Erwachsenenalter (Jule)",
+          "Berufswahl und Ablösung von den Eltern"
+        ],
+        [
+          "Erwachsene (Hanna)",
+          "Kinder großziehen, Beruf und Familie vereinbaren"
+        ],
+        [
+          "Alter (Brenner)",
+          "Ruhestand und nachlassende Kräfte annehmen"
+        ]
+      ]
+    },
+    {
+      "kind": "tf",
+      "id": "f6-q15",
+      "statement": "Entwicklungsaufgaben entstehen nach Havighurst allein aus der biologischen Reifung.",
+      "answer": false,
+      "explanation": "Sie entstehen aus biologischer Reifung, gesellschaftlichen Erwartungen und individuellen Zielen/Werten. Erfolg erleichtert spätere Aufgaben, Scheitern erschwert sie."
+    },
+    {
+      "kind": "evidence",
+      "id": "f6-e15",
+      "term": "Deprivation und Hospitalismus",
+      "definition": "Deprivation: Mangel an emotionaler Zuwendung, Reizen und Bindung. Hospitalismus (René Spitz): Folgen längerer Deprivation bei Heim- oder Klinikkindern: Entwicklungsverzögerung, Sprachentwicklungsverzögerung, Apathie, Stereotypien wie Schaukeln, erhöhte Krankheitsanfälligkeit.",
+      "beispiel": "Kai findet im Museum eine Fotoausstellung über Kinderheime der Nachkriegszeit: teilnahmslose Babys, ein Kind schaukelt. Mia dagegen erlebt Zuwendung und Anregung.",
+      "praxis": "Logopädie: Ohne Zuwendung und Dialog fehlt der Sprachanreiz, die Sprachentwicklung verzögert sich."
+    },
+    {
+      "kind": "mc",
+      "id": "f6-q16",
+      "question": "Ein Kleinkind im Heim schaukelt stundenlang, reagiert kaum auf Ansprache und spricht spät. Was liegt am ehesten vor?",
+      "options": [
+        "Hospitalismus als Folge von Deprivation",
+        "Ein unsicher-ambivalenter Bindungsstil (C)",
+        "Egozentrismus der präoperationalen Stufe",
+        "Normale Akkommodation"
+      ],
+      "answer": 0,
+      "explanation": "Mangel an Zuwendung und Reizen führt zu Apathie, Stereotypien und Sprachentwicklungsverzögerung: Hospitalismus (Spitz)."
+    },
+    {
+      "kind": "open",
+      "id": "f6-q17",
+      "question": "Beschreiben Sie die vier Entwicklungstheorien (behavioristisch, reifungstheoretisch, konstruktivistisch, systemisch/interaktionistisch), stellen Sie sie in den Kontext der Person-Umwelt-Debatte und grenzen Sie die aktuelle Sicht von den klassischen Überzeugungen ab.",
+      "model": [
+        "Behavioristisch/exogenistisch (Watson): Umwelt (aktiv) formt die passive Person.",
+        "Reifungstheoretisch/endogenistisch (Gesell): genetisch gesteuerte Reifung; Person und Umwelt passiv.",
+        "Konstruktivistisch (Piaget): aktive Person konstruiert ihr Wissen selbst; Umwelt passiver Rahmen.",
+        "Systemisch/interaktionistisch: Person und Umwelt sind beide aktiv und beeinflussen sich wechselseitig.",
+        "Person-Umwelt-Debatte, Schema nach Montada: Person aktiv/passiv × Umwelt aktiv/passiv (endogenistisch P–/U–, exogenistisch P–/U+, konstruktivistisch P+/U–, interaktionistisch P+/U+).",
+        "Aktuell: lebenslang, multidirektional, plastisch, kontextabhängig, Anlage UND Umwelt, interindividuell verschieden, keine starren universellen Stufen."
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f6-q18",
+      "question": "Erklären Sie Piagets Theorie der kognitiven Entwicklung (Grundüberzeugungen, Stufen, Schema, Adaptation) und stellen Sie die Besonderheiten des präoperationalen Denkens anhand von Beispielen dar. Welche Bedeutung hat das für die Arbeit mit Kindern?",
+      "model": [
+        "Kind als aktiver Konstrukteur seines Wissens; Denken qualitativ anders, nicht nur „weniger“ (statt kleiner Erwachsener/passiver Empfänger).",
+        "Stufen: sensomotorisch 0–2, präoperational 2–7, konkret-operational 7–11/12, formal-operational ab 11/12.",
+        "Schema; Adaptation = Assimilation (Neues ins Schema einordnen) + Akkommodation (Schema anpassen); Äquilibration.",
+        "Präoperational: Egozentrismus (Augen zu = unsichtbar; Drei-Berge-Versuch), Realismus (Traum ist real im Zimmer), Animismus (Mond folgt dem Mann), Anthropomorphismus (Eule weint wie ein Mensch), Artifizialismus (Regen wurde gemacht).",
+        "Praxis: kindgerecht erklären, Perspektive ernst nehmen, Handpuppen nutzen, nicht als Lügen werten."
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f6-q19",
+      "question": "Stellen Sie die Bindungsstile dar, erklären Sie, wie sie ermittelt werden und welcher ursprünglich bzw. später definiert wurde. Was bedingt die Bindung systemisch gesehen und wie wirkt frühe Bindung später?",
+      "model": [
+        "Fremde-Situation-Test (ca. 12–18 Monate): Trennung, Fremde, Wiedervereinigung; beobachtet wird v. a. das Verhalten bei der Wiedervereinigung.",
+        "Ursprünglich Ainsworth: sicher (B), unsicher-vermeidend (A), unsicher-ambivalent (C).",
+        "Später ergänzt: desorganisiert/desorientiert (D), Main & Solomon 1986/1990.",
+        "Bedingungen: Feinfühligkeit der Bezugsperson, aber auch Temperament, Interaktion, Familiensystem, Belastungen (zirkulär, nicht nur „Schuld der Mutter“).",
+        "Auswirkungen: inneres Arbeitsmodell, Beziehungsverhalten, Emotionsregulation, Exploration, Selbstwert – Tendenzen, nicht determiniert, veränderbar."
+      ]
+    },
+    {
+      "kind": "deduction",
+      "id": "f6-q20",
+      "question": "Drei Personen hatten Zugang: Hausmeister Brenner (Clogs mit gelben Streifen, Lastenrad mit rundem Licht), Nachtwächter Pohl (schwarze Stiefel, zu Fuß) und Kurator Dr. Salm (Lederschuhe, Auto). Wer nahm Kuno mit – und was bedeutet Mias Aussage?",
+      "options": [
+        "Brenner rettete Kuno vor dem tropfenden Dach. Mias „Mond“, „Regen“ und „Weinen“ sind kindlich kodierte Beobachtungen (Fahrradlicht, Leck, Wasser).",
+        "Pohl: Der „Mond“ bedeutet, er ging im Mondlicht zu Fuß davon und stahl die Eule.",
+        "Salm: Kinder unter sieben Jahren lügen, daher sagt der Bauch, der Kurator war es.",
+        "Niemand: Kuno ist selbst weggegangen, denn Mia sagte es genau so."
+      ],
+      "answer": 0,
+      "explanation": "Animismus, Anthropomorphismus und Artifizialismus entschlüsseln: Fahrradlampe, tropfendes Dach, Wasser im Gesicht. Die Clogs mit gelben Streifen passen nur zu Brenner. Keine Lüge, nur kindliches Denken."
+    }
+  ],
+  "epilog": "Kuno kehrt restauriert und trocken ins Museum zurück. Brenner hatte im Sturm schnell gehandelt und vergessen, den Eintrag ins Logbuch zu machen. Das Dach wird repariert, und im Frühling geht er in den Ruhestand. Brandt überreicht Mia einen selbstgebastelten Ermittlerausweis und gibt zu: Manchmal ist der Mond wirklich eine Fahrradlampe."
+}

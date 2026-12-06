@@ -1,0 +1,452 @@
+{
+  "id": "fall9",
+  "nr": 9,
+  "title": "Die Sonderkommission",
+  "tagline": "Sieben Ermittler, ein Konsens und ein Fehler, den alle teilen.",
+  "thema": "Gruppen, Konformität, Gehorsam und sozialer Vergleich",
+  "erwartungshorizont": [
+    "Sie können die Faktoren, die eine Gruppe definieren, erläutern und diskutieren.",
+    "Sie können die Begriffe „primäre“ / „sekundäre“ und „formelle“ / „informelle“ Gruppe unterscheiden und am Beispiel erklären.",
+    "Sie kennen die Phasen der Gruppenbildung, die Rollen in Gruppen und deren Beziehungen (Dynamik).",
+    "Sie wissen um die Voraussetzungen der Entstehung von Gruppenkohäsion und kennen deren Vor- und Nachteile (z. B. Konvergenztendenz, mit beiden Erklärungen). Wie kann man die Nachteile verhindern?",
+    "Asch: Konformitätsexperiment (Linienlängen) – Ergebnisse und Erklärung (v. a. normativer Einfluss).",
+    "Sie können das Experiment von Milgram zu Gehorsam und Autorität darstellen und die Ergebnisse einordnen.",
+    "Sie kennen die besprochenen Theorien von Festinger, wissen wie Dissonanz entsteht und welche Möglichkeiten der Reduktion zur Verfügung stehen.",
+    "Sie können die Theorie des sozialen Vergleichs erklären und kennen die Auswirkungen auf das Selbst."
+  ],
+  "theoretiker": [
+    "Asch",
+    "Milgram",
+    "Festinger"
+  ],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Nebelbrück, Montag früh. Sieben gefälschte „Anselm Rabes“ sind in Museen und Sammlungen aufgetaucht. Kriminalrat Mattis Kron gründet die Sonderkommission „Falter“: sieben Köpfe, ein Raum, ein Auftrag. Otto Brandt strahlt: „Endlich ein richtiges Team!“ Dr. Vogt notiert nur: „Ob das schon eine Gruppe ist, müssen wir erst prüfen.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e01",
+      "term": "Gruppe (definierende Faktoren)",
+      "definition": "Eine Gruppe besteht aus mindestens 2–3 Personen, die über längere Zeit direkt miteinander interagieren. Typisch sind gemeinsame Ziele und Interessen, ein Wir-Gefühl, gemeinsame Normen und Werte, eine Rollen- und Statusverteilung sowie Abgrenzung nach außen.",
+      "beispiel": "Die Soko „Falter“ erfüllt alles: Ziel, tägliche Zusammenarbeit, Rollen, eigener Jargon. Wartende an der Bushaltestelle vor dem Präsidium sind keine Gruppe: nur zufällig am selben Ort.",
+      "merke": "Ziel – Kontakt – Wir – Normen – Rollen – Grenze.",
+      "praxis": "Eine Therapiegruppe für Kinder mit Stottern wird erst durch Wir-Gefühl und gemeinsame Regeln zur Gruppe. Das nutzt man gezielt."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q01",
+      "question": "Zwölf Menschen warten an der Haltestelle auf den Bus. Warum sind sie nach den Gruppenkriterien keine Gruppe?",
+      "options": [
+        "Es sind zu viele Personen für eine Gruppe.",
+        "Es fehlen längere direkte Interaktion, gemeinsame Ziele, Wir-Gefühl, Normen und Rollen.",
+        "Sie kennen sich nicht mit Namen.",
+        "Sie sind nicht freiwillig dort."
+      ],
+      "answer": 1,
+      "explanation": "Entscheidend sind Interaktion über längere Zeit, gemeinsame Ziele, Wir-Gefühl, Normen und Rollen. Namenskenntnis oder Freiwilligkeit sind keine Kriterien."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e02",
+      "term": "Primäre und sekundäre Gruppe",
+      "definition": "Primäre Gruppen sind klein, eng und emotional; persönliche Beziehungen prägen die Sozialisation (Familie, Freunde). Sekundäre Gruppen sind größer, zweckorientiert und sachlich; man ist wegen einer Aufgabe zusammen (Arbeitsteam, Verein).",
+      "beispiel": "Familie Moll am Sonntagstisch = primär. Das Team eines Auktionshauses, das gemeinsam Kataloge erstellt = sekundär.",
+      "merke": "Primär = Herz, sekundär = Zweck.",
+      "praxis": "Die Familie als primäre Gruppe prägt den frühen Spracherwerb. Darum bezieht man Eltern in die Therapie ein."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e03",
+      "term": "Formelle und informelle Gruppe",
+      "definition": "Formelle Gruppen werden offiziell gebildet; Ziele, Struktur und Rollen sind von außen festgelegt (Schulklasse, Abteilung). Informelle Gruppen entstehen spontan aus Sympathie, ohne offiziellen Auftrag (Clique innerhalb der Klasse).",
+      "beispiel": "Die Soko wurde per Dienstanweisung gegründet = formell. Die „Freitagsrunde“ aus Brandt, Kai und Jule, die abends Pizza teilt, entstand aus Sympathie = informell.",
+      "merke": "Formell = von oben angeordnet, informell = von unten gewachsen. Beides lässt sich mit primär/sekundär kombinieren."
+    },
+    {
+      "kind": "match",
+      "id": "f9-q02",
+      "question": "Ordne zu: Gruppenart und passendes Beispiel aus Nebelbrück.",
+      "pairs": [
+        [
+          "Primäre Gruppe",
+          "Familie Moll beim Sonntagsessen"
+        ],
+        [
+          "Sekundäre Gruppe",
+          "Belegschaft des Auktionshauses, zweckorientiert"
+        ],
+        [
+          "Formelle Gruppe",
+          "Per Dienstanweisung gegründete Soko „Falter“"
+        ],
+        [
+          "Informelle Gruppe",
+          "Freitagsrunde, aus Sympathie entstanden"
+        ]
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Woche eins: Man tastet sich ab. Wer führt? Wer darf was sagen? Woche zwei: Kron und Kai streiten über die Methode, Brandt schmollt. Dann einigt man sich: Briefing um 8 Uhr, keine Alleingänge. Ab Woche vier läuft die Soko wie geschmiert. Dr. Vogt lächelt: „Wie im Lehrbuch.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e04",
+      "term": "Phasen der Gruppenbildung (Tuckman)",
+      "definition": "Forming: Orientierung, Kennenlernen. Storming: Konflikte, Machtkämpfe. Norming: Regeln und Normen entstehen, der Zusammenhalt wächst. Performing: Die Gruppe ist arbeitsfähig und bringt Leistung. Später ergänzt: Adjourning, die Auflösung der Gruppe.",
+      "beispiel": "Woche 1 = Forming, Woche 2 = Storming (Kron gegen Kai), dann Norming (Briefing-Regeln), ab Woche 4 Performing.",
+      "merke": "Fremd – Streit – Normen – Power.",
+      "praxis": "Bei neuen Therapiegruppen ist zu Beginn Orientierung nötig, Konflikte sind normal und kein Zeichen von Scheitern."
+    },
+    {
+      "kind": "order",
+      "id": "f9-q03",
+      "question": "Bringe die Phasen der Gruppenbildung nach Tuckman in die richtige Reihenfolge.",
+      "items": [
+        "Forming: Orientierung und Kennenlernen",
+        "Storming: Konflikte und Machtkämpfe",
+        "Norming: Regeln und Zusammenhalt",
+        "Performing: Arbeitsfähigkeit und Leistung",
+        "Adjourning: Auflösung der Gruppe"
+      ],
+      "explanation": "Erst orientiert man sich, dann wird gestritten, dann entstehen Normen, dann wird geleistet. Am Ende kann sich die Gruppe auflösen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e05",
+      "term": "Rollen und Rangdynamik (Schindler)",
+      "definition": "Alpha: Anführer, vertritt die Gruppe. Beta: Experte und Berater. Gamma: Mitläufer, die Mehrheit, folgt Alpha. Omega: Außenseiter in Opposition zu Alpha, oft Sündenbock. G: der äußere Gegner, gegen den sich die Gruppe ausrichtet. Die Rollen beeinflussen sich wechselseitig.",
+      "beispiel": "Kron = Alpha, Prof. Eich (Kunstexperte) = Beta, Brandt = Gamma, Tilo Hahn (der ewige Zweifler) = Omega, die Fälscherbande = G. Wird Kron unsicher, wächst Eichs Einfluss.",
+      "merke": "Alpha führt, Beta weiß, Gamma folgt, Omega widerspricht, G steht draußen.",
+      "praxis": "In Therapiegruppen mit Kindern fällt ein Kind schnell in die Omega-Rolle. Die Leitung sollte Rollen beobachten und gegensteuern."
+    },
+    {
+      "kind": "match",
+      "id": "f9-q04",
+      "question": "Ordne die Rollen der Soko ihrer Beschreibung zu.",
+      "pairs": [
+        [
+          "Alpha (Kron)",
+          "Führer der Gruppe"
+        ],
+        [
+          "Beta (Prof. Eich)",
+          "Experte und Berater"
+        ],
+        [
+          "Gamma (Brandt)",
+          "Mitläufer, Mehrheit der Gruppe"
+        ],
+        [
+          "Omega (Hahn)",
+          "Außenseiter in Opposition zu Alpha, oft Sündenbock"
+        ],
+        [
+          "G (Fälscherbande)",
+          "Äußerer Gegner, gegen den sich die Gruppe ausrichtet"
+        ]
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Nach sechs Wochen ist die Soko ein Herz und eine Seele: Logo, Insiderwitze, Pizza am Freitag. Die Presse verspottet die „Falter-Truppe“, das LKA bildet eine Konkurrenz-Soko. Das schweißt zusammen. An der Tafel steht eine Theorie: Galerist Baron von Kessel steckt dahinter. Alle nicken. Auch Tilo Hahn. Aber er presst die Lippen zusammen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e06",
+      "term": "Gruppenkohäsion: Voraussetzungen und Vorteile",
+      "definition": "Kohäsion ist der Zusammenhalt einer Gruppe. Voraussetzungen: gemeinsame Ziele, Ähnlichkeit, Sympathie, Kontakt, gemeinsame Erfolge, äußere Bedrohung oder Konkurrenz, kleine Gruppe, Exklusivität. Vorteile: Zusammenhalt, Motivation, Zufriedenheit, Unterstützung; Leistung, wenn die Normen hohe Leistung fordern.",
+      "beispiel": "Spott der Presse und die Konkurrenz-Soko des LKA sind äußere Bedrohung. Dazu: kleine Gruppe, gemeinsame Erfolge, Freitagspizza.",
+      "merke": "Gemeinsamer Feind = starker Kitt."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q05",
+      "question": "Welche Bedingung hat die Kohäsion der Soko „Falter“ laut Story am stärksten gefördert?",
+      "options": [
+        "Eine möglichst große Gruppe mit vielen Mitgliedern",
+        "Äußere Bedrohung durch Presse und die Konkurrenz-Soko des LKA",
+        "Sehr unterschiedliche Interessen der Mitglieder",
+        "Fehlender Kontakt außerhalb der Dienstzeit"
+      ],
+      "answer": 1,
+      "explanation": "Äußere Bedrohung oder Konkurrenz stärkt das Wir-Gefühl. Kleine Größe, Ähnlichkeit und viel Kontakt fördern Kohäsion ebenfalls; große Gruppen und fehlender Kontakt eher nicht."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e07",
+      "term": "Nachteile der Kohäsion: Konvergenztendenz und Groupthink",
+      "definition": "Konformitätsdruck lässt Meinungen konvergieren (Konvergenztendenz). Im Extrem entsteht Groupthink (Janis): Das Streben nach Einmütigkeit verdrängt die realistische Prüfung von Alternativen. Typisch sind Abwertung der Fremdgruppe, Abschottung nach außen und Selbstzensur Abweichender.",
+      "beispiel": "Die Soko nennt Außenstehende „die Zivilisten“, hört nur noch auf sich selbst und hält den Baron für schuldig, bevor alle Spuren geprüft sind.",
+      "merke": "Alle einer Meinung? Dann hat vermutlich niemand mehr gedacht."
+    },
+    {
+      "kind": "tf",
+      "id": "f9-q06",
+      "statement": "Eine Gruppe mit sehr hoher Kohäsion trifft zwangsläufig die besseren Entscheidungen.",
+      "answer": false,
+      "explanation": "Hohe Kohäsion erzeugt Konformitätsdruck und kann zu Konvergenztendenz und Groupthink führen. Dann werden Alternativen nicht mehr kritisch geprüft."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e08",
+      "term": "Informativer (informationaler) sozialer Einfluss",
+      "definition": "In Unsicherheit orientiert man sich an anderen, weil man glaubt, sie wüssten es besser. Folge: echte Überzeugung. Man übernimmt die Meinung tatsächlich, auch innerlich.",
+      "beispiel": "Brandt ist unsicher, doch Prof. Eich sagt: „Abschließend begutachtet: Baron!“ Brandt denkt: „Der Professor weiß es besser“ und glaubt es wirklich.",
+      "merke": "Informativ = ich glaube es wirklich."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e09",
+      "term": "Normativer sozialer Einfluss",
+      "definition": "Man passt sich an, um dazuzugehören und Ablehnung zu vermeiden. Folge: öffentliche Anpassung ohne innere Überzeugung. Man denkt weiter anders, sagt es aber nicht.",
+      "beispiel": "Hahn nickt zur Baron-Theorie, hält sie privat für falsch und schweigt aus Angst, wieder als Störenfried (Omega) zu gelten.",
+      "merke": "Normativ = ich nicke, aber ich zweifle.",
+      "praxis": "In Gruppentherapien sollte die Leitung Offenheit fördern, damit Kinder nicht nur aus Angst vor Ablehnung zustimmen."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q07",
+      "question": "Hahn nickt zur Baron-Theorie, glaubt sie aber nicht und schweigt aus Angst vor Spott. Welcher Einfluss wirkt hier?",
+      "options": [
+        "Informativer sozialer Einfluss",
+        "Normativer sozialer Einfluss",
+        "Abwärtsvergleich",
+        "Kognitive Dissonanz durch zu niedrige Bezahlung"
+      ],
+      "answer": 1,
+      "explanation": "Er passt sich an, um dazuzugehören, ohne innere Überzeugung: normativer Einfluss. Informativer Einfluss würde ihn wirklich überzeugen."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q08",
+      "question": "Worin unterscheiden sich informativer und normativer Einfluss im Ergebnis?",
+      "options": [
+        "Informativ: nur äußere Anpassung; normativ: echte innere Überzeugung",
+        "Informativ: echte innere Überzeugung; normativ: öffentliche Anpassung ohne Überzeugung",
+        "Beide führen immer zu echter Überzeugung, nur die Ursache unterscheidet sich",
+        "Informativ wirkt nur in Kleingruppen, normativ nur in Großgruppen"
+      ],
+      "answer": 1,
+      "explanation": "Informativ: Man hält die anderen für besser informiert und glaubt es dann selbst. Normativ: Man will dazugehören und passt sich nur nach außen an."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e10",
+      "term": "Konformitätsexperiment (Asch, 1951)",
+      "definition": "Versuchspersonen sollten Linienlängen vergleichen, eine eindeutige Aufgabe. Konföderierte nannten einstimmig falsche Antworten. Ca. ein Drittel der Antworten war konform, ca. 75 % passten sich mindestens einmal an. Mit einem einzigen Mitstreiter sank die Konformität stark. Überwiegend normativer Einfluss.",
+      "beispiel": "Die Spur ist eindeutig, doch als alle „Baron“ sagen, nickt Hahn mit. Hätte ein Einziger widersprochen, hätte Hahn sich wohl getraut.",
+      "merke": "Ein Drittel der Antworten, drei Viertel der Personen mindestens einmal."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q09",
+      "question": "Welche Aussage zu Aschs Konformitätsexperiment stimmt?",
+      "options": [
+        "Konformität trat nur bei mehrdeutigen Aufgaben auf.",
+        "Ein einziger Mitstreiter mit richtiger Antwort senkte die Konformität deutlich.",
+        "Ca. 65 % der Teilnehmenden gaben die falsche Antwort bis zum Schluss.",
+        "Ein Mitstreiter erhöhte die Konformität zusätzlich."
+      ],
+      "answer": 1,
+      "explanation": "Die Aufgabe war eindeutig, trotzdem passte sich ca. ein Drittel der Antworten an (ca. 75 % mindestens einmal). Ein Verbündeter senkte die Konformität stark. 65 % gehört zu Milgram."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e11",
+      "term": "Konvergenz und Groupthink verhindern",
+      "definition": "Advocatus Diaboli einsetzen, externe Experten hinzuziehen, die Leitung äußert ihre Meinung zuletzt, Kritik ausdrücklich einfordern, anonym abstimmen, Untergruppen getrennt arbeiten lassen, Normen der Offenheit etablieren.",
+      "beispiel": "Hätte Kron seine Theorie zuletzt genannt und Kai die Gutachten extern prüfen lassen, wäre Hahns Zweifel früher aufgefallen.",
+      "merke": "Leitung zuletzt, Kritik willkommen, Blick von außen.",
+      "praxis": "Teamsitzungen in Praxen und Kliniken: Kritik offen zulassen, damit Behandlungsfehler früh auffallen."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q10",
+      "question": "Wie verhindert Kriminalrat Kron (Alpha) am besten, dass seine Meinung alle sofort einschwört?",
+      "options": [
+        "Er stellt seine Theorie zuerst vor, damit alle Orientierung haben.",
+        "Er äußert seine Meinung erst zuletzt und bittet ausdrücklich um Kritik.",
+        "Er lässt per Handzeichen abstimmen, damit alle Farbe bekennen.",
+        "Er schließt externe Experten aus, damit nichts durchsickert."
+      ],
+      "answer": 1,
+      "explanation": "Die Leitung sollte ihre Meinung zuletzt äußern. Offene Abstimmung verstärkt Konformitätsdruck, Abschottung fördert Groupthink."
+    },
+    {
+      "kind": "story",
+      "text": "Die Gegenseite: Henrik Moll, Kurier der Fälscherbande, sitzt zitternd im Verhörraum. „Ich wusste, dass es falsch ist. Aber der Meister sagte am Telefon: ‚Sie liefern. Die Verantwortung trage ich.‘ Und jedes Mal war es nur ein bisschen riskanter.“ Dr. Vogt sieht Kai an: „Das kommt mir bekannt vor.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e12",
+      "term": "Milgram-Experiment (ab 1961, Yale)",
+      "definition": "Angeblich ein Lernexperiment: Der „Lehrer“ (Versuchsperson) sollte dem „Schüler“ (Konföderierter) bei Fehlern scheinbar Elektroschocks bis 450 V geben. Ein Versuchsleiter drängte weiterzumachen. Ca. 65 % gingen bis zum Ende.",
+      "beispiel": "Moll lieferte auf Anweisung des „Meisters“ immer riskantere Bilder, obwohl ihm mulmig war.",
+      "merke": "Milgram = 65 % bis 450 V."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e13",
+      "term": "Milgram: Ergebnisse einordnen",
+      "definition": "Gehorsam gegenüber legitimer Autorität. Verantwortungsabgabe („Agens-Zustand“). Schrittweise Steigerung. Nähe zur Autorität erhöht den Gehorsam, Nähe zum Opfer senkt ihn. Kontext: Nachkriegszeit, Eichmann-Prozess. Kritik: ethisch problematisch (Täuschung, Stress), Übertragbarkeit fraglich.",
+      "beispiel": "Moll: „Der Meister trägt die Verantwortung, ich liefere nur.“ Jede Lieferung ging nur ein kleines Stück weiter als die letzte.",
+      "merke": "Autorität nah, Opfer fern = Gehorsam hoch."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q11",
+      "question": "Welche Aussage zu Milgrams Experiment ist richtig?",
+      "options": [
+        "Etwa ein Drittel gehorchte bis zum Ende, die meisten verweigerten früh.",
+        "Der Gehorsam stieg, je näher das Opfer war.",
+        "Ca. 65 % gingen bis 450 V; die Verantwortung wurde an die Autorität abgegeben (Agens-Zustand).",
+        "Nur sadistische Persönlichkeiten gehorchten bis zum Ende."
+      ],
+      "answer": 2,
+      "explanation": "Ca. 65 % gingen bis zum Ende. Nähe zum Opfer senkte den Gehorsam. Erklärung war die Situation (Autorität, Verantwortungsabgabe), keine Sadisten."
+    },
+    {
+      "kind": "story",
+      "text": "Der Fälscher Ansgar Pfeil malt seit Jahren „Rabes“. Er weiß: Betrug ist falsch. Und doch sagt er: „Meine Bilder sind besser als die echten. Die Sammler merken es nie. Und meine Werkstatt wäre sonst pleite.“ Zeitungsartikel über die Opfer lässt er ungelesen liegen. Vogt: „Ein Mann im Dauerkonflikt mit sich selbst.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e14",
+      "term": "Kognitive Dissonanz (Festinger, 1957)",
+      "definition": "Unangenehmer Spannungszustand, wenn Kognitionen (Einstellungen, Wissen, Verhalten) nicht zusammenpassen. Entsteht z. B. nach Entscheidungen und bei einstellungskonträrem Verhalten. Der Mensch ist motiviert, sie zu verringern.",
+      "beispiel": "Raucher weiß, dass Rauchen schadet. Festinger & Carlsmith (1959): Wer für 1 $ eine langweilige Aufgabe als spannend darstellte, fand sie später besser als wer 20 $ bekam. Ihm fehlte die äußere Rechtfertigung.",
+      "merke": "Wenig Geld = viel Dissonanz = Einstellung ändert sich."
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e15",
+      "term": "Dissonanzreduktion",
+      "definition": "Verhalten ändern. Einstellung oder Kognition ändern. Neue konsonante Kognitionen hinzufügen (Rechtfertigung). Die dissonante Kognition abwerten oder trivialisieren. Selektive Informationssuche: dissonante Informationen meiden.",
+      "beispiel": "Pfeil rechtfertigt („Sonst wäre die Werkstatt pleite“), trivialisiert („Die Sammler merken es nie“) und meidet dissonante Artikel.",
+      "merke": "Ändern, rechtfertigen, kleinreden, wegschauen.",
+      "praxis": "Rauchstopp-Beratung oder Stimmtraining: Patienten rechtfertigen oft ungesunde Gewohnheiten, um die Dissonanz auszuhalten."
+    },
+    {
+      "kind": "match",
+      "id": "f9-q12",
+      "question": "Ordne die Aussage der Dissonanzreduktions-Strategie zu.",
+      "pairs": [
+        [
+          "„Ich male ab morgen nur noch Eigenes.“",
+          "Verhalten ändern"
+        ],
+        [
+          "„Fälschen ist kein Betrug, sondern ein Kunsthandwerk.“",
+          "Einstellung ändern"
+        ],
+        [
+          "„Ich rette damit meine Werkstatt und meine Mitarbeiter.“",
+          "Neue konsonante Kognition hinzufügen"
+        ],
+        [
+          "„Ein paar reiche Sammler zahlen zu viel – eine Bagatelle.“",
+          "Dissonante Kognition trivialisieren"
+        ],
+        [
+          "„Artikel über die Opfer? Lese ich nicht.“",
+          "Selektive Informationssuche"
+        ]
+      ]
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q18",
+      "question": "In welcher Situation entsteht nach Festinger am ehesten kognitive Dissonanz?",
+      "options": [
+        "Ein Fälscher hält sich für ehrlich, betrügt aber Sammler.",
+        "Ein Ermittler erfährt eine neue Tatsache, die seine Meinung bestätigt.",
+        "Eine Kommissarin bekommt Lob für eine gute Leistung.",
+        "Zwei Kollegen haben dieselbe Meinung über einen Fall."
+      ],
+      "answer": 0,
+      "explanation": "Dissonanz ist ein unangenehmer Spannungszustand, wenn Kognitionen unvereinbar sind – typisch bei einstellungskonträrem Verhalten (Selbstbild „ehrlich“ vs. Betrug) oder nach schwierigen Entscheidungen."
+    },
+    {
+      "kind": "story",
+      "text": "Jule Wenzel, die Jüngste in der Soko, starrt auf Krons Aufklärungsquote: 94 %. Abends scrollt sie durch Beförderungsposts anderer Kommissarinnen. „Kron schafft das mit links, und ich?“ Dann denkt sie an Praktikantin Pia, die zwei Fehler pro Tag macht, und fühlt sich besser. Vogt: „Das nennt man Vergleichen.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f9-e16",
+      "term": "Theorie des sozialen Vergleichs (Festinger, 1954)",
+      "definition": "Menschen wollen eigene Meinungen und Fähigkeiten bewerten. Ohne objektive Maßstäbe vergleichen sie sich mit anderen, bevorzugt mit Ähnlichen. Aufwärtsvergleich (mit Besseren): Ansporn, aber Neid und sinkender Selbstwert. Abwärtsvergleich (mit Schlechteren): Selbstwert steigt, Trost.",
+      "beispiel": "Jule vergleicht sich mit Kron (aufwärts) und fühlt sich klein, mit Pia (abwärts) und fühlt sich besser.",
+      "merke": "Wirkt auf Selbstbild, Selbstwert, Motivation und Wohlbefinden, besonders durch Social Media.",
+      "praxis": "Patientinnen mit Sprachstörung vergleichen sich oft mit flüssig Sprechenden: Das kann motivieren oder entmutigen."
+    },
+    {
+      "kind": "mc",
+      "id": "f9-q13",
+      "question": "Jule vergleicht sich mit Kron und danach mit Praktikantin Pia. Um welche Vergleiche handelt es sich?",
+      "options": [
+        "Mit Kron: Abwärtsvergleich; mit Pia: Aufwärtsvergleich",
+        "Beide Male Abwärtsvergleich",
+        "Mit Kron: Aufwärtsvergleich (Ansporn, aber Selbstwert sinkt); mit Pia: Abwärtsvergleich (Selbstwert steigt)",
+        "Weder noch: Das ist kognitive Dissonanz"
+      ],
+      "answer": 2,
+      "explanation": "Vergleich mit Besseren = Aufwärtsvergleich, mit Schlechteren = Abwärtsvergleich. Dissonanz wäre ein Konflikt zwischen Kognitionen, kein Vergleich mit anderen."
+    },
+    {
+      "kind": "open",
+      "id": "f9-q14",
+      "question": "Verhör 1: Erläutern Sie die Faktoren, die eine Gruppe definieren, und diskutieren Sie dies am Beispiel „Menschen an einer Bushaltestelle“. Grenzen Sie außerdem primäre von sekundären und formelle von informellen Gruppen ab (je ein Beispiel).",
+      "model": [
+        "Gruppenfaktoren: mind. 2–3 Personen, direkte Interaktion über längere Zeit, gemeinsame Ziele/Interessen, Wir-Gefühl, gemeinsame Normen und Werte, Rollen- und Statusverteilung, Abgrenzung nach außen",
+        "Bushaltestelle: nur räumliche Nähe, keine Interaktion, kein gemeinsames Ziel, kein Wir-Gefühl, keine Rollen = keine Gruppe",
+        "Primär: klein, eng, emotional, prägt Sozialisation (Familie, Freunde). Sekundär: größer, zweckorientiert, sachlich (Arbeitsteam, Verein)",
+        "Formell: offiziell gebildet, Ziele und Rollen von außen festgelegt (Schulklasse). Informell: spontan aus Sympathie (Clique in der Klasse)"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f9-q15",
+      "question": "Verhör 2: Erklären Sie, wie Gruppenkohäsion entsteht, welche Vor- und Nachteile sie hat und wie es zur Konvergenztendenz kommt (mit beiden Erklärungen). Wie lassen sich die Nachteile verhindern?",
+      "model": [
+        "Voraussetzungen: gemeinsame Ziele, Ähnlichkeit, Sympathie, Kontakt, gemeinsame Erfolge, äußere Bedrohung/Konkurrenz, kleine Gruppe, Exklusivität",
+        "Vorteile: Zusammenhalt, Motivation, Zufriedenheit, Unterstützung, Leistung bei Normen hoher Leistung",
+        "Nachteile: Konformitätsdruck, Konvergenztendenz, Groupthink (Janis), Abwertung der Fremdgruppe, Abschottung",
+        "Informativer Einfluss: Man orientiert sich in Unsicherheit an anderen, die man für besser informiert hält, mit echter Überzeugung",
+        "Normativer Einfluss: Man passt sich an, um dazuzugehören und Ablehnung zu vermeiden, nur öffentliche Anpassung (Asch)",
+        "Verhindern: Advocatus Diaboli, externe Experten, Leitung äußert Meinung zuletzt, Kritik erwünscht, anonyme Abstimmung, Untergruppen, Offenheit"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f9-q16",
+      "question": "Verhör 3: Stellen Sie das Milgram-Experiment dar und ordnen Sie die Ergebnisse ein. Nennen Sie auch Kritikpunkte.",
+      "model": [
+        "Ab 1961, Yale: angeblich Lernexperiment; „Lehrer“ gibt dem „Schüler“ (Konföderierter) bei Fehlern scheinbar Elektroschocks bis 450 V, Versuchsleiter drängt zum Weitermachen",
+        "Ergebnis: ca. 65 % gingen bis zum Ende",
+        "Einordnung: Gehorsam gegenüber legitimer Autorität, Verantwortungsabgabe (Agens-Zustand), schrittweise Steigerung",
+        "Nähe zur Autorität erhöht Gehorsam, Nähe zum Opfer senkt ihn; Kontext Nachkriegszeit/Eichmann-Prozess",
+        "Kritik: ethisch problematisch (Täuschung, Stress der Teilnehmenden), Übertragbarkeit auf reale Situationen fraglich"
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Du meldest dich: „Ich spiele den Advocatus Diaboli. Angenommen, der Baron ist unschuldig, was spricht dagegen?“ Schweigen. Hahn: „Endlich!“ Eine externe Gutachterin aus Lyon prüft die Expertisen: Alle sieben tragen denselben Fehler. Moll erinnert sich: Der Meister sagte stets „Abschließend begutachtet.“ Pfeil murmelt: „Der Herr Professor lobte mich als Einziger.“"
+    },
+    {
+      "kind": "deduction",
+      "id": "f9-q17",
+      "question": "Wer ist der „Meister“ der Fälscherbande, und woran lässt er sich mit den Konzepten des Falls erkennen?",
+      "options": [
+        "Baron von Kessel: Die ganze Soko ist sich einig, und Einigkeit beweist die Wahrheit.",
+        "Prof. Eich: Seine Expertise wurde nie extern geprüft (informativer Einfluss), er nutzt den Satz des Meisters, und Pfeil kennt ihn als „Herrn Professor“.",
+        "Kriminalrat Kron: Als Alpha lenkt er alle, also lenkt er auch die Bande.",
+        "Tilo Hahn: Er widerspricht als Einziger, das macht den Omega verdächtig."
+      ],
+      "answer": 1,
+      "explanation": "Einigkeit beweist nichts (Groupthink). Eichs ungeprüfte Autorität steuerte die Soko per informativem Einfluss. Sein Satz „abschließend begutachtet“ und Pfeils „Herr Professor“ führen zu ihm. Hahn, der Omega, hatte recht."
+    }
+  ],
+  "epilog": "Prof. Wolfram Eich wird noch im Museum festgenommen, mitten in einer Rede über „die Echtheit der Kunst“. Zwei Gruppen, die einander spiegelten, lösen sich auf: die Bande, die dem Meister gehorchte, und die Soko, die dem Experten glaubte. Brandt knurrt: „Nächstes Mal darf Hahn zuerst reden.“ Dr. Vogt schreibt in die Akte: „Die gefährlichste Mehrheit ist die, in der niemand widerspricht.“"
+}

@@ -1,0 +1,285 @@
+{
+  "id": "fall10",
+  "nr": 10,
+  "title": "Der anonyme Brief",
+  "tagline": "Ein Brief ohne Absender – und Wörter, die den Schreiber verraten.",
+  "thema": "Sprachpsychologie: Sprache und Denken, Sprache und Identität",
+  "erwartungshorizont": [
+    "Sie können erläutern wie Sprache und Denken zusammenhängen. In diesem Rahmen können Sie das Für und Wider der Sapir-Whorf-Hypothese diskutieren. (ursprüngliche These -> Kritik -> aktuelle Sicht)",
+    "Sie wissen, wie sich Identität sprachlich ausdrückt (Welche? Wie?)."
+  ],
+  "theoretiker": ["Sapir/Whorf", "Piaget"],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Nebelbrück, Rathaus, Montagmorgen. Auf dem Schreibtisch der Bürgermeisterin liegt der dritte anonyme Brief. Keine Gewalt, keine Drohung mit Waffen – aber jemand will das Siegerbrot des Stadtfests entlarven. Absender: unbekannt. Briefmarke: leider abgeleckt, kein DNA-Treffer."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Kein Fingerabdruck, aber ein Fingerabdruck der Sprache. Ich habe Prof. Mira Sandmann geholt, Linguistin. Sie liest Briefe, wie andere Spuren lesen. Erst klären wir, wie Sprache und Denken überhaupt zusammenhängen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e01",
+      "term": "Sprache und Denken: vier Positionen",
+      "definition": "(1) Sprache bestimmt das Denken (Whorf). (2) Denken geht der Sprache voraus (Piaget). (3) Sprache und Denken entwickeln sich zunächst getrennt und verbinden sich später; es entsteht die innere Sprache (Wygotski). (4) Heutige Sicht: Wechselwirkung beider.",
+      "beispiel": "Ein Baby denkt und handelt schon vor dem ersten Wort (Piaget). Ein Kind, das sich beim Puzzeln halblaut selbst anleitet, spricht egozentrisch – die Vorstufe der inneren Sprache (Wygotski).",
+      "merke": "W-P-W-W: Whorf bestimmt, Piaget vorher, Wygotski verbindet, Wechselwirkung heute.",
+      "praxis": "Bei Kindern mit Sprachentwicklungsstörung kann das Denken intakt sein. Sprachförderung unterstützt Denken und Lernen wechselseitig."
+    },
+    {
+      "kind": "match",
+      "id": "f10-q01",
+      "question": "Ordne zu: Welche Position gehört zu wem?",
+      "pairs": [
+        ["Sprache bestimmt das Denken", "Whorf"],
+        ["Denken geht der Sprache voraus", "Piaget"],
+        ["Getrennte Wurzeln, später verbunden (innere Sprache)", "Wygotski"],
+        ["Beide beeinflussen sich gegenseitig", "heutiger Forschungsstand"]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Ganz einfach: Wer ein Wort nicht kennt, kann den Gedanken nicht denken. Wer nicht „Betrug“ sagen kann, kann nicht betrügen. Sprache steuert den Kopf, Punkt. Vogt, lassen Sie den Brief einfach auf sich wirken."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e02",
+      "term": "Sapir-Whorf-Hypothese (linguistisches Relativitätsprinzip)",
+      "definition": "Starke Version = linguistischer Determinismus: Die Sprache bestimmt, wie wir denken und die Welt wahrnehmen. Schwache Version: Sprache beeinflusst Denken, Wahrnehmung, Aufmerksamkeit und Gedächtnis teilweise. Whorfs Beispiel: Die Sprache der Hopi habe keinen Zeitbegriff im westlichen Sinn.",
+      "beispiel": "Kai: „Eskimos haben hundert Wörter für Schnee, also sehen sie mehr Schnee!“ Genau dieses Beispiel wird oft für die starke Version zitiert.",
+      "merke": "Stark = Determinismus (Sprache legt fest). Schwach = Einfluss.",
+      "praxis": "Wortschatz zu fördern erweitert Ausdrucksmöglichkeiten, ist aber kein Zwang für das Denken."
+    },
+    {
+      "kind": "tf",
+      "id": "f10-q02",
+      "statement": "Die starke Version der Sapir-Whorf-Hypothese (linguistischer Determinismus) besagt, dass Sprache das Denken nur teilweise beeinflusst.",
+      "answer": false,
+      "explanation": "Das beschreibt die schwache Version. Die starke Version sagt: Sprache bestimmt und legt fest, wie wir denken und wahrnehmen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e03",
+      "term": "Kritik an der starken Version",
+      "definition": "Hopi-Analyse widerlegt (Malotki). Schneewörter-Mythos. Sprachen sind ineinander übersetzbar. Denken ohne Sprache: Säuglinge, Tiere und Aphasie-Patienten denken weiter. Farbstudien (Berlin & Kay, Rosch): Dani mit nur zwei Farbwörtern unterscheiden Farben dennoch → Universalien. Zirkelschluss: Sprachunterschied wird als Beleg für Denkunterschied benutzt.",
+      "beispiel": "Mira: „Brandts Satz scheitert schon an Menschen mit Aphasie. Sie verlieren Wörter, aber nicht ihre Gedanken.“",
+      "merke": "Hopi – Schnee – Übersetzen – Denken ohne Sprache – Farben – Zirkel.",
+      "praxis": "Aphasie-Patienten haben oft intaktes Denken. Sie als „Denkgestörte“ zu behandeln wäre ein Fehler."
+    },
+    {
+      "kind": "mc",
+      "id": "f10-q03",
+      "question": "Die Dani haben nur zwei Farbwörter, unterscheiden aber trotzdem viele Farben. Was folgt daraus?",
+      "options": [
+        "Sprache bestimmt die Wahrnehmung vollständig.",
+        "Farbwahrnehmung ist nicht an Farbwörter gebunden; es gibt Universalien. Das spricht gegen die starke Version.",
+        "Die Dani denken weniger differenziert als Europäer.",
+        "Whorfs Hopi-Analyse ist damit bestätigt."
+      ],
+      "answer": 1,
+      "explanation": "Wer Farben ohne passende Wörter unterscheidet, widerlegt den Determinismus. Berlin & Kay und Rosch sprechen für universelle Farbwahrnehmung."
+    },
+    {
+      "kind": "order",
+      "id": "f10-q04",
+      "question": "Bringe den Gang der Sapir-Whorf-Hypothese in die richtige Reihenfolge.",
+      "items": [
+        "Ursprüngliche These: Sprache bestimmt das Denken (Whorf, Hopi-Beispiel)",
+        "Kritik: Malotki, Schneewörter-Mythos, Dani-Farbstudien, Zirkelschluss",
+        "Aktuelle Sicht: starke Version widerlegt, schwache Version teilweise gestützt"
+      ],
+      "explanation": "Ursprüngliche These, dann Kritik, dann heutige Sicht: genau so verlangt es die Prüfungsfrage."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e04",
+      "term": "Aktuelle Sicht: schwache Version",
+      "definition": "Die starke Version gilt als widerlegt. Die schwache Version ist teilweise empirisch gestützt: Russisch (goluboj/sinij) → schnellere Unterscheidung von Blautönen. Guugu Yimithirr (Himmelsrichtungen statt links/rechts) → sehr gute Orientierung. Auch das grammatische Geschlecht kann Zuschreibungen färben. Fazit: Wechselwirkung statt Determinismus.",
+      "beispiel": "Mira: „Ein Russe sieht hellblau und dunkelblau als zwei Farben. Er erkennt den Unterschied schneller als ich. Aber er könnte ihn auch ohne die Wörter sehen.“",
+      "merke": "Starke Version: tot. Schwache Version: lebt, mit Einfluss statt Zwang.",
+      "praxis": "Sprache lenkt die Aufmerksamkeit. Beschreibende Wörter in der Therapie helfen Kindern, genauer hinzuhören und hinzusehen."
+    },
+    {
+      "kind": "match",
+      "id": "f10-q05",
+      "question": "Ordne den Befund dem passenden Ergebnis zu.",
+      "pairs": [
+        ["Russisch: goluboj / sinij", "schnellere Unterscheidung von Blautönen"],
+        ["Guugu Yimithirr: Himmelsrichtungen statt links/rechts", "sehr gute Orientierung"],
+        ["Dani: nur zwei Farbwörter", "unterscheiden Farben trotzdem (gegen starke Version)"],
+        ["Malotki zur Hopi-Sprache", "Whorfs Zeitbegriff-Analyse widerlegt"]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Prof. Mira Sandmann",
+      "text": "Der Brief verrät nicht nur, was der Schreiber will, sondern wer er ist. „Sehr geehrte Frau Bürgermeisterin, das Siegerbrot hat nicht der Meister gebacken. Nennen Sie bis Samstag den wahren Bäcker, sonst erfährt es die Zeitung. Die Stückgare lügt nicht, gell? Wer Semmeln kauft, soll wissen, wer sie macht. Hochachtungsvoll – der Kornhüter.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e05",
+      "term": "Sprachliche Identität: regional, sozial, Alter, Beruf",
+      "definition": "Regional: Dialekt, Regiolekt, Akzent. Sozial (Schicht): Soziolekt. Alters- und Gruppenidentität: Jugendsprache, Szenesprache. Berufliche Identität: Fachsprache, Jargon. Sprache zeigt, woher jemand kommt, zu wem er gehört und was er tut.",
+      "beispiel": "„Stückgare“ ist Bäcker-Fachsprache. Nur wer im Handwerk steckt, schreibt so.",
+      "merke": "Region – Schicht – Alter – Beruf: vier Schubladen im Sprachprofil.",
+      "praxis": "In der Anamnese hilft ein Gespür für Dialekt und Fachsprache, Patientinnen und Patienten nicht zu überfordern."
+    },
+    {
+      "kind": "match",
+      "id": "f10-q06",
+      "question": "Ordne zu: Welche Sprachform zeigt welche Identität?",
+      "pairs": [
+        ["Dialekt, Regiolekt, Akzent", "regionale Herkunft"],
+        ["Soziolekt", "soziale Schicht"],
+        ["Jugendsprache", "Alters- und Gruppenzugehörigkeit"],
+        ["Fachsprache, Jargon", "berufliche Identität"]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Vier Verdächtige, Mira. Jonas, Lehrling, sagt „Das Brot war safe mega, der Chef ist halt cringe.“ Gerda Wiesner, Ex-Bäckerin: „Ein Brötchen ohne Sauerteig ist keins.“ Tobias Reuter, Geselle: „Ich hol mir noch a Semmel, gell?“ Stadtrat Pohl: „Die Causa ist, rein rhetorisch, bedauerlich.“ Ich tippe auf den Lehrling: Jugend halt."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e06",
+      "term": "Sprachliche Identität: kulturell, Geschlecht, persönlich",
+      "definition": "Kulturell/ethnisch: Ethnolekt, Mehrsprachigkeit, Code-Switching. Geschlechtsidentität: gendergerechte Sprache, Genderlekt-Diskussion. Persönliche Identität: Idiolekt (individueller Sprachstil), persönlicher Stil, Namen. Jeder Mensch spricht eine einmalige Mischung dieser Identitäten.",
+      "beispiel": "Der Idiolekt des Kornhüters: „gell?“ als Schlussfrage und das förmliche „Hochachtungsvoll“.",
+      "merke": "Idiolekt = Ich-Sprache. Dialekt = Wir-Sprache.",
+      "praxis": "Bei Stimmtherapie mit trans Personen gilt: nur auf Wunsch, nie als Pflicht. Mehrsprachigkeit wird wertgeschätzt, nicht als Problem gesehen."
+    },
+    {
+      "kind": "mc",
+      "id": "f10-q07",
+      "question": "Ein Kind spricht zu Hause Italienisch, in der Schule Deutsch und mit Freunden eine Mischung aus beiden. Wie heißt das Wechseln zwischen den Sprachen?",
+      "options": [
+        "Idiolekt",
+        "Code-Switching",
+        "Soziolekt",
+        "Akzent"
+      ],
+      "answer": 1,
+      "explanation": "Code-Switching bezeichnet den Wechsel zwischen Sprachen oder Varietäten je nach Situation und Gesprächspartner."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e07",
+      "term": "Wie Identität sich sprachlich ausdrückt",
+      "definition": "Über Wortwahl (Lexik), Aussprache, Akzent und Intonation, Grammatik, Register und Stil, Sprachwahl bzw. Code-Switching, Anredeformen (du/Sie) und Namen. Vieles läuft unbewusst ab und lässt sich deshalb schwer verstellen.",
+      "beispiel": "Der Schreiber siezt die Bürgermeisterin (Anrede) und schreibt förmlich (Register), schreibt aber „Semmeln“ (Lexik) und „gell“.",
+      "merke": "Lexik, Laut, Grammatik, Register, Sprachwahl, Anrede, Namen.",
+      "praxis": "Du oder Sie, Vorname oder Titel: Die Anrede in der Therapie bewusst wählen, denn sie setzt Nähe oder Distanz."
+    },
+    {
+      "kind": "match",
+      "id": "f10-q08",
+      "question": "Ordne zu: Welche sprachliche Ebene zeigt sich in welchem Beispiel?",
+      "pairs": [
+        ["Wortwahl (Lexik)", "„Semmel“ statt „Brötchen“"],
+        ["Grammatik", "„dem Mann sein Hut“ statt „der Hut des Mannes“"],
+        ["Anredeform", "„du“ oder „Sie“"],
+        ["Register / Stil", "„Hochachtungsvoll“ statt „Tschüss“"],
+        ["Aussprache / Akzent", "„isch“ statt „ich“"]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e08",
+      "term": "Sprache als Identitätsmarker",
+      "definition": "Sprache zeigt Zugehörigkeit („Wir sprechen gleich“) und Abgrenzung („Die sprechen anders“). Menschen passen ihre Sprache an Gruppe und Situation an (Code-Switching, Register). Wer sich verstellt, verrät sich oft trotzdem über unbewusste Merkmale.",
+      "beispiel": "Der Kornhüter schreibt bewusst formal, um nicht aufzufallen. Doch „Semmeln“ und „gell“ rutschen durch.",
+      "merke": "Zugehörigkeit + Abgrenzung = Identitätsmarker.",
+      "praxis": "Ein Teenager, der in der Gruppe „cool“ spricht und in der Therapie anders, zeigt gesunden Wechsel, nicht Unehrlichkeit."
+    },
+    {
+      "kind": "tf",
+      "id": "f10-q09",
+      "statement": "Code-Switching ist ein Zeichen mangelnder Sprachkompetenz.",
+      "answer": false,
+      "explanation": "Code-Switching zeigt hohe Sprachkompetenz: Sprecher passen Sprache gezielt an Situation und Gruppe an."
+    },
+    {
+      "kind": "evidence",
+      "id": "f10-e09",
+      "term": "Identität und Sprache in der Logopädie",
+      "definition": "Dialekt ist keine Störung. Dialektale oder mehrsprachige Varianten werden nicht als Defizit behandelt. Therapie respektiert die sprachliche Identität: Akzent, Dialekt und Stimme werden nur auf Wunsch verändert. Mehrsprachigkeit wird wertgeschätzt.",
+      "beispiel": "Ein Kind sagt „Ich hol a Semmel“. Das ist regionale Sprache, keine Artikulationsstörung.",
+      "merke": "Variante ≠ Störung.",
+      "praxis": "Befund erst nach Abgleich mit der regionalen Norm. Eltern bestärken, dass Dialekt und Erstsprache zuhause bleiben dürfen."
+    },
+    {
+      "kind": "mc",
+      "id": "f10-q10",
+      "question": "Eine vierjährige Patientin spricht den Dialekt ihrer Familie. Wie verhält sich eine gute Logopädin?",
+      "options": [
+        "Sie wertet jede Dialektform als Störung und übt Hochdeutsch.",
+        "Sie rät den Eltern, zu Hause nur noch Hochdeutsch zu sprechen.",
+        "Sie unterscheidet Dialekt von Störung, respektiert die sprachliche Identität und ändert Aussprache nur auf Wunsch.",
+        "Sie ignoriert den Dialekt und behandelt nur den Wortschatz."
+      ],
+      "answer": 2,
+      "explanation": "Dialekt ist keine Störung. Therapie achtet die Identität; Mehrsprachigkeit und Dialekt sind Ressourcen."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Verhör, Raum 3. Bevor wir den Täter nennen, prüfen wir uns selbst. Drei Fragen, wie in der Prüfung."
+    },
+    {
+      "kind": "open",
+      "id": "f10-q11",
+      "question": "Erklären Sie die Sapir-Whorf-Hypothese und stellen Sie Für und Wider dar (ursprüngliche These → Kritik → aktuelle Sicht).",
+      "model": [
+        "Ursprüngliche These: linguistisches Relativitätsprinzip; starke Version = linguistischer Determinismus (Sprache bestimmt Denken und Wahrnehmung); Whorfs Hopi-Zeitbegriff, Schneewörter",
+        "Kritik: Hopi-Analyse widerlegt (Malotki); Schneewörter-Mythos; Übersetzbarkeit; Denken ohne Sprache (Säuglinge, Tiere, Aphasie); Farbstudien Berlin & Kay/Rosch (Dani) → Universalien; Zirkelschluss",
+        "Aktuelle Sicht: starke Version widerlegt; schwache Version teilweise gestützt (Russisch goluboj/sinij, Guugu Yimithirr, grammatisches Geschlecht)",
+        "Fazit: Wechselwirkung statt Determinismus"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f10-q12",
+      "question": "Legen Sie dar, wie sich Identität sprachlich ausdrückt: Welche Identitäten gibt es, und wie zeigen sie sich? Nennen Sie Beispiele.",
+      "model": [
+        "Welche: regional (Dialekt, Regiolekt, Akzent), sozial (Soziolekt), Alter/Gruppe (Jugendsprache, Szenesprache), beruflich (Fachsprache, Jargon), kulturell (Ethnolekt, Mehrsprachigkeit, Code-Switching), Geschlecht (gendergerechte Sprache), persönlich (Idiolekt, Namen)",
+        "Wie: Wortwahl, Aussprache/Intonation, Grammatik, Register/Stil, Sprachwahl, Anrede (du/Sie), Namen",
+        "Funktion: Zugehörigkeit und Abgrenzung",
+        "Beispiel: „Semmel“ statt „Brötchen“ = regional; „Stückgare“ = beruflich"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f10-q13",
+      "question": "Grenzen Sie die vier Positionen zum Zusammenhang von Sprache und Denken voneinander ab und nennen Sie, was für die logopädische Praxis daraus folgt (Wygotski: innere Sprache).",
+      "model": [
+        "Whorf: Sprache bestimmt Denken; Piaget: Denken geht Sprache voraus",
+        "Wygotski: getrennte Wurzeln, später Verbindung; innere Sprache als Denken in Worten",
+        "Heute: Wechselwirkung",
+        "Praxis: Sprachstörung ist nicht gleich Denkstörung; Sprachförderung kann Denken und Lernen unterstützen; Dialekt und Mehrsprachigkeit nicht als Störung werten"
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Prof. Mira Sandmann",
+      "text": "Alles auf dem Tisch. Fachsprache sagt: Bäckerhandwerk. Regiolekt sagt: nicht von hier – hier heißt es Brötchen. Jugendsprache fehlt. Der Rest ist ein Register, bewusst gewählt. Wer bleibt übrig?"
+    },
+    {
+      "kind": "deduction",
+      "id": "f10-q14",
+      "question": "Wer ist der „Kornhüter“? Wende die sprachlichen Identitätsmarker an.",
+      "options": [
+        "Jonas Pfeiffer, Lehrling (Jugendsprache: „safe“, „cringe“)",
+        "Gerda Wiesner, Ex-Bäckerin („Brötchen“, Sie-Stil)",
+        "Tobias Reuter, Geselle („Semmel“, „gell“)",
+        "Stadtrat Pohl (gehobenes Register, Fremdwörter)"
+      ],
+      "answer": 2,
+      "explanation": "„Stückgare“ = Bäckerjargon (nicht Pohl). „Semmeln“ und „gell“ = süddeutscher Regiolekt, hier sagt man „Brötchen“ (nicht Jonas, nicht Gerda). Jugendsprache fehlt. Das formale Register verstellt, die Lexik verrät."
+    }
+  ],
+  "epilog": "Tobias Reuter gesteht noch am selben Nachmittag: Das Siegerbrot war sein Rezept, sein Meister nahm den Pokal. Kornblum nennt ihn öffentlich als Erfinder, die Zeitung bekommt eine nette Geschichte statt eines Skandals. Mira lächelt: „Ein Sprachprofil ist ein Indiz, kein Urteil. Aber es hat uns den richtigen Bäcker gezeigt.“ Brandt murmelt etwas von „Semmeln“ und kauft sich eine."
+}

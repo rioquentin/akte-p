@@ -1,0 +1,345 @@
+{
+  "id": "fall2",
+  "nr": 2,
+  "title": "Der Verdächtige schweigt",
+  "tagline": "Ein Zeuge vergisst alles – und sechs andere verraten sich.",
+  "thema": "Wahrnehmung, Freuds Instanzenmodell und Abwehrmechanismen",
+  "erwartungshorizont": [
+    "Faktoren, die die menschliche Wahrnehmung (allgemein und individuell) beeinflussen und begrenzen. Allgemein: Sinnesorgane/physiologische Grenzen (Reizschwellen, Wahrnehmungsbereich), Selektivität/begrenzte Aufmerksamkeit, Gestaltgesetze/Organisation, Kontext. Individuell: Erwartungen/Einstellungen, Erfahrungen/Vorwissen, Bedürfnisse/Motivation, Emotionen/Stimmung, Kultur/Sozialisation, Interessen, körperlicher Zustand (Müdigkeit).",
+    "Anhand Freuds Instanzenmodell (Es: Triebe, Lustprinzip, unbewusst; Ich: Realitätsprinzip, vermittelt; Über-Ich: Gewissen, Normen, Moral) die Wirkweise der Wahrnehmungsabwehr erklären: bedrohliche/angstauslösende Inhalte (Konflikt zwischen Es-Wünschen, Über-Ich-Forderungen und Realität) werden vom Ich unbewusst abgewehrt, um Angst zu vermeiden und das psychische Gleichgewicht zu schützen. Wann problematisch: wenn sie starr, dauerhaft, übermäßig eingesetzt wird → Realitätsverzerrung, Konflikte bleiben ungelöst, Symptome (z. B. psychosomatisch), Einschränkung im Alltag/Beziehungen. Kurzfristig nützlich/normal, langfristig problematisch.",
+    "Abwehrmechanismen näher erklären: Verdrängung, Verschiebung, Somatisierung, Projektion, Regression, Fixierung, Progression (each one an evidence card with definition + story example; Progression = Flucht nach vorn: verfrühtes „erwachsenes“/überangepasstes Verhalten, um Angst/Konflikt zu entgehen)."
+  ],
+  "theoretiker": ["Freud"],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Kunsthalle Nebelbrück, 00:20 Uhr. Wo gestern noch „Die Dame im Nebel“ hing, klafft ein heller Fleck. Einziger Zeuge: Nachtwächter Egon Falk, 61. Er starrt auf seine Hände und murmelt: „Ich habe nichts gesehen. Glaube ich.“ Dein nächster Fall, Anwärterin."
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Der Alte lügt oder hat gepennt – beides macht ihn verdächtig. Und dieser Hausmeister, der seinen Hund anbrüllt? Auch verdächtig! Mein Bauch sagt: Festnahme, dann Mittagessen."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Otto, Wahrnehmung ist keine Videokamera. Falk sah nachts einen Mann mit einem rechteckigen Gegenstand und hielt ihn für einen Restaurator. Fangen wir damit an, was die Wahrnehmung überhaupt begrenzt."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e01",
+      "term": "Allgemeine Grenzen: Sinnesorgane und Selektivität",
+      "definition": "Sinnesorgane erfassen nur einen begrenzten Wahrnehmungsbereich; Reize unterhalb der Reizschwelle werden nicht bemerkt. Außerdem ist die Aufmerksamkeit begrenzt: Wir wählen aus der Reizflut aus (Selektivität) und blenden den Rest aus.",
+      "beispiel": "Im schwach beleuchteten Flur ist das Gesicht des Mannes zu dunkel: Es liegt unter Falks Sehschwelle. Zudem lauscht er nur dem Alarmton – alles andere filtert er aus.",
+      "merke": "Wahrnehmung ist kein Foto, sondern ein Filter.",
+      "praxis": "Ein Kind mit Hörminderung nimmt leise Laute (z. B. /s/) nicht wahr und bildet sie falsch – Hörprüfung gehört zur Diagnostik."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e02",
+      "term": "Organisation und Kontext (Gestaltgesetze)",
+      "definition": "Wahrnehmung ist aktive Organisation: Nach den Gestaltgesetzen (z. B. Nähe, Ähnlichkeit, Geschlossenheit) ordnet das Gehirn Reize zu sinnvollen Ganzen und ergänzt Lücken. Der Kontext bestimmt, wie Mehrdeutiges gedeutet wird.",
+      "beispiel": "Falk sieht nur Umrisse und ergänzt (Geschlossenheit) ein Rechteck zum Bilderrahmen. Im Museum (Kontext) hält er den Mann deshalb für einen Restaurator beim Transport.",
+      "merke": "Das Ganze ist mehr als die Summe seiner Teile.",
+      "praxis": "Ein undeutlich gesprochenes Wort versteht man durch den Satzkontext trotzdem – Kinder mit Aussprachestörung wirken im Gespräch oft verständlicher als bei Einzelwörtern."
+    },
+    {
+      "kind": "mc",
+      "id": "f2-q01",
+      "question": "Falk lauscht angestrengt dem Alarmton und registriert den Mann im Flur kaum. Welcher Faktor wirkt hier?",
+      "options": [
+        "Selektivität / begrenzte Aufmerksamkeit",
+        "Unterschreiten der Reizschwelle",
+        "Gestaltgesetz der Geschlossenheit",
+        "Erwartung aufgrund von Vorwissen"
+      ],
+      "answer": 0,
+      "explanation": "Aufmerksamkeit ist begrenzt: Wer sich auf einen Reiz richtet, filtert andere aus. Die Reizschwelle wäre das Problem, wenn der Reiz zu schwach wäre."
+    },
+    {
+      "kind": "match",
+      "id": "f2-q02",
+      "question": "Ordne den allgemeinen Faktor Falks Nachtwahrnehmung zu.",
+      "pairs": [
+        ["Reizschwelle", "Das Flurlicht ist so schwach, dass das Gesicht nicht erkennbar ist"],
+        ["Selektivität", "Er achtet nur auf den Alarmton"],
+        ["Gestaltgesetz der Geschlossenheit", "Aus Umrissen ergänzt er ein Rechteck zum Bilderrahmen"],
+        ["Kontext", "Im Museum hält man einen Mann mit Rahmen für einen Restaurator"]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e03",
+      "term": "Individuelle Faktoren I: Erwartung, Erfahrung, Bedürfnisse, Interessen",
+      "definition": "Wir sehen, was wir erwarten (Erwartungen/Einstellungen) und was wir kennen (Erfahrungen/Vorwissen). Bedürfnisse, Motivation und Interessen lenken die Wahrnehmung auf das, was uns wichtig ist. Dieselbe Situation wird daher unterschiedlich wahrgenommen.",
+      "beispiel": "Falk erwartet Hausmeister Lenz, der oft spät arbeitet – also „erkennt“ er Lenz. Restauratorin Ida Sommer sieht am leeren Fleck sofort die Spuren eines hastig gelösten Rahmens, Besucher sehen nur Wand.",
+      "merke": "Man sieht, was man erwartet.",
+      "praxis": "Erwartet eine Therapeutin ein „stilles“ Kind, überhört sie vielleicht seine leisen Lautversuche."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e04",
+      "term": "Individuelle Faktoren II: Emotionen, körperlicher Zustand, Kultur",
+      "definition": "Emotionen und Stimmung färben die Wahrnehmung (Angst macht schreckhaft). Körperlicher Zustand wie Müdigkeit oder Hunger senkt die Aufmerksamkeit. Kultur und Sozialisation prägen, worauf wir achten und wie wir Reize deuten.",
+      "beispiel": "Falk hatte eine 14-Stunden-Doppelschicht (Müdigkeit). Assistent Leo Brink hört seit der Tat in jedem Knacken einen Einbrecher (Angst).",
+      "merke": "Müde, ängstlich, geprägt – der Filter ist nie neutral.",
+      "praxis": "Müdigkeit und Stimmung beeinflussen auch die Mitarbeit eines Kindes – Sitzungsdauer und Pausen entsprechend planen."
+    },
+    {
+      "kind": "match",
+      "id": "f2-q03",
+      "question": "Ordne den individuellen Faktor dem Beispiel zu.",
+      "pairs": [
+        ["Erwartung", "Falk hält die Gestalt für Lenz, weil der oft spät arbeitet"],
+        ["Müdigkeit (körperlicher Zustand)", "Nach 14 Stunden Doppelschicht lässt Falks Aufmerksamkeit nach"],
+        ["Erfahrung / Vorwissen", "Ida erkennt am leeren Fleck sofort die Spuren des Rahmens"],
+        ["Emotion (Angst)", "Leo hört vor Angst in jedem Knacken einen Einbrecher"]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Doch das erklärt nicht alles. Falk erinnert sich bis 23:40 Uhr und ab 00:20 Uhr – dazwischen nichts. Und er zuckt zusammen, wenn der Name des Kurators fällt. Das ist keine Müdigkeit. Das ist Abwehr. Holen wir Freud dazu."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e05",
+      "term": "Freuds Instanzenmodell",
+      "definition": "Nach Freud besteht die Psyche aus drei Instanzen: Das Es (unbewusst) verlangt sofortige Triebbefriedigung (Lustprinzip). Das Über-Ich ist das Gewissen mit Normen und Moral. Das Ich vermittelt nach dem Realitätsprinzip zwischen Es, Über-Ich und Außenwelt.",
+      "beispiel": "Ein Besucher möchte ein Bild einfach mitnehmen (Es). Er weiß: „Stehlen ist falsch“ (Über-Ich). Das Ich wägt ab: Wachmann, Kameras, Strafe – also lieber nicht.",
+      "merke": "Es: „Ich will!“ – Über-Ich: „Du sollst!“ – Ich: „Ich wäge ab.“"
+    },
+    {
+      "kind": "mc",
+      "id": "f2-q04",
+      "question": "Welche Zuordnung zu Freuds Instanzen stimmt?",
+      "options": [
+        "Es – Lustprinzip – unbewusst",
+        "Ich – Lustprinzip – unbewusst",
+        "Über-Ich – Realitätsprinzip – vermittelnd",
+        "Es – Gewissen – Normen und Moral"
+      ],
+      "answer": 0,
+      "explanation": "Das Es folgt dem Lustprinzip und ist unbewusst. Das Ich folgt dem Realitätsprinzip, das Über-Ich ist Gewissen, Normen und Moral."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e06",
+      "term": "Wahrnehmungsabwehr",
+      "definition": "Bedrohliche, angstauslösende Inhalte entstehen oft aus einem Konflikt zwischen Es-Wünschen, Über-Ich-Forderungen und Realität. Das Ich wehrt sie unbewusst ab (Abwehrmechanismen), blendet sie aus oder verändert sie – um Angst zu vermeiden und das psychische Gleichgewicht zu schützen.",
+      "beispiel": "Falk hat gesehen, wer das Bild trug – doch diese Wahrheit wäre bedrohlich. Sein Ich löscht die Szene, bevor sie bewusst wird: Er sah hin, ohne zu „erkennen“.",
+      "merke": "Abwehr = unbewusster Angstschutz des Ichs."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e07",
+      "term": "Wann Abwehr problematisch wird",
+      "definition": "Kurzfristig ist Abwehr nützlich und normal. Problematisch wird sie, wenn sie starr, dauerhaft oder übermäßig eingesetzt wird: Die Realität wird verzerrt, Konflikte bleiben ungelöst, es entstehen Symptome (z. B. psychosomatisch) und Einschränkungen in Alltag und Beziehungen.",
+      "beispiel": "Ein Blackout nach einem Schock ist verständlich. Würde Falk aber dauerhaft alles Unangenehme ausblenden, blieben Konflikte ungelöst und könnten sich in Symptomen zeigen.",
+      "merke": "Kurzfristig Schutz, langfristig Preis.",
+      "praxis": "Verweigert oder albert ein Kind in der Therapie herum, ist das oft Angstschutz – erst Sicherheit schaffen, nicht drängen."
+    },
+    {
+      "kind": "order",
+      "id": "f2-q05",
+      "question": "Bringe den Ablauf der Wahrnehmungsabwehr in die richtige Reihenfolge.",
+      "items": [
+        "Ein Es-Wunsch oder bedrohlicher Reiz stößt auf Über-Ich-Verbot oder Realität",
+        "Es entsteht ein Konflikt und Angst",
+        "Das Ich wehrt den Inhalt unbewusst ab",
+        "Die Angst sinkt, das psychische Gleichgewicht bleibt erhalten"
+      ],
+      "explanation": "Konflikt → Angst → unbewusste Abwehr durch das Ich → Entlastung."
+    },
+    {
+      "kind": "mc",
+      "id": "f2-q06",
+      "question": "Wann wird Abwehr problematisch?",
+      "options": [
+        "Wenn sie starr, dauerhaft oder übermäßig eingesetzt wird",
+        "Sobald sie überhaupt auftritt",
+        "Wenn sie bewusst und absichtlich gesteuert wird",
+        "Wenn sie nur kurz anhält"
+      ],
+      "answer": 0,
+      "explanation": "Abwehr ist unbewusst und kurzfristig normal. Problematisch ist sie bei Starrheit und Dauer: Realitätsverzerrung, ungelöste Konflikte, Symptome."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Sieben Menschen, sieben Reaktionen. Lies sie wie Fingerabdrücke – aber merke dir: Abwehr zeigt Angst, nicht automatisch Schuld. Frage immer: Wovor hat dieser Mensch Angst? Beginnen wir mit Falk und Hausmeister Lenz."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e08",
+      "term": "Verdrängung",
+      "definition": "Unangenehme Gedanken, Erinnerungen oder Impulse werden unbewusst aus dem Bewusstsein ins Unbewusste verbannt. Man vergisst sie nicht absichtlich – der Inhalt wirkt aber im Verborgenen weiter.",
+      "beispiel": "Falk erinnert sich an 23:40 Uhr und wieder ab 00:20 Uhr, dazwischen nichts. Doch er zuckt zusammen, wenn der Name des Kurators fällt: Pflicht zu melden gegen Angst um seinen Job.",
+      "merke": "Verdrängen geschieht unbewusst – Unterdrücken wäre bewusst.",
+      "praxis": "Nach belastenden Erlebnissen können Kinder Erinnerungslücken haben – nicht als Lüge werten."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e09",
+      "term": "Verschiebung",
+      "definition": "Ein Impuls (meist Wut), den man dem eigentlichen Auslöser gegenüber nicht zeigen darf, wird unbewusst auf ein ungefährlicheres Ersatzobjekt verlagert.",
+      "beispiel": "Der Kurator hat Hausmeister Lenz vor allen „Dieb“ genannt. Dem Chef kann Lenz nichts sagen – stattdessen brüllt er seinen Hund Moritz an.",
+      "merke": "Man schlägt den Sack und meint den Esel."
+    },
+    {
+      "kind": "mc",
+      "id": "f2-q07",
+      "question": "Falk hat eine Gedächtnislücke, Lenz brüllt seinen Hund an. Welche Zuordnung stimmt?",
+      "options": [
+        "Falk: Verdrängung – Lenz: Verschiebung",
+        "Falk: Verschiebung – Lenz: Verdrängung",
+        "Falk: Projektion – Lenz: Regression",
+        "Falk: Somatisierung – Lenz: Verschiebung"
+      ],
+      "answer": 0,
+      "explanation": "Falk schiebt eine bedrohliche Erinnerung ins Unbewusste (Verdrängung). Lenz lenkt seine Wut vom Chef auf den Hund (Verschiebung)."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e10",
+      "term": "Somatisierung",
+      "definition": "Seelische Konflikte werden unbewusst in körperliche Symptome umgesetzt, für die sich keine ausreichende organische Ursache findet. Die Beschwerden sind real erlebt, nicht vorgetäuscht.",
+      "beispiel": "Restauratorin Ida Sommer hat seit dem Verhör keine Stimme mehr. Der HNO-Arzt findet gesunde Stimmlippen; auf dem Flur räuspert sie sich normal. Verstummt ist sie bei der Frage nach den Atelierschlüsseln: Loyalität zu ihrem Mentor Hallstein gegen Wahrheitspflicht.",
+      "merke": "Der Körper spricht, wo der Mund schweigt.",
+      "praxis": "Psychogene Stimmstörung (Aphonie): Stimme fehlt ohne organischen Befund, Husten und Räuspern klingen oft normal. Therapie: Stimmarbeit plus Klärung der psychischen Belastung."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e11",
+      "term": "Projektion",
+      "definition": "Eigene unannehmbare Impulse, Eigenschaften oder Schuldgefühle werden unbewusst abgewehrt, indem man sie anderen zuschreibt und bei ihnen bekämpft.",
+      "beispiel": "Kurator Dr. Hallstein tobt: „Hier lügen alle! Falk pennt, Lenz ist käuflich, Ida versteckt etwas!“ Er wirft anderen Unehrlichkeit und Gier vor – Eigenschaften, die er an sich selbst nicht ertragen kann.",
+      "merke": "Wer mit einem Finger auf andere zeigt, auf den zeigen drei Finger zurück.",
+      "praxis": "Vorwürfe von Eltern („Sie fördern mein Kind nicht!“) können manchmal eigene Schuldgefühle abwehren."
+    },
+    {
+      "kind": "tf",
+      "id": "f2-q08",
+      "statement": "Bei einer Somatisierung täuscht der Betroffene seine Symptome bewusst vor, um Aufmerksamkeit zu bekommen.",
+      "answer": false,
+      "explanation": "Somatisierung läuft unbewusst ab. Die Beschwerden werden real erlebt, eine ausreichende organische Ursache fehlt."
+    },
+    {
+      "kind": "mc",
+      "id": "f2-q09",
+      "question": "Welche Aussage beschreibt Projektion am besten?",
+      "options": [
+        "Eigene unannehmbare Impulse werden anderen zugeschrieben",
+        "Ein Impuls wird auf ein ungefährlicheres Ersatzobjekt gelenkt",
+        "Ein bedrohlicher Inhalt wird ins Unbewusste verbannt",
+        "Ein Konflikt äußert sich in körperlichen Symptomen"
+      ],
+      "answer": 0,
+      "explanation": "Die anderen Optionen beschreiben Verschiebung, Verdrängung und Somatisierung."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e12",
+      "term": "Regression",
+      "definition": "Unter Angst oder Überforderung fällt man unbewusst auf ein früheres, kindlicheres Entwicklungs- und Verhaltensniveau zurück, auf dem man sich sicherer fühlte.",
+      "beispiel": "Assistent Leo Brink, 28, weint seit dem Diebstahl, rollt sich auf dem Sofa zusammen und will „nach Hause zu Mama“. Er fürchtet lauten Streit – schuldig ist er nicht.",
+      "merke": "Regression = Rückfall in früheres Verhalten.",
+      "praxis": "Ein Kind, das nach der Geburt eines Geschwisters wieder Babysprache spricht, zeigt Regression – kein Therapieversagen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e13",
+      "term": "Fixierung",
+      "definition": "Nach Konflikten oder Überforderung in einer frühen Entwicklungsphase bleibt ein Mensch dort stecken (fixiert) und hält auch als Erwachsener starr an deren Mustern fest, besonders unter Belastung.",
+      "beispiel": "Aufseherin Gerda Pohl, 58, kaut bei Stress seit Jahrzehnten Stiftkappen und Pfefferminz (orale Phase) und hält starr an ihren Ritualen fest. Seit der neuen Alarmanlage ist sie panisch.",
+      "merke": "Fixierung = stecken geblieben. Regression = zurückgefallen.",
+      "praxis": "Anhaltendes Daumenlutschen im Schulalter kann (psychoanalytisch) als orale Fixierung gedeutet werden und beeinflusst Zahnstellung und Artikulation."
+    },
+    {
+      "kind": "evidence",
+      "id": "f2-e14",
+      "term": "Progression (Flucht nach vorn)",
+      "definition": "Um Angst oder einem Konflikt zu entgehen, zeigt man unbewusst verfrühtes „erwachsenes“, überangepasstes Verhalten und übernimmt Rollen oder Verantwortung, für die man noch nicht bereit ist.",
+      "beispiel": "Schülerpraktikant Jonas, 16, erscheint plötzlich im Anzug, nennt sich „Krisenmanager“ und will die Presse übernehmen. Daheim streiten die Eltern – er flieht in die Erwachsenenrolle.",
+      "merke": "Progression = zu früh erwachsen.",
+      "praxis": "Ein sehr „vernünftiges“, überangepasstes Kind braucht in der Therapie Raum für kindliches Spielen."
+    },
+    {
+      "kind": "match",
+      "id": "f2-q10",
+      "question": "Ordne den Abwehrmechanismus Leo, Gerda und Jonas zu.",
+      "pairs": [
+        ["Regression", "Leo weint und will zu Mama"],
+        ["Fixierung", "Gerda kaut seit Jahrzehnten Stiftkappen und klammert sich an Rituale"],
+        ["Progression", "Jonas spielt im Anzug den Krisenmanager"]
+      ]
+    },
+    {
+      "kind": "match",
+      "id": "f2-q11",
+      "question": "Wiederholung: Ordne den Abwehrmechanismus dem Fallbeispiel zu.",
+      "pairs": [
+        ["Verdrängung", "Falk hat vierzig Minuten komplett vergessen"],
+        ["Verschiebung", "Lenz brüllt den Hund statt den Kurator an"],
+        ["Somatisierung", "Ida verliert ihre Stimme ohne organischen Befund"],
+        ["Projektion", "Hallstein wirft allen Lüge und Gier vor"]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Kai hat die Alarmprotokolle: Den Admin-Code kennen vier Personen – kein Beweis. Otto will Lenz festnehmen, weil er brüllt. Falsch: Abwehr zeigt Angst, nicht Schuld. Zuerst das Verhör – wie in der Prüfung."
+    },
+    {
+      "kind": "open",
+      "id": "f2-q12",
+      "question": "Erklären Sie anhand von Freuds Instanzenmodell die Wirkweise der Wahrnehmungsabwehr und legen Sie dar, wann sie problematisch wird.",
+      "model": [
+        "Es: Triebe, Lustprinzip, unbewusst; Über-Ich: Gewissen, Normen, Moral; Ich: Realitätsprinzip, vermittelt zwischen Es, Über-Ich und Realität",
+        "Konflikt zwischen Es-Wünschen, Über-Ich-Forderungen und Realität löst Angst aus",
+        "Das Ich wehrt bedrohliche Inhalte unbewusst ab (Abwehrmechanismen), um Angst zu vermeiden und das psychische Gleichgewicht zu schützen",
+        "Kurzfristig nützlich und normal",
+        "Problematisch, wenn starr, dauerhaft, übermäßig: Realitätsverzerrung, ungelöste Konflikte, Symptome (z. B. psychosomatisch), Einschränkungen in Alltag und Beziehungen"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f2-q13",
+      "question": "Legen Sie dar, welche Faktoren die menschliche Wahrnehmung begrenzen und beeinflussen. Unterscheiden Sie allgemeine und individuelle Faktoren und nennen Sie jeweils Beispiele.",
+      "model": [
+        "Allgemein: Sinnesorgane/physiologische Grenzen (Reizschwelle, Wahrnehmungsbereich), z. B. zu schwaches Licht",
+        "Allgemein: Selektivität/begrenzte Aufmerksamkeit, z. B. Fokus auf den Alarmton",
+        "Allgemein: Gestaltgesetze/Organisation (Geschlossenheit ergänzt Lücken) und Kontext",
+        "Individuell: Erwartungen/Einstellungen, Erfahrungen/Vorwissen, Bedürfnisse/Motivation, Interessen",
+        "Individuell: Emotionen/Stimmung, Kultur/Sozialisation, körperlicher Zustand (Müdigkeit)"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f2-q14",
+      "question": "Erklären Sie die Abwehrmechanismen Verdrängung, Verschiebung, Somatisierung, Projektion, Regression, Fixierung und Progression anhand je eines Beispiels und grenzen Sie Regression und Fixierung voneinander ab.",
+      "model": [
+        "Verdrängung: bedrohlicher Inhalt unbewusst ins Unbewusste verbannt (Gedächtnislücke)",
+        "Verschiebung: Impuls auf ungefährlicheres Ersatzobjekt gelenkt (Wut am Hund auslassen)",
+        "Somatisierung: Konflikt wird körperliches Symptom ohne organischen Befund (psychogene Aphonie)",
+        "Projektion: eigene unannehmbare Impulse anderen zugeschrieben („Alle lügen!“)",
+        "Regression: Rückfall auf früheres, kindlicheres Niveau; Fixierung: Stehenbleiben in einer frühen Phase, starres Festhalten (z. B. oral)",
+        "Progression: Flucht nach vorn, verfrühtes erwachsenes, überangepasstes Verhalten"
+      ]
+    },
+    {
+      "kind": "deduction",
+      "id": "f2-q15",
+      "question": "Wer hat „Die Dame im Nebel“ gestohlen – und woran erkennst du es?",
+      "options": [
+        "Egon Falk: Seine Gedächtnislücke ist ein verstecktes Schuldeingeständnis.",
+        "Bruno Lenz: Sein Wutausbruch beweist seine kriminelle Aggressivität.",
+        "Leo Brink: Sein kindliches Weinen zeigt sein schlechtes Gewissen.",
+        "Dr. Hallstein: Falks Verdrängung und Idas Somatisierung führen zu ihm, seine Projektion verrät die eigene Schuld."
+      ],
+      "answer": 3,
+      "explanation": "Abwehr verrät Angst, nicht Schuld. Falk verdrängt, wen er sah (zuckt bei Hallsteins Namen), Ida verstummt im Loyalitätskonflikt, Lenz' Wut gilt der Beschuldigung. Hallsteins „Alle lügen!“ ist Projektion eigener Schuld."
+    }
+  ],
+  "epilog": "Dr. Hallstein gestand nach drei Stunden: Spielschulden und ein Käufer im Ausland. Das Gemälde hing, in Tücher gehüllt, in seinem Keller. Falk erinnerte sich Stück für Stück, Ida fand ihre Stimme wieder, kaum dass sie aussagen durfte. Brandt brummte: „Abwehr zeigt Angst, nicht Schuld – schreib das auf, Anwärterin.“"
+}

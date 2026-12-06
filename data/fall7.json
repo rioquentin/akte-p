@@ -1,0 +1,366 @@
+{
+  "id": "fall7",
+  "nr": 7,
+  "title": "Das Profil",
+  "tagline": "Premiere im Dunkeln: Wer schuld ist, entscheiden oft die Sympathien.",
+  "thema": "Soziale Kognition, Attribution und Sympathie",
+  "erwartungshorizont": [
+    "Sie können die Vor- und Nachteile der sozialen Kognition aufzeigen und folgende Phänomene erklären und in Bezug zueinander setzen: Denken in Schemata, Vorurteile, selbsterfüllende Prophezeiung.",
+    "Sie wissen, was mit Attribution gemeint ist und können sowohl die Unterscheidung in Klassen (Person, Situation, Umstände) und Dimensionen (Ort, Stabilität, Kontrollierbarkeit) auf Beispiele anwenden.",
+    "Die Denkfehler in der Attribution (fundamentaler Attributionsfehler, falscher Konsens-Effekt, übertriebene selbstwertdienliche Attribution, Selbstbehinderung) können Sie mithilfe von Beispielen erklären und kennen die Ursachen hierfür.",
+    "Sie wissen um die Faktoren, die Sympathie/Antipathie bedingen und wie diese sich gegenseitig beeinflussen."
+  ],
+  "theoretiker": [],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Premierenabend im Kleinen Theater von Nebelbrück. Mitten im dritten Akt fällt das Licht aus, der Theaternebel schießt los, die Hauptdarstellerin stolpert von der Bühne. Das Publikum lacht an den falschen Stellen. Noch in der Pause weiß die ganze Stadt, wer es war: der neue Bühnenarbeiter."
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Jonas Weiß, neu im Haus, trägt Tattoos und schaut finster. Ich sage: Der war es. Fall erledigt."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Otto, du hast gerade ein Urteil gefällt, ohne einen Beweis zu haben. Genau dieses Denken nehmen wir uns zuerst vor."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e01",
+      "term": "Soziale Kognition",
+      "definition": "Die Art, wie wir Informationen über Menschen und soziale Situationen wahrnehmen, verarbeiten und speichern. Vorteile: schnell, ressourcensparend, reduziert Komplexität, gibt Orientierung und macht Verhalten vorhersagbar. Nachteile: Vereinfachung, Fehlurteile, Starrheit, Vorurteile und Diskriminierung.",
+      "beispiel": "Brandt ordnet Jonas in Sekunden ein. Das ist schnell, aber eben auch grob und falsch.",
+      "merke": "Schnell und sparsam, aber fehleranfällig.",
+      "praxis": "Auch in der Therapie sortieren wir Patienten schnell in Schubladen. Wer das weiß, prüft seine ersten Eindrücke."
+    },
+    {
+      "kind": "mc",
+      "id": "f7-q01",
+      "question": "Was ist ein VORTEIL der sozialen Kognition?",
+      "options": [
+        "Sie spart kognitive Ressourcen und reduziert Komplexität.",
+        "Sie liefert immer objektiv richtige Urteile über andere.",
+        "Sie verhindert, dass Vorurteile entstehen.",
+        "Sie macht Urteile besonders flexibel und änderbar."
+      ],
+      "answer": 0,
+      "explanation": "Soziale Kognition vereinfacht und beschleunigt. Dadurch sind Urteile nicht objektiv, sondern oft starr und fehleranfällig."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e02",
+      "term": "Schema, Stereotyp und Vorurteil",
+      "definition": "Schemata sind im Langzeitgedächtnis gespeicherte Wissensstrukturen. Ein Stereotyp ist ein verallgemeinerndes Schema über eine Gruppe (kognitiv). Beim Vorurteil kommt eine Wertung hinzu: Es ist emotional gefärbt, meist negativ, ohne ausreichende Prüfung entstanden und schwer veränderbar.",
+      "beispiel": "Stereotyp: „Tätowierte Neue sind unzuverlässig.“ Vorurteil: „Den kann ich nicht leiden, der ist gefährlich und war es bestimmt.“",
+      "merke": "Stereotyp = denken, Vorurteil = denken plus bewerten.",
+      "praxis": "Vorurteile gegenüber Menschen mit Sprachstörungen („der ist wohl dumm“) belasten Betroffene oft stärker als das Symptom selbst."
+    },
+    {
+      "kind": "tf",
+      "id": "f7-q02",
+      "statement": "Ein Stereotyp und ein Vorurteil sind dasselbe. Beide sind rein kognitiv und neutral.",
+      "answer": false,
+      "explanation": "Das Stereotyp ist eine kognitive Verallgemeinerung. Das Vorurteil kommt mit einer Wertung und Emotion dazu, meist negativ, und ist schwer zu ändern."
+    },
+    {
+      "kind": "story",
+      "text": "Seit der Pause beäugt das gesamte Ensemble Jonas. Die Garderobiere schließt ihre Tasche weg, der Inspizient läuft ihm hinterher. Jonas, sonst ruhig, schwitzt, verhaspelt sich bei jeder Frage und lässt eine Kiste fallen. Brandt nickt zufrieden: „Siehste.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e03",
+      "term": "Selbsterfüllende Prophezeiung",
+      "definition": "Eine Erwartung beeinflusst das eigene Verhalten gegenüber der Person. Die Person reagiert darauf und zeigt am Ende genau das erwartete Verhalten. Die Erwartung erfüllt sich also selbst und bestätigt das Vorurteil. So entsteht ein Teufelskreis.",
+      "beispiel": "Weil alle Jonas misstrauen, wird er nervös und macht Fehler. Die Fehler „beweisen“ das Vorurteil.",
+      "merke": "Erwartung → Behandlung → Reaktion → Bestätigung.",
+      "praxis": "Erwartet eine Therapeutin wenig von einem Kind, fördert sie es weniger. Das Kind bleibt zurück, und die Erwartung scheint zu stimmen."
+    },
+    {
+      "kind": "order",
+      "id": "f7-q03",
+      "question": "Bringe den Teufelskreis von Vorurteil und selbsterfüllender Prophezeiung in die richtige Reihenfolge.",
+      "items": [
+        "Schema wird aktiviert: „Tätowierte Neue sind unzuverlässig“",
+        "Daraus wird ein wertendes Vorurteil über Jonas",
+        "Alle behandeln ihn misstrauisch und kontrollieren ihn",
+        "Jonas wird nervös und macht tatsächlich Fehler",
+        "Die Fehler bestätigen das Vorurteil, der Kreis schließt sich"
+      ],
+      "explanation": "Schema → Vorurteil → verändertes Verhalten der anderen → Reaktion der Person → scheinbare Bestätigung."
+    },
+    {
+      "kind": "story",
+      "text": "Vogt befragt das Ensemble. Jeder erklärt den Abend anders: Der Regisseur sagt „Pech“, der Inspizient sagt „Ich habe zu wenig aufgepasst“, die Garderobiere sagt „Das Stück ist einfach zu schwer“."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e04",
+      "term": "Attribution (Klassen)",
+      "definition": "Attribution ist die Ursachenzuschreibung für eigenes und fremdes Verhalten. Heider sah den Menschen dabei als „naiven Psychologen“. Nach Kelley unterscheidet man Klassen: Ursache liegt in der Person, in der Situation oder in den Umständen.",
+      "beispiel": "„Jonas ist unzuverlässig“ (Person). „Das Stück ist zu schwer“ (Situation). „Heute war einfach ein Pechtag“ (Umstände).",
+      "merke": "Wer oder was ist schuld: Person, Situation oder Umstände?",
+      "praxis": "Eltern, die Stottern auf „schlechte Erziehung“ (Person) zurückführen, brauchen eine andere Beratung als Eltern, die Pech vermuten."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e05",
+      "term": "Attributionsdimensionen nach Weiner",
+      "definition": "Ursachen lassen sich auf drei Dimensionen einordnen. Ort: intern (in mir) oder extern (außen). Stabilität: stabil oder variabel. Kontrollierbarkeit: kontrollierbar oder unkontrollierbar. Beispiel Prüfung: Fähigkeit = intern, stabil, unkontrollierbar. Anstrengung = intern, variabel, kontrollierbar.",
+      "beispiel": "Pech = extern, variabel, unkontrollierbar. Aufgabenschwierigkeit = extern, stabil, unkontrollierbar.",
+      "merke": "Ort – Stabilität – Kontrollierbarkeit.",
+      "praxis": "Ein Kind, das Misserfolg auf stabile Unfähigkeit schiebt, gibt in der Therapie schneller auf als eines, das ihn auf Anstrengung zurückführt."
+    },
+    {
+      "kind": "mc",
+      "id": "f7-q04",
+      "question": "Der Inspizient sagt: „Die Premiere ging schief, weil ich mich zu wenig angestrengt habe.“ Wie lässt sich das einordnen?",
+      "options": [
+        "intern, variabel, kontrollierbar",
+        "intern, stabil, unkontrollierbar",
+        "extern, variabel, unkontrollierbar",
+        "extern, stabil, kontrollierbar"
+      ],
+      "answer": 0,
+      "explanation": "Anstrengung liegt in der Person (intern), schwankt (variabel) und kann beeinflusst werden (kontrollierbar)."
+    },
+    {
+      "kind": "mc",
+      "id": "f7-q05",
+      "question": "Die Garderobiere sagt: „Das Stück ist einfach zu schwer.“ Welche Zuordnung passt?",
+      "options": [
+        "intern, variabel, kontrollierbar",
+        "extern, stabil, unkontrollierbar",
+        "intern, stabil, unkontrollierbar",
+        "extern, variabel, unkontrollierbar"
+      ],
+      "answer": 1,
+      "explanation": "Die Schwierigkeit liegt außerhalb der Person (extern), ändert sich nicht (stabil) und ist nicht beeinflussbar (unkontrollierbar)."
+    },
+    {
+      "kind": "match",
+      "id": "f7-q15",
+      "question": "Ordne jede Erklärung der passenden Attributionsklasse zu.",
+      "pairs": [
+        [
+          "Person",
+          "„Jonas ist eben ein Chaot.“"
+        ],
+        [
+          "Situation",
+          "„Das Stück ist einfach zu schwer.“"
+        ],
+        [
+          "Umstände",
+          "„Heute war einfach ein Pechtag.“"
+        ]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Warum ich Jonas verdächtige? Weil der Typ ein Chaot ist. Der Strom fiel aus, weil er schlampt. Fertig."
+    },
+    {
+      "kind": "story",
+      "speaker": "Kai Demir",
+      "text": "Otto, laut Dienstplan war Jonas um 18:50 noch gar nicht im Haus. Du hast nicht die Situation angeschaut, sondern nur ihn."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e06",
+      "term": "Fundamentaler Attributionsfehler",
+      "definition": "Das Verhalten anderer wird überwiegend der Person (Disposition) zugeschrieben, der Einfluss der Situation wird unterschätzt. Ursachen: Die Person ist auffälliger (salient) als die Situation. Der Gedanke spart Denkarbeit (kognitive Ökonomie). Individualistische westliche Kultur. Glaube an eine gerechte Welt.",
+      "beispiel": "Brandt macht Jonas’ Charakter („Chaot“) verantwortlich und übersieht, dass er zur Tatzeit gar nicht da war.",
+      "merke": "Bei anderen sehe ich den Menschen, nicht die Umstände.",
+      "praxis": "Wer ein Kind „faul“ nennt, übersieht vielleicht eine unentdeckte Hörstörung."
+    },
+    {
+      "kind": "mc",
+      "id": "f7-q06",
+      "question": "Warum unterliegen wir dem fundamentalen Attributionsfehler so leicht?",
+      "options": [
+        "Weil Personen auffälliger sind als Situationen und der Gedanke Denkarbeit spart.",
+        "Weil wir die Situation immer besser kennen als die Person.",
+        "Weil wir eigene Erfolge schützen wollen.",
+        "Weil wir glauben, dass alle anderen genauso denken wie wir."
+      ],
+      "answer": 0,
+      "explanation": "Salienz der Person und kognitive Ökonomie sind zentrale Ursachen. Selbstwertschutz und „alle denken wie ich“ gehören zu anderen Denkfehlern."
+    },
+    {
+      "kind": "story",
+      "text": "Im Gasthaus am Theater ist die Sache klar. Wirt Harald stellt fest: „Das sieht doch jeder, dass es der Neue war!“ Er hat noch mit niemandem darüber gesprochen, der anderer Meinung wäre. Hauptdarstellerin Viola Sterne stützt sich am Tresen ab. „Meine Szenen waren perfekt. Das Licht, die Technik, die Regie, alle haben mich im Stich gelassen.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e07",
+      "term": "Falscher Konsens-Effekt",
+      "definition": "Die Überschätzung, wie viele andere die eigene Meinung oder das eigene Verhalten teilen. Ursachen: Wir verkehren vor allem mit Ähnlichen. Die eigene Sicht ist besonders präsent. Außerdem schützt es den Selbstwert, wenn die Mehrheit zu uns hält.",
+      "beispiel": "Wirt Harald glaubt, „jeder“ halte Jonas für den Täter, dabei kennt er nur Gleichgesinnte.",
+      "merke": "Ich denke es, also denken es alle.",
+      "praxis": "Therapeuten schließen manchmal von der eigenen Alltagssprache auf die der Patienten und übersehen so Verständnisprobleme."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e08",
+      "term": "Übertriebene selbstwertdienliche Attribution",
+      "definition": "Erfolge werden sich selbst (intern), Misserfolge äußeren Faktoren (extern) zugeschrieben. Ursache ist der Wunsch, den Selbstwert zu schützen und zu erhöhen. Übertrieben wird dies, wenn die Verzerrung systematisch und unrealistisch ist.",
+      "beispiel": "Viola lobt ihre „perfekten“ Szenen (intern) und macht Licht, Technik und Regie für den Abend verantwortlich (extern).",
+      "merke": "Erfolg: „Das war ich.“ Misserfolg: „Das waren die anderen.“",
+      "praxis": "Schiebt ein Patient Misserfolge immer auf andere („die Übungen sind blöd“), übernimmt er wenig Verantwortung fürs Üben."
+    },
+    {
+      "kind": "match",
+      "id": "f7-q07",
+      "question": "Ordne jedem Denkfehler das passende Beispiel zu.",
+      "pairs": [
+        [
+          "Fundamentaler Attributionsfehler",
+          "Brandt hält Jonas für einen Chaoten, statt die Situation zu prüfen."
+        ],
+        [
+          "Falscher Konsens-Effekt",
+          "Wirt Harald: „Das sieht doch jeder, dass es der Neue war!“"
+        ],
+        [
+          "Übertriebene selbstwertdienliche Attribution",
+          "Viola: „Meine Szenen waren perfekt, die anderen haben versagt.“"
+        ]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Regisseur Matthias Kern hat ein Muster. Vor jeder Premiere erzählt er, die Probenzeit sei viel zu knapp gewesen. Dabei hat er die Schlussszene diesmal tatsächlich nie geprobt. „Ich hatte es vergessen.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e09",
+      "term": "Selbstbehinderung (Self-Handicapping)",
+      "definition": "Vorab werden Hindernisse geschaffen oder behauptet, damit ein Misserfolg extern erklärt werden kann. Ein Erfolg wirkt dann umso mehr als eigene Leistung. Ursache ist der Selbstwertschutz bei Unsicherheit über die eigene Leistung.",
+      "beispiel": "Kern probt die Schlussszene nicht. Geht sie schief, liegt es „an der Zeit“. Gelingt sie, war er trotz Handicap genial.",
+      "merke": "Hindernis vorab = Ausrede vorab.",
+      "praxis": "Patienten, die vor dem Üben „keine Zeit“ haben oder die Hausaufgaben „vergessen“, schützen sich manchmal vor dem Scheitern."
+    },
+    {
+      "kind": "tf",
+      "id": "f7-q08",
+      "statement": "Bei der Selbstbehinderung schafft sich jemand vorab ein Hindernis, um einen möglichen Misserfolg extern erklären zu können.",
+      "answer": true,
+      "explanation": "Das Hindernis dient als Erklärung für Misserfolg und wertet Erfolg zusätzlich auf. Ursache ist Selbstwertschutz bei Unsicherheit."
+    },
+    {
+      "kind": "story",
+      "text": "Warum glaubt das Ensemble Viola jedes Wort? Sie ist die Schönste im Haus, sitzt täglich mit allen in der Kantine, teilt deren Humor und lobt jeden freundlich. Jonas dagegen ist neu, schweigsam und fremd. Niemand mag ihn, also glaubt ihm keiner."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e10",
+      "term": "Faktoren der Sympathie",
+      "definition": "Sympathie wird gefördert durch: räumliche Nähe und Kontakthäufigkeit, Vertrautheit (Mere-Exposure-Effekt), Ähnlichkeit in Einstellungen und Interessen, physische Attraktivität (Halo-Effekt), Reziprozität („Wir mögen, wer uns mag“), Kompetenz (kleine Fehler machen sympathisch) und Komplimente. Antipathie entsteht umgekehrt.",
+      "beispiel": "Viola ist attraktiv, immer präsent, ähnlich und freundlich. Jonas ist neu, fremd und still. Deshalb glaubt man ihr und nicht ihm.",
+      "merke": "Nähe, Vertrautheit, Ähnlichkeit, Attraktivität, Gegenseitigkeit.",
+      "praxis": "Die Beziehung zwischen Therapeutin und Patient lebt von Sympathie, Wertschätzung und Ähnlichkeit in den Zielen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f7-e11",
+      "term": "Wechselwirkungen der Sympathiefaktoren",
+      "definition": "Die Faktoren verstärken sich gegenseitig: Nähe führt zu mehr Kontakt, mehr Kontakt zu Vertrautheit. Dabei entdeckt man Ähnlichkeiten, das erhöht die Sympathie. Wer sich gemocht fühlt, mag zurück (Reziprozität). Antipathie wirkt entsprechend im Teufelskreis.",
+      "beispiel": "Viola und das Ensemble: täglich Kontakt, gemeinsame Witze, gegenseitiges Mögen. Jonas bleibt abseits, die Distanz wächst.",
+      "merke": "Nähe → Kontakt → Vertrautheit → Ähnlichkeit → Sympathie → Reziprozität."
+    },
+    {
+      "kind": "mc",
+      "id": "f7-q09",
+      "question": "Welche Kette beschreibt die Wechselwirkung der Sympathiefaktoren am besten?",
+      "options": [
+        "Nähe → mehr Kontakt → Vertrautheit → Ähnlichkeit entdeckt → Sympathie → Gegenseitigkeit",
+        "Attraktivität → Antipathie → Distanz → Vertrautheit → Ähnlichkeit",
+        "Kompetenz → Anonymität → Ähnlichkeit → Reziprozität",
+        "Vertrautheit → räumliche Distanz → Sympathie → Kompetenz"
+      ],
+      "answer": 0,
+      "explanation": "Nähe erhöht Kontakt und Vertrautheit, dadurch werden Ähnlichkeiten sichtbar, die Sympathie steigt und wird erwidert."
+    },
+    {
+      "kind": "tf",
+      "id": "f7-q16",
+      "statement": "Antipathie entsteht durch dieselben Faktoren wie Sympathie, nur mit umgekehrtem Vorzeichen – z. B. wahrgenommene Unähnlichkeit, fehlende Gegenseitigkeit oder unangenehme Erfahrungen bei häufigem Kontakt.",
+      "answer": true,
+      "explanation": "Die Faktoren wirken in beide Richtungen und verstärken sich gegenseitig: Wer uns ablehnt, den lehnen wir eher ab (Reziprozität); häufiger Kontakt mit negativen Erlebnissen verstärkt Antipathie."
+    },
+    {
+      "kind": "tf",
+      "id": "f7-q10",
+      "statement": "Nach dem Mere-Exposure-Effekt mögen wir Menschen oder Dinge allein deshalb lieber, weil wir sie häufiger sehen und sie uns vertraut werden.",
+      "answer": true,
+      "explanation": "Wiederholter Kontakt erhöht die Vertrautheit und damit die Sympathie, auch ohne dass weitere Informationen hinzukommen."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Zeit für das Verhör der Theorie. Erkläre mir, was in Nebelbrück schiefgelaufen ist."
+    },
+    {
+      "kind": "open",
+      "id": "f7-q11",
+      "question": "Erklären Sie die Begriffe Schema, Vorurteil und selbsterfüllende Prophezeiung und setzen Sie sie zueinander in Beziehung. Nennen Sie je einen Vor- und einen Nachteil der sozialen Kognition.",
+      "model": [
+        "Soziale Kognition: Wahrnehmen, Verarbeiten, Speichern von Informationen über Menschen und soziale Situationen",
+        "Vorteil: schnell, ressourcensparend, reduziert Komplexität. Nachteil: Vereinfachung, Fehlurteile, Vorurteile",
+        "Schema/Stereotyp: kognitive, verallgemeinernde Wissensstruktur",
+        "Vorurteil: zusätzlich wertend und emotional, meist negativ, schwer änderbar, ungeprüft",
+        "Vorurteil beeinflusst das Verhalten gegenüber der Person, die Person reagiert entsprechend",
+        "Selbsterfüllende Prophezeiung: Erwartung erfüllt sich selbst und bestätigt das Vorurteil (Teufelskreis)"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f7-q12",
+      "question": "Erklären Sie anhand eines selbstgewählten Beispiels, was Attribution ist, und ordnen Sie die Ursachen nach Klassen und Dimensionen (Weiner) ein.",
+      "model": [
+        "Attribution: Ursachenzuschreibung für eigenes und fremdes Verhalten (Heider: Mensch als „naiver Psychologe“)",
+        "Klassen nach Kelley: Person, Situation, Umstände",
+        "Dimensionen nach Weiner: Ort (intern/extern), Stabilität (stabil/variabel), Kontrollierbarkeit (kontrollierbar/unkontrollierbar)",
+        "Beispiel Prüfung: Fähigkeit = intern, stabil, unkontrollierbar",
+        "Anstrengung = intern, variabel, kontrollierbar",
+        "Pech = extern, variabel, unkontrollierbar; Aufgabenschwierigkeit = extern, stabil, unkontrollierbar"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f7-q13",
+      "question": "Erklären Sie anhand von Beispielen zwei Denkfehler in der Attribution und nennen Sie deren Ursachen. Legen Sie außerdem dar, welche Faktoren Sympathie bedingen.",
+      "model": [
+        "Fundamentaler Attributionsfehler: Verhalten anderer wird der Person zugeschrieben, Situation unterschätzt. Ursachen: Salienz der Person, kognitive Ökonomie, individualistische Kultur, Gerechte-Welt-Glaube",
+        "Falscher Konsens-Effekt: Überschätzung, wie viele die eigene Meinung teilen. Ursachen: Umgang mit Ähnlichen, präsente eigene Sicht, Selbstwertschutz",
+        "Übertriebene selbstwertdienliche Attribution: Erfolg intern, Misserfolg extern (Selbstwertschutz)",
+        "Selbstbehinderung: Hindernis vorab, um Misserfolg extern erklären zu können (Selbstwertschutz bei Unsicherheit)",
+        "Sympathie: Nähe/Kontakt, Vertrautheit (Mere-Exposure), Ähnlichkeit, Attraktivität (Halo-Effekt), Reziprozität, Kompetenz, Komplimente",
+        "Faktoren verstärken sich: Nähe → Kontakt → Vertrautheit → Ähnlichkeit → Sympathie → Reziprozität"
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Kai Demir",
+      "text": "Neue Fakten: Die Hauptsicherung wurde um 18:50 entfernt, da war Jonas noch gar nicht im Haus. Sein Dienstbeginn war um 19:15. Zugang hatten nur wenige. Viola war schon um 18:30 im Haus und hat vorhin gesagt: „Wenn heute etwas schiefgeht, dann sicher nicht wegen mir.“"
+    },
+    {
+      "kind": "deduction",
+      "id": "f7-q14",
+      "question": "Wer hat die Premiere sabotiert, und wie lässt sich das Gesamtbild erklären?",
+      "options": [
+        "Jonas Weiß. Seine Nervosität bestätigt das Vorurteil und zeigt, dass der erste Eindruck stimmte.",
+        "Viola Sterne. Aus Unsicherheit schuf sie vorab ein Hindernis (Selbstbehinderung), schob danach das Scheitern auf andere (selbstwertdienlich) und wurde dank Sympathie geglaubt. Jonas’ Nervosität war eine selbsterfüllende Prophezeiung.",
+        "Regisseur Kern. Dass er die Schlussszene „vergessen“ hat, beweist, dass er auch die Sicherung entfernt hat.",
+        "Wirt Harald. Seine Überzeugung, dass „jeder“ den Neuen verdächtigt, beweist, dass er den Konsens der Stadt kannte und selbst manipuliert hat."
+      ],
+      "answer": 1,
+      "explanation": "Violas Zugang, die Zeit der Tat und ihr Satz passen zur Selbstbehinderung. Die Stadt folgte Vorurteil, Sympathie und fundamentalem Attributionsfehler. Jonas war nur Opfer der Prophezeiung."
+    }
+  ],
+  "epilog": "Viola Sterne gesteht noch in der Nacht: Sie hatte ihren Text nicht sicher und fürchtete die Blamage. Jonas Weiß bekommt eine Entschuldigung vom ganzen Ensemble und bald eine feste Stelle. Brandt murmelt, er habe „nur kurz“ geurteilt. Vogt lächelt: „Genau so fängt es immer an.“"
+}

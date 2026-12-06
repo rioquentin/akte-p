@@ -1,0 +1,301 @@
+{
+  "id": "fall3",
+  "nr": 3,
+  "title": "Der falsche Verdächtige",
+  "tagline": "Brandt ist sicher, wer es war. Genau das ist das Problem.",
+  "thema": "Beobachtungs- und Beurteilungsfehler",
+  "erwartungshorizont": [
+    "Sie wissen um die Fehler, die bei Beobachtungen und Beurteilungen eine Rolle spielen. Sie können insbesondere den Rosenthal-Effekt (Pygmalion und Golem), den Halo-und Horn-Effekt, den Logischen Fehler und die Projektion erklären."
+  ],
+  "theoretiker": [],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Musikschule „Klangwerk“, Nebelbrück. Aus der Vereinskasse sind 14.000 Euro verschwunden – bezahlt für Rechnungen eines Instrumentenbauers „Haller“, den es nicht gibt. Die Unterschrift der Direktorin ist gefälscht. Hauptkommissar Brandt hat den Fall schon gelöst, bevor du den Mantel ausgezogen hast."
+    },
+    {
+      "kind": "story",
+      "speaker": "Otto Brandt",
+      "text": "Der Aushilfshausmeister, Jonas Falk. Tätowiert, kam zu spät, schaut mir nicht in die Augen. Ich seh’s ihm an. Kai, du sitzt im Verhör dabei und sagst nichts – der lügt, das merkst du gleich."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e01",
+      "term": "Rosenthal-Effekt",
+      "definition": "Auch Versuchsleiter- oder Erwartungseffekt: Die Erwartungen eines Beurteilers beeinflussen, meist unbewusst über sein Verhalten, die Leistung oder das Verhalten des Beurteilten. So entsteht eine selbsterfüllende Prophezeiung. Klassisch: Rosenthal & Jacobson 1968, „Pygmalion im Klassenzimmer“.",
+      "beispiel": "Brandt erwartet einen Lügner, wird knapp und streng – Falk reagiert verschlossen und wirkt dadurch tatsächlich verdächtig.",
+      "merke": "Erwartung → Verhalten → Bestätigung der Erwartung.",
+      "praxis": "Erwartet die Therapeutin von einem Kind „das lernt das nie“, fördert sie es unbewusst weniger – und bestätigt ihre Erwartung selbst."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e02",
+      "term": "Pygmalion- und Golem-Effekt",
+      "definition": "Beides sind Formen des Rosenthal-Effekts. Pygmalion-Effekt: positive Erwartung → bessere Leistung. Golem-Effekt: negative Erwartung → schlechtere Leistung. Bei Rosenthal & Jacobson wurden Schüler zufällig als „Spätzünder“ bezeichnet; sie zeigten später größere IQ-Zuwächse.",
+      "beispiel": "Direktorin Kessel hält Schülerin Mia für ein Talent und fördert sie – sie wird besser (Pygmalion). Falk wird als „Taugenichts“ behandelt und macht mehr Fehler (Golem).",
+      "merke": "Pygmalion = Plus, Golem = Minus.",
+      "praxis": "Befunde und Therapiestand nicht mit Vorurteilen („schwieriges Kind“) angehen, sonst steuert die Erwartung die Therapie."
+    },
+    {
+      "kind": "mc",
+      "id": "f3-q01",
+      "question": "Was zeigte die Studie von Rosenthal & Jacobson („Pygmalion im Klassenzimmer“, 1968)?",
+      "options": [
+        "Schüler, die zufällig als „Spätzünder“ bezeichnet wurden, zeigten später größere IQ-Zuwächse",
+        "Hochbegabte Schüler werden von Lehrern grundsätzlich unterschätzt",
+        "Schüler lernen besser, wenn sie bestraft werden",
+        "Lehrer beurteilen Schüler mit Brille immer besser"
+      ],
+      "answer": 0,
+      "explanation": "Die Erwartung der Lehrkräfte (nicht die tatsächliche Begabung) beeinflusste die Entwicklung: Erwartungseffekt."
+    },
+    {
+      "kind": "tf",
+      "id": "f3-q02",
+      "statement": "Wenn Falk wegen Brandts Misstrauen verschlossen reagiert und dadurch noch verdächtiger wirkt, ist das ein Golem-Effekt.",
+      "answer": true,
+      "explanation": "Negative Erwartung → verändertes Verhalten des Beurteilers → schlechteres Verhalten des Beurteilten: Golem-Effekt."
+    },
+    {
+      "kind": "tf",
+      "id": "f3-q20",
+      "statement": "Pygmalion-Effekt: Eine Lehrerin erwartet viel von einem Schüler, fördert ihn deshalb unbewusst stärker – und seine Leistung steigt tatsächlich.",
+      "answer": true,
+      "explanation": "Positive Erwartung → verändertes Verhalten des Beurteilers → bessere Leistung. Die negative Variante heißt Golem-Effekt."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Schauen Sie sich die Aussagen an, Kommissar. Der Schatzmeister Konrad Elsner, preisgekrönter Geiger, sei „über jeden Zweifel erhaben“. Und Falk sei „ein ganz schlechter Typ“ – wegen einer Jugendsünde und seiner Tattoos. Das sind keine Fakten, das sind Eindrücke."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e03",
+      "term": "Halo-Effekt (Hof-Effekt)",
+      "definition": "Eine auffällige positive Eigenschaft überstrahlt die Gesamtbeurteilung einer Person: Von dieser einen Eigenschaft wird auf viele weitere positive Merkmale geschlossen, die gar nicht geprüft wurden.",
+      "beispiel": "Elsner hat einen Musikpreis gewonnen – also gilt er auch als ehrlich und korrekt in der Buchführung. Niemand prüft die Kasse.",
+      "merke": "Halo = Heiligenschein.",
+      "praxis": "Ein charmantes, aufgewecktes Kind wird schnell auch als „sprachlich unauffällig“ eingestuft – andere Probleme werden übersehen."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e04",
+      "term": "Horn-Effekt",
+      "definition": "Eine auffällige negative Eigenschaft färbt die gesamte Beurteilung negativ: Von einem negativen Merkmal wird auf weitere negative Merkmale geschlossen. Das ist das Gegenstück zum Halo-Effekt.",
+      "beispiel": "Falk hat Tattoos und eine Jugendsünde – also gilt er als unzuverlässig und kriminell.",
+      "merke": "Horn = Teufelshörner.",
+      "praxis": "Ein Kind mit undeutlicher Aussprache wird schnell auch als „wenig intelligent“ abgestempelt."
+    },
+    {
+      "kind": "mc",
+      "id": "f3-q03",
+      "question": "Alle halten Elsner für ehrlich, weil er einen Musikpreis gewonnen hat. Welcher Fehler liegt vor?",
+      "options": [
+        "Horn-Effekt",
+        "Halo-Effekt",
+        "Golem-Effekt",
+        "Projektion"
+      ],
+      "answer": 1,
+      "explanation": "Eine positive Eigenschaft (Preis) überstrahlt die Beurteilung – klassischer Halo-Effekt."
+    },
+    {
+      "kind": "tf",
+      "id": "f3-q04",
+      "statement": "Halo- und Horn-Effekt sind zwei Richtungen desselben Mechanismus: Eine einzelne Eigenschaft färbt die Gesamtbeurteilung positiv bzw. negativ.",
+      "answer": true,
+      "explanation": "Halo = positive Überstrahlung, Horn = negative Einfärbung."
+    },
+    {
+      "kind": "story",
+      "speaker": "Otto Brandt",
+      "text": "Elsner trägt Brille, spielt Geige, spricht gebildet – ein kluger Mann. Kluge Leute sind fleißig und ehrlich. Falks Handschrift dagegen: wie Kraut und Rüben. Wer so schreibt, ist schlampig. Und wer schlampig ist, fälscht auch."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e05",
+      "term": "Logischer Fehler",
+      "definition": "Der Beurteiler nimmt an, bestimmte Eigenschaften hingen „logisch“ zusammen, und schließt von einer beobachteten Eigenschaft auf eine andere, die nicht beobachtet wurde. Der Zusammenhang besteht nur in der Vorstellung des Beurteilers.",
+      "beispiel": "Brille → klug → fleißig → ehrlich. Oder: unordentliche Schrift → unzuverlässig → unehrlich.",
+      "merke": "Logisch gedacht, aber nicht belegt.",
+      "praxis": "„Das Kind spricht sauber, also versteht es auch alles“ – Sprachverständnis muss trotzdem separat geprüft werden."
+    },
+    {
+      "kind": "mc",
+      "id": "f3-q05",
+      "question": "„Wer eine Brille trägt, ist intelligent und deshalb auch fleißig.“ Was beschreibt diesen Beurteilungsfehler am besten?",
+      "options": [
+        "Logischer Fehler: Eigenschaften werden ohne Beleg als zusammengehörig angenommen",
+        "Pygmalion-Effekt: die Erwartung hebt die Leistung",
+        "Tendenz zur Mitte: alle werden durchschnittlich bewertet",
+        "Golem-Effekt: die Erwartung senkt die Leistung"
+      ],
+      "answer": 0,
+      "explanation": "Hier wird von einer beobachteten Eigenschaft auf andere geschlossen, weil man sie für „logisch verbunden“ hält."
+    },
+    {
+      "kind": "story",
+      "speaker": "Otto Brandt",
+      "text": "Geld ist mir völlig egal, Lena. Die Lottoscheine in meiner Schublade? Reiner Zeitvertreib! Aber dieser Falk will nur abkassieren, das spüre ich. Der ist gierig."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e06",
+      "term": "Projektion",
+      "definition": "Als Beurteilungsfehler: Der Beurteiler schreibt dem anderen eigene Eigenschaften, Wünsche oder Gefühle zu, die er an sich selbst nicht wahrnimmt oder nicht zugeben will. Die Beurteilung sagt dann mehr über den Beurteiler als über den Beurteilten.",
+      "beispiel": "Brandt träumt selbst vom schnellen Geld (Lottoscheine), gibt es aber nicht zu und unterstellt Falk Gier – Falks Konto zeigt aber nichts dergleichen.",
+      "merke": "Der Beamer läuft in dir – das Bild landet auf dem anderen.",
+      "praxis": "Eine ungeduldige Therapeutin hält ein Kind für „unruhig und unkonzentriert“, obwohl nur sie selbst die Stunde schnell abschließen will."
+    },
+    {
+      "kind": "tf",
+      "id": "f3-q06",
+      "statement": "Bei der Projektion als Beurteilungsfehler schreibt der Beurteiler dem anderen eigene Eigenschaften, Wünsche oder Gefühle zu.",
+      "answer": true,
+      "explanation": "Eigene innere Anteile werden auf die beurteilte Person übertragen."
+    },
+    {
+      "kind": "match",
+      "id": "f3-q07",
+      "question": "Ordne jedem Fehler das passende Beispiel aus dem Fall zu.",
+      "pairs": [
+        [
+          "Golem-Effekt",
+          "Falk wird als Taugenichts behandelt und macht daraufhin mehr Fehler"
+        ],
+        [
+          "Halo-Effekt",
+          "Der Musikpreis lässt Elsner auch als ehrlichen Schatzmeister erscheinen"
+        ],
+        [
+          "Horn-Effekt",
+          "Falks Tattoos färben die Beurteilung seines Charakters insgesamt negativ"
+        ],
+        [
+          "Logischer Fehler",
+          "Brille → klug → fleißig → ehrlich"
+        ],
+        [
+          "Projektion",
+          "Brandt unterstellt Falk Gier, weil er selbst vom schnellen Geld träumt"
+        ]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Kai Demir",
+      "text": "Dr. Vogt, noch zwei Sachen. Brandt hat Falks erste Begrüßung – leicht verspätet, ungepflegt – nicht mehr vergessen. Und die Direktorin bewertet alle ihre Lehrer mit „befriedigend“. Egal wie sie arbeiten."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e07",
+      "term": "Bonus: Primacy- und Recency-Effekt",
+      "definition": "Primacy-Effekt: Der erste Eindruck zählt überproportional stark. Recency-Effekt: Das zuletzt Beobachtete wirkt überproportional stark nach. Beides verzerrt die Gesamtbeurteilung.",
+      "beispiel": "Brandt beurteilt Falk nach dem ersten Eindruck an der Tür (Primacy).",
+      "merke": "Erster und letzter Eindruck gewinnen.",
+      "praxis": "Den ganzen Therapieverlauf dokumentieren, nicht nur Anfang und Ende."
+    },
+    {
+      "kind": "tf",
+      "id": "f3-q08",
+      "statement": "Beim Primacy-Effekt wird die Beurteilung vor allem durch das zuletzt Beobachtete verzerrt.",
+      "answer": false,
+      "explanation": "Das beschreibt den Recency-Effekt. Primacy = erster Eindruck."
+    },
+    {
+      "kind": "evidence",
+      "id": "f3-e08",
+      "term": "Bonus: Milde-/Strengefehler und Tendenz zur Mitte",
+      "definition": "Milde-Fehler: Der Beurteiler bewertet generell zu positiv, Strengefehler: generell zu negativ. Tendenz zur Mitte: Extreme werden gemieden, alle landen im Mittelfeld der Skala.",
+      "beispiel": "Die Direktorin gibt allen Lehrern „befriedigend“ – Tendenz zur Mitte.",
+      "merke": "Zu nett, zu streng oder immer „mittel“.",
+      "praxis": "Bewertungsbogen mit klar definierten Kriterien statt Bauchgefühl."
+    },
+    {
+      "kind": "mc",
+      "id": "f3-q09",
+      "question": "Die Direktorin gibt allen Lehrern ohne Unterschied „befriedigend“. Welcher Fehler ist das?",
+      "options": [
+        "Tendenz zur Mitte",
+        "Halo-Effekt",
+        "Projektion",
+        "Pygmalion-Effekt"
+      ],
+      "answer": 0,
+      "explanation": "Extreme Urteile werden gemieden, alles landet in der Mitte der Skala."
+    },
+    {
+      "kind": "order",
+      "id": "f3-q10",
+      "question": "Wie wirkt der Rosenthal-Effekt? Bringe die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Der Beurteiler hat eine Erwartung an die Person",
+        "Die Erwartung verändert (meist unbewusst) sein Verhalten ihr gegenüber",
+        "Die Person reagiert auf dieses veränderte Verhalten",
+        "Ihre Leistung bzw. ihr Verhalten verändert sich in Richtung der Erwartung",
+        "Die ursprüngliche Erwartung scheint bestätigt"
+      ],
+      "explanation": "Erwartung → Verhalten des Beurteilers → Reaktion → veränderte Leistung → scheinbare Bestätigung: eine selbsterfüllende Prophezeiung."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "Verhör im Büro. Jetzt prüfen wir, ob du die Fehler auch in Worte fassen kannst."
+    },
+    {
+      "kind": "open",
+      "id": "f3-q11",
+      "question": "Erklären Sie den Rosenthal-Effekt und grenzen Sie Pygmalion- und Golem-Effekt voneinander ab. Nennen Sie ein Beispiel aus der logopädischen Praxis.",
+      "model": [
+        "Rosenthal-Effekt = Erwartungs- bzw. Versuchsleitereffekt: Erwartungen des Beurteilers beeinflussen, meist unbewusst über sein Verhalten, die Leistung des Beurteilten",
+        "Selbsterfüllende Prophezeiung",
+        "Studie Rosenthal & Jacobson 1968: zufällig als „Spätzünder“ bezeichnete Schüler zeigten IQ-Zuwächse",
+        "Pygmalion-Effekt: positive Erwartung → bessere Leistung",
+        "Golem-Effekt: negative Erwartung → schlechtere Leistung",
+        "Praxis: Therapeutin hält ein Kind für „wenig lernfähig“ und fördert es weniger"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f3-q12",
+      "question": "Grenzen Sie Halo-Effekt, Horn-Effekt und Logischen Fehler voneinander ab. Erläutern Sie jeweils kurz anhand eines Beispiels.",
+      "model": [
+        "Halo-Effekt: eine auffällige positive Eigenschaft überstrahlt die Gesamtbeurteilung (z. B. Preisträger = ehrlich)",
+        "Horn-Effekt: eine auffällige negative Eigenschaft färbt alles negativ (z. B. Tattoo = kriminell)",
+        "Logischer Fehler: Annahme, dass bestimmte Eigenschaften „logisch“ zusammenhängen (z. B. Brille → klug → fleißig)",
+        "Unterschied: Halo/Horn = eine Eigenschaft prägt den Gesamteindruck, Logischer Fehler = Schluss von einer Eigenschaft auf eine bestimmte andere"
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f3-q13",
+      "question": "Erklären Sie die Projektion als Beurteilungsfehler und legen Sie dar, wie Fachkräfte Beurteilungsfehler in der Befunderhebung verringern können.",
+      "model": [
+        "Projektion: eigene Eigenschaften, Wünsche oder Gefühle werden dem Beurteilten zugeschrieben",
+        "Beurteilung sagt mehr über den Beurteiler als über den Beurteilten",
+        "Eigene Erwartungen reflektieren",
+        "Beobachtung und Bewertung trennen, Beobachtungsbogen mit festen Kriterien",
+        "Kollegialer Austausch und mehrere Beobachter"
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Kai Demir",
+      "text": "Dr. Vogt, ich habe die nackten Fakten ohne Eindrücke: Die Überweisungen liefen mit dem TAN-Gerät des Schatzmeisters, Login 21:40 Uhr von Elsners Konto. Die Haller-IBAN gehört zur Adresse von Elsners Gartenhaus. Falk hat keinen Zugriff aufs Vereinskonto, ist laut Schichtprotokoll zur Tatzeit auf Nachtschicht, sein Konto ist ausgeglichen."
+    },
+    {
+      "kind": "deduction",
+      "id": "f3-q14",
+      "question": "Streiche aus der Akte, was nur Eindruck ist: Tattoos und Jugendsünde (Horn-Effekt), der Musikpreis (Halo-Effekt), Brille und Bildung (Logischer Fehler), Brandts Gier-Unterstellung (Projektion), Falks verschlossenes Auftreten (Golem-Effekt). Wer bleibt, wenn nur Fakten zählen?",
+      "options": [
+        "Jonas Falk – er hatte Gelegenheit und ein Motiv",
+        "Direktorin Marthe Kessel – sie hat die Rechnungen scheinbar unterzeichnet",
+        "Konrad Elsner – sein Login, sein TAN-Gerät und seine Gartenhaus-Adresse führen zum Betrug",
+        "Niemand – die Beweislage reicht nicht aus"
+      ],
+      "answer": 2,
+      "explanation": "Alle Gründe gegen Falk waren Beurteilungsfehler. Die Fakten (Login, TAN, IBAN-Adresse, Falks Alibi) zeigen auf Elsner."
+    }
+  ],
+  "epilog": "Elsner gestand, als Kai ihm die IBAN-Adresse vorlegte. Falk bekam eine Entschuldigung und eine feste Stelle. Brandt murmelte, er habe „nur ein Gefühl“ gehabt. Dr. Vogt lächelte: „Genau das ist das Problem. Beobachten Sie erst, urteilen Sie später.“"
+}

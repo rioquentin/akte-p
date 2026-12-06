@@ -1,0 +1,315 @@
+{
+  "id": "fall8",
+  "nr": 8,
+  "title": "Im Verhörraum",
+  "tagline": "Die Worte sagen ja. Die Stimme sagt nein.",
+  "thema": "Kommunikation: Watzlawick, Schulz von Thun, nonverbal und paraverbal",
+  "erwartungshorizont": [
+    "Die Theorien von Watzlawick und Schulz von Thun zur Kommunikation sind Ihnen geläufig und damit auch die Probleme, die in der Kommunikation entstehen können.",
+    "Ihnen ist geläufig welche Rolle die nonverbale Kommunikation spielt, und mit welchen Mitteln nonverbal und paraverbal kommuniziert werden kann."
+  ],
+  "theoretiker": ["Watzlawick", "Schulz von Thun"],
+  "steps": [
+    {
+      "kind": "story",
+      "text": "Konservatorium Nebelbrück, Freitagnacht: Die „Sirena“, eine 200 Jahre alte Geige, ist aus dem Tresorraum verschwunden. Kein Einbruch, kein Lärm. Am Montagmorgen sitzt du zum ersten Mal hinter dem Spiegelglas des Verhörraums und hörst zu."
+    },
+    {
+      "kind": "story",
+      "speaker": "Hauptkommissar Otto Brandt",
+      "text": "Pagel, Sie sind Geigenbauer und hatten einen Schlüssel. Also: Wo ist die Geige? „Ich war es nicht!“, brüllt Pagel zurück. Brandt brüllt lauter. Dr. Vogt schaut dir über die Schulter: „Merk dir diesen Moment. Gleich wird es lehrreich.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e01",
+      "term": "1. Axiom: Man kann nicht nicht kommunizieren",
+      "definition": "Jedes Verhalten hat Mitteilungscharakter. Da man sich nicht „nicht verhalten“ kann, ist auch Schweigen, Wegschauen oder Nichtstun eine Mitteilung. (Paul Watzlawick)",
+      "beispiel": "Pagel sagt kein Wort und verschränkt die Arme. Das ist schon eine Botschaft: „Ich blocke ab.“",
+      "merke": "Es gibt kein Nicht-Verhalten, also auch keine Nicht-Botschaft.",
+      "praxis": "Auch ein Kind, das in der Therapie nicht spricht, teilt etwas mit: Angst, Trotz oder Überforderung."
+    },
+    {
+      "kind": "tf",
+      "id": "f8-q01",
+      "statement": "Ein Verdächtiger, der im Verhör schweigt und die Arme verschränkt, kommuniziert nicht.",
+      "answer": false,
+      "explanation": "Nach Watzlawick ist jedes Verhalten, auch Schweigen und Körperhaltung, eine Mitteilung. Man kann nicht nicht kommunizieren."
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e02",
+      "term": "2. Axiom: Inhalts- und Beziehungsaspekt",
+      "definition": "Jede Kommunikation hat einen Inhaltsaspekt (worüber informiert wird) und einen Beziehungsaspekt (wie der Sender die Beziehung zum Empfänger sieht). Der Beziehungsaspekt bestimmt den Inhaltsaspekt. Er ist damit Metakommunikation, Kommunikation über die Kommunikation.",
+      "beispiel": "„Wo ist die Geige?“ Der Inhalt ist eine Frage. Gebrüllt klingt sie wie „Ich halte Sie für einen Lügner.“",
+      "merke": "Der Ton macht die Musik, und die Musik macht den Inhalt.",
+      "praxis": "Ein Hinweis wie „Sprich deutlicher!“ kann je nach Beziehungsaspekt motivieren oder beschämen."
+    },
+    {
+      "kind": "mc",
+      "id": "f8-q02",
+      "question": "Pagel und Brandt streiten scheinbar über den Schlüssel. In Wahrheit geht es um Respekt. Welches Problem liegt vor?",
+      "options": [
+        "Eine Beziehungsstörung wird auf der Inhaltsebene ausgetragen.",
+        "Der Inhaltsaspekt bestimmt den Beziehungsaspekt.",
+        "Beide kommunizieren nicht, weil sie sich anschreien.",
+        "Eine starre Komplementarität zwischen beiden."
+      ],
+      "answer": 0,
+      "explanation": "Der Beziehungsaspekt bestimmt den Inhalt. Ist die Beziehung gestört, wird der Streit oft scheinbar über Sachfragen geführt."
+    },
+    {
+      "kind": "story",
+      "text": "Pagel: „Ich schreie nur, weil er mich anbrüllt!“ Brandt: „Ich brülle nur, weil der Kerl mauert!“ Beide sind überzeugt, der andere habe angefangen. Vogt notiert: „Zwei Männer, zwei Anfänge, ein Teufelskreis.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e03",
+      "term": "3. Axiom: Interpunktion von Kommunikationsabläufen",
+      "definition": "Die Natur einer Beziehung ist durch die Interpunktion der Kommunikationsabläufe bedingt. Jeder Beteiligte setzt den Anfang einer Ereigniskette anders und sieht sein Verhalten als Reaktion auf das des anderen (Ursache und Wirkung). Folge: Teufelskreis und Dauerstreit.",
+      "beispiel": "Brandt sieht Pagels Mauern als Ursache seines Brüllens. Pagel sieht es umgekehrt.",
+      "merke": "Interpunktion = wer „hat angefangen“?",
+      "praxis": "In Elterngesprächen: „Er hört nicht zu, deshalb schimpfe ich.“ gegen „Sie schimpft, deshalb höre ich nicht zu.“"
+    },
+    {
+      "kind": "mc",
+      "id": "f8-q03",
+      "question": "Welcher Satz zeigt unterschiedliche Interpunktion?",
+      "options": [
+        "„Ich werde laut, weil du schweigst.“ und „Ich schweige, weil du laut wirst.“",
+        "„Ich bin der Chef, du bist der Praktikant.“",
+        "„Ich sage Ja, aber meine Stimme klingt nach Nein.“",
+        "„Du sprichst mit mir, wie ich mit dir spreche.“"
+      ],
+      "answer": 0,
+      "explanation": "Beide sehen ihr Verhalten nur als Reaktion auf das des anderen und setzen den Anfang der Kette verschieden."
+    },
+    {
+      "kind": "story",
+      "text": "Dann wird Viktor Amsel hereingeführt, Konzertmeister und Pagels Rivale. Er lächelt und sagt freundlich: „Ich will, dass die Sirena zurückkommt. Mir liegt alles an der Aufklärung.“ Dabei zupft er an seinem Ärmel, seine Stimme wird eng und hoch, sein Blick geht zur Tür."
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e04",
+      "term": "4. Axiom: Digitale und analoge Modalitäten",
+      "definition": "Menschliche Kommunikation nutzt zwei Modalitäten. Digital sind Worte und Sprache (Inhalt, Sachinformation). Analog sind Mimik, Gestik, Körperhaltung, Stimme und Tonfall (vor allem Beziehung und Gefühl). Beide können sich widersprechen (Inkongruenz).",
+      "beispiel": "Amsel sagt digital „Ich will Aufklärung“, analog zeigen Stimme und Blick Anspannung.",
+      "merke": "Digital = Worte. Analog = Wie.",
+      "praxis": "Ein Patient sagt „Mir geht es gut“, mit leiser, brüchiger Stimme. Auf die Stimme hören."
+    },
+    {
+      "kind": "mc",
+      "id": "f8-q04",
+      "question": "Was ist an Amsels Auftritt die analoge Kommunikation?",
+      "options": [
+        "Der Satz „Mir liegt alles an der Aufklärung.“",
+        "Die hohe, enge Stimme und der Blick zur Tür.",
+        "Der Name der Geige, „Sirena“.",
+        "Die Information, dass die Geige fehlt."
+      ],
+      "answer": 1,
+      "explanation": "Analog sind Stimme, Blick und Körpersprache. Die Worte mit ihrem Inhalt sind digital."
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e05",
+      "term": "5. Axiom: Symmetrische und komplementäre Kommunikation",
+      "definition": "Kommunikationsabläufe sind symmetrisch (beruhen auf Gleichheit, beide verhalten sich spiegelbildlich) oder komplementär (beruhen auf Unterschiedlichkeit, die Verhaltensweisen ergänzen sich, z. B. Über- und Unterordnung). Probleme: symmetrische Eskalation und starre Komplementarität.",
+      "beispiel": "Brandt und Pagel brüllen sich gegenseitig hoch (symmetrisch). Brandt befiehlt, Zeugin Krause nickt nur (komplementär).",
+      "merke": "Symmetrisch = Spiegel. Komplementär = Puzzleteile.",
+      "praxis": "Therapeutin und Patient sind oft komplementär (Expertin, Lernender). Starr wird es, wenn der Patient nie mitbestimmen darf."
+    },
+    {
+      "kind": "match",
+      "id": "f8-q05",
+      "question": "Ordne die Axiome von Watzlawick den Szenen aus dem Verhörraum zu.",
+      "pairs": [
+        ["1. Axiom (nicht nicht kommunizieren)", "Pagel schweigt, verschränkt die Arme und teilt so Ablehnung mit"],
+        ["2. Axiom (Inhalt und Beziehung)", "Die Frage nach der Geige wird als Beleidigung gehört"],
+        ["3. Axiom (Interpunktion)", "Jeder sieht den anderen als Anfang des Streits"],
+        ["4. Axiom (digital und analog)", "Amsels Worte sind freundlich, seine Stimme angespannt"],
+        ["5. Axiom (symmetrisch und komplementär)", "Beide schreien sich hoch, ohne nachzugeben"]
+      ]
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "„Brandt hört Pagel mit dem falschen Ohr“, sagt Vogt. „Jede Nachricht hat vier Seiten. Der Sender sendet sie alle gleichzeitig. Der Empfänger hört sie aber nicht alle gleich gut.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e06",
+      "term": "Kommunikationsquadrat (Vier-Seiten-Modell)",
+      "definition": "Nach Schulz von Thun hat jede Nachricht vier Seiten: Sachinhalt (worüber ich informiere), Selbstoffenbarung (was ich von mir zeige), Beziehung (was ich von dir halte, wie wir zueinander stehen) und Appell (wozu ich dich veranlassen möchte). Der Sender spricht gleichsam mit „vier Schnäbeln“.",
+      "beispiel": "Pagel: „Ich war nie allein im Tresorraum!“ Sache: nie allein. Selbst: ich bin gekränkt. Beziehung: Sie unterstellen mir etwas. Appell: Glauben Sie mir!",
+      "merke": "S-S-B-A: Sache, Selbstoffenbarung, Beziehung, Appell.",
+      "praxis": "Auch in der Anamnese: „Mein Kind spricht kaum“ enthält Sorge (Selbstoffenbarung) und den Appell „Helfen Sie uns“."
+    },
+    {
+      "kind": "match",
+      "id": "f8-q06",
+      "question": "Welche Seite der Nachricht steht jeweils im Vordergrund?",
+      "pairs": [
+        ["„Die Sirena lag um 22 Uhr noch im Tresor.“", "Sachinhalt"],
+        ["„Ich bin völlig durcheinander.“", "Selbstoffenbarung"],
+        ["„Von Ihnen lasse ich mir nichts sagen!“", "Beziehung"],
+        ["„Lassen Sie mich endlich in Ruhe!“", "Appell"]
+      ]
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e07",
+      "term": "Vier Ohren des Empfängers und Missverständnisse",
+      "definition": "Der Empfänger hört mit „vier Ohren“: Sach-, Selbstoffenbarungs-, Beziehungs- und Appell-Ohr. Er entscheidet mit, was bei ihm ankommt. Missverständnisse entstehen, wenn er mit einem anderen Ohr hört, als der Sender gemeint hat.",
+      "beispiel": "Klassiker: Die Beifahrerin sagt „Da vorne ist grün!“ Sie meint den Sachinhalt (oder: Fahr los!). Der Fahrer hört: „Du traust mir das Fahren nicht zu“ (Beziehungsohr).",
+      "merke": "Gesagt ist nicht gehört, gehört ist nicht verstanden.",
+      "praxis": "Elternberatung: „Üben Sie täglich zehn Minuten“ ist als Sachhinweis gemeint. Die Mutter hört mit dem Beziehungsohr: „Sie tun zu wenig für Ihr Kind.“"
+    },
+    {
+      "kind": "story",
+      "text": "Zeugin Mathilde Krause, die Hausmeisterin, wird dazugesetzt. Sie hat Amsel Freitagnacht im Flur gesehen. Sie zittert, reibt sich die Arme und sagt leise: „Es ist kalt hier.“ Brandt faucht: „Wollen Sie mir sagen, mein Verhörraum sei eine Eishöhle?!“"
+    },
+    {
+      "kind": "mc",
+      "id": "f8-q07",
+      "question": "Mit welchem Ohr hört Brandt Frau Krauses „Es ist kalt hier“?",
+      "options": [
+        "Mit dem Sachohr: Er prüft die Raumtemperatur.",
+        "Mit dem Selbstoffenbarungsohr: Er bemerkt ihre Angst.",
+        "Mit dem Beziehungsohr: Er fühlt sich von ihr kritisiert.",
+        "Mit dem Appell-Ohr: Er stellt sofort die Heizung an."
+      ],
+      "answer": 2,
+      "explanation": "Brandt fühlt sich angegriffen („mein Verhörraum“). Er hört, was die Zeugin von ihm hält. Gemeint war eher Selbstoffenbarung: Sie hat Angst, weil Amsel in der Nähe sitzt."
+    },
+    {
+      "kind": "tf",
+      "id": "f8-q08",
+      "statement": "Nach Schulz von Thun sendet der Sender bei jeder Äußerung nur eine der vier Seiten. Der Empfänger muss sie erraten.",
+      "answer": false,
+      "explanation": "Jede Nachricht enthält gleichzeitig alle vier Seiten. Der Empfänger kann aber mit einem Ohr besonders stark hören."
+    },
+    {
+      "kind": "story",
+      "speaker": "Kai Demir",
+      "text": "„Ich habe die Verhöre gefilmt, Ton und Bild getrennt auswertbar“, sagt Kai. „Dr. Vogt, Sie wollten wissen, was die Körper sagen, während die Münder reden?“ Vogt nickt: „Fangen wir mit den Werkzeugen an.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e08",
+      "term": "Nonverbale Kommunikation",
+      "definition": "Mitteilung ohne Worte durch den Körper. Mittel: Mimik, Gestik, Blickkontakt, Körperhaltung, Bewegung, Proxemik (Distanzzonen), Berührung sowie äußere Erscheinung und Kleidung. Sie ist teils unbewusst und kulturabhängig.",
+      "beispiel": "Amsel rückt mit dem Stuhl von Brandt ab (Proxemik), verschränkt die Arme (Haltung) und weicht dem Blick aus.",
+      "merke": "Nonverbal = Körper, den man sieht.",
+      "praxis": "Logopädie: Blickkontakt, Mimik und Gestik des Kindes zeigen früh, ob es Interaktion sucht."
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e09",
+      "term": "Paraverbale Kommunikation",
+      "definition": "Das „Wie“ des Sprechens, also alles an der Stimme außer den Worten. Mittel: Stimmlage und Tonhöhe, Lautstärke, Sprechtempo, Pausen, Betonung und Intonation, Stimmklang, Artikulation, Sprechmelodie.",
+      "beispiel": "Pagel ist laut und schnell, Amsel spricht zu hoch und macht an der falschen Stelle Pausen.",
+      "merke": "Paraverbal = Stimme hören. Nonverbal = Körper sehen.",
+      "praxis": "Das ist das Kerngebiet der Logopädie: Stimme, Sprechtempo und Sprechmelodie sind Behandlungsgegenstand und Informationsquelle zugleich."
+    },
+    {
+      "kind": "mc",
+      "id": "f8-q09",
+      "question": "Welche Beobachtung ist paraverbal und nicht nonverbal?",
+      "options": [
+        "Amsel weicht dem Blickkontakt aus.",
+        "Amsel rückt seinen Stuhl ein Stück zurück.",
+        "Amsels Stimme wird bei der Frage nach dem Tresor höher und schneller.",
+        "Amsel trägt einen makellosen Frack."
+      ],
+      "answer": 2,
+      "explanation": "Stimmhöhe und Tempo gehören zur Art des Sprechens (paraverbal). Blick, Distanz und Kleidung sind nonverbal."
+    },
+    {
+      "kind": "match",
+      "id": "f8-q10",
+      "question": "Ordne die Beobachtungen im Verhörraum dem jeweiligen Mittel zu.",
+      "pairs": [
+        ["Amsel rückt vom Tisch ab", "Proxemik (nonverbal)"],
+        ["Amsels Stimme wird hoch und eng", "Stimmlage (paraverbal)"],
+        ["Er schaut nur zur Tür, nie zu Brandt", "Blickkontakt (nonverbal)"],
+        ["Er macht vor „Nein“ eine lange Pause", "Pause (paraverbal)"],
+        ["Seine Mundwinkel lächeln, die Augen nicht", "Mimik (nonverbal)"]
+      ]
+    },
+    {
+      "kind": "story",
+      "text": "Das Video läuft. Frau Krauses „Es ist kalt hier“ klingt hauchdünn, ihr Blick klebt an Amsel, die Schultern sind hochgezogen. Pagel dagegen ist laut, aber seine Hände liegen offen auf dem Tisch, die Stimme bleibt gleichmäßig. Vogt: „Jetzt zählt, was zusammenpasst und was nicht.“"
+    },
+    {
+      "kind": "evidence",
+      "id": "f8-e10",
+      "term": "Rolle der nonverbalen Kommunikation: Inkongruenz und Doppelbotschaft",
+      "definition": "Nonverbale und paraverbale Signale transportieren die Beziehungsebene und Gefühle. Sie können Worte verstärken, widersprechen oder ersetzen. Widersprechen sich verbal und nonverbal (Inkongruenz, Doppelbotschaft), glaubt man meist den nonverbalen Signalen.",
+      "beispiel": "Amsels Worte sagen „Ich will helfen“, seine Stimme und sein Blick sagen „Ich will hier weg“. Das ist eine Doppelbotschaft.",
+      "merke": "Bei Widerspruch gewinnt der Körper.",
+      "praxis": "Patienten mit Sprechangst wirken oft verbal ruhig, aber Stimme und Haltung verraten Anspannung. Beim Hören beides abgleichen."
+    },
+    {
+      "kind": "tf",
+      "id": "f8-q11",
+      "statement": "Widersprechen sich Worte und Körpersprache, glauben Menschen meist den Worten, weil Sprache bewusster ist.",
+      "answer": false,
+      "explanation": "Bei Inkongruenz vertraut man meist den nonverbalen und paraverbalen Signalen, weil sie schwerer zu kontrollieren sind."
+    },
+    {
+      "kind": "story",
+      "speaker": "Dr. Lena Vogt",
+      "text": "„Bevor wir Handschellen klicken lassen, das Verhör“, sagt Vogt und zieht dir einen Stuhl heran. „Zeig, dass du es in eigenen Worten kannst. Diese Fragen könnten genau so in einer Prüfung stehen.“"
+    },
+    {
+      "kind": "open",
+      "id": "f8-q12",
+      "question": "Stellen Sie die fünf Axiome von Watzlawick dar und erläutern Sie sie anhand von Beispielen.",
+      "model": [
+        "1. Man kann nicht nicht kommunizieren: Jedes Verhalten, auch Schweigen, teilt etwas mit.",
+        "2. Inhalts- und Beziehungsaspekt: Der Beziehungsaspekt bestimmt den Inhalt (Metakommunikation). Problem: Beziehungskonflikte werden als Sachstreit ausgetragen.",
+        "3. Interpunktion: Jeder setzt den Anfang anders und sieht sein Verhalten als Reaktion (Teufelskreis).",
+        "4. Digital (Worte, Inhalt) und analog (Mimik, Stimme, Beziehung). Problem: Analoges ist mehrdeutig, Widerspruch = Inkongruenz (Doppelbotschaft).",
+        "5. Symmetrisch (Gleichheit) oder komplementär (Ober-/Unterordnung), Probleme: Eskalation, starre Komplementarität."
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f8-q13",
+      "question": "Erklären Sie das Vier-Seiten-Modell von Schulz von Thun und legen Sie dar, wie Missverständnisse entstehen können. Nutzen Sie ein Beispiel.",
+      "model": [
+        "Vier Seiten jeder Nachricht: Sachinhalt, Selbstoffenbarung, Beziehung, Appell.",
+        "Sender: „vier Schnäbel“. Empfänger: „vier Ohren“.",
+        "Missverständnis, wenn der Empfänger mit einem anderen Ohr hört, als der Sender meint (z. B. „Da vorne ist grün!“ als Vorwurf).",
+        "Beispiel aus dem Fall: „Es ist kalt hier“ als Selbstoffenbarung (Angst), von Brandt mit dem Beziehungsohr gehört.",
+        "Folge: Streit, Eskalation, Beziehungsstörungen auf Inhaltsebene."
+      ]
+    },
+    {
+      "kind": "open",
+      "id": "f8-q14",
+      "question": "Erläutern Sie die Rolle der nonverbalen Kommunikation und nennen Sie nonverbale und paraverbale Mittel. Grenzen Sie beide voneinander ab.",
+      "model": [
+        "Rolle: Beziehungsebene und Emotionen übermitteln, Worte verstärken, widersprechen oder ersetzen.",
+        "Bei Widerspruch (Inkongruenz, Doppelbotschaft) glaubt man meist den nonverbalen Signalen. Sie sind teils unbewusst und kulturabhängig.",
+        "Nonverbal (Körper): Mimik, Gestik, Blickkontakt, Körperhaltung, Bewegung, Proxemik, Berührung, äußere Erscheinung.",
+        "Paraverbal (Wie gesprochen wird): Stimmlage, Lautstärke, Sprechtempo, Pausen, Betonung, Stimmklang, Artikulation, Sprechmelodie.",
+        "Logopädie: Stimme und Sprechen sind paraverbal. Das ist dein Fachgebiet."
+      ]
+    },
+    {
+      "kind": "deduction",
+      "id": "f8-q15",
+      "question": "Wer ist Vogts erste Spur im Fall der gestohlenen Geige? Wende alles an, was du über Verbales, Paraverbales und Nonverbales weißt.",
+      "options": [
+        "Pagel: Er brüllt und beschimpft Brandt. Seine laute Wut ist die stärkste Botschaft.",
+        "Krause: Ihr „Es ist kalt hier“ passt nicht zum Thema, sie lenkt ab.",
+        "Amsel: Sein Wort („Ich will Aufklärung“) widerspricht Stimme, Blick und Haltung (Doppelbotschaft).",
+        "Keiner von ihnen: Schweigen und Körpersprache sagen nichts aus, weil nur Worte zählen."
+      ],
+      "answer": 2,
+      "explanation": "Pagels laute Wut ist kongruent (Worte, Stimme, offene Hände passen zusammen). Krauses Satz war Angst, nicht Ablenkung. Bei Amsel widersprechen sich digital und analog. Inkongruenz ist aber nur ein Hinweis, kein Beweis."
+    }
+  ],
+  "epilog": "Kai durchsuchte Amsels Probenraum und fand die „Sirena“ im Kontrabass-Kasten. Amsel wollte Pagels Ruf ruinieren. Brandt gab Krause eine Decke und räumte ein: „Ich habe mit dem falschen Ohr gehört.“ Vogt lächelte. „Und deine Ohren, Kommissaranwärterin? Die hören jetzt vierfach.“"
+}
